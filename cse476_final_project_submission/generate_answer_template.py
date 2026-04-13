@@ -15,6 +15,8 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List
 
+from cse476_final_project_submission.agent import ReasoningAgent
+
 
 INPUT_PATH = Path("cse_476_final_project_test_data.json")
 OUTPUT_PATH = Path("cse_476_final_project_answers.json")
@@ -27,15 +29,15 @@ def load_questions(path: Path) -> List[Dict[str, Any]]:
         raise ValueError("Input file must contain a list of question objects.")
     return data
 
-
 def build_answers(questions: List[Dict[str, Any]]) -> List[Dict[str, str]]:
+    agent = ReasoningAgent()
     answers = []
     for idx, question in enumerate(questions, start=1):
         # Example: assume you have an agent loop that produces an answer string.
-        # real_answer = agent_loop(question["input"])
-        # answers.append({"output": real_answer})
-        placeholder_answer = f"Placeholder answer for question {idx}"
-        answers.append({"output": placeholder_answer})
+        real_answer = agent.answer(question["input"])
+        answers.append({"output": real_answer})
+        # placeholder_answer = f"Placeholder answer for question {idx}"
+        # answers.append({"output": placeholder_answer})
     return answers
 
 
