@@ -6,10 +6,11 @@ import time
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from dotenv import load_dotenv
 
 import requests
 
-
+load_dotenv()
 API_KEY = os.getenv("OPENAI_API_KEY", "CREATE FROM Voyager Portal")
 API_BASE = os.getenv("API_BASE", "https://openai.rc.asu.edu/v1")
 MODEL = os.getenv("MODEL_NAME", "qwen3-30b-a3b-instruct-2507")
@@ -32,6 +33,8 @@ class AgentConfig:
     api_key: str = API_KEY
     api_base: str = API_BASE
     max_tokens: int = 256
+    default_temperature: float = 0.7
+    default_system_prompt: str = "You are a helpful assistant."
 
 
 @dataclass
@@ -188,23 +191,20 @@ class ReasoningAgent:
         }
 
         try:
-            resp = requests.post(url, headers=headers, json=payload, timeout=timeout)
+            resp = requests.post(url, headers=headers, json=payload, timeout=60)
             status = resp.status_code
             hdrs   = dict(resp.headers)
             if status == 200:
                 data = resp.json()
-                text = data.get("choices", [{}])[0].get("message", {}).get("content", "")
-                return {"ok": True, "text": text, "raw": data, "status": status, "error": None, "headers": hdrs}
+                return data.get("choices", [{}])[0].get("message", {}).get("content", "")
             else:
-                # try best-effort to surface error text
-                err_text = None
                 try:
                     err_text = resp.json()
                 except Exception:
                     err_text = resp.text
-                return {"ok": False, "text": None, "raw": None, "status": status, "error": str(err_text), "headers": hdrs}
+                raise APIError(f"API returned status {status}: {err_text}")
         except requests.RequestException as e:
-            return {"ok": False, "text": None, "raw": None, "status": -1, "error": str(e), "headers": {}}
+            raise APIError(f"Request failed: {e}")
 
     def _reset_budget(self) -> None:
         self._call_count = 0

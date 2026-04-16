@@ -1,0 +1,40 @@
+# Environment variables - never commit API keys
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large data/output files (collaborators should get these from the course)
+cse476_final_project_submission/cse_476_final_project_test_data.json
+cse476_final_project_submission/cse_476_final_project_answers.json
+final_project_tutorial_and_dev_data/cse476_final_project_dev_data.json
