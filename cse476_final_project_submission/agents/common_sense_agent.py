@@ -142,28 +142,105 @@ class CommonSenseAgent(BaseAgent):
         return "True" if draft_bool else "False"
 
     def _open_ended(self, question: str) -> str:
-        #cot for multihop questions
-        draft = self.call_llm(
-            "Think step by step to answer this question.\n"
-            "Break it into parts if needed.\n"
-            "End with 'Answer: <your concise answer>'\n\n"
-            f"Question: {question}",
-            technique="open_cs_cot",
-            max_tokens=512,
+        system = (
+            "You are a knowledgeable assistant. Answer factual questions accurately. "
+            "If the question asserts a premise (e.g. 'the band that did X', 'the actor who starred in Y'), "
+            "treat that premise as given and answer accordingly — do not challenge it. "
+            "When asked about the origin of a cultural form or musical genre, focus on where that "
+            "genre originated, not the performer's or group's nationality."
         )
-        answer = self.extract_final_answer(draft)
 
-        #if answer is too verbose ask for just key fact
-        if len(answer) > 100:
-            answer = self.call_llm(
-                f"What is the short answer to: {question}\n"
-                "Reply with just the name, number, or key fact (1-10 words).",
-                technique="open_cs_extract",
-                max_tokens=64,
+        # For music-origin questions, use a two-step approach
+        ql = question.lower()
+        if "originate" in ql and any(k in ql for k in ["music", "form", "style", "genre", "played"]):
+            return self._music_origin(question, system)
+
+        # 3-vote self-consistency with structured constraint-checking CoT
+        candidates: List[str] = []
+        for _ in range(3):
+            draft = self.call_llm(
+                "Think step by step to answer this question.\n"
+                "List the key constraints (dates, names, relationships) and verify your answer\n"
+                "satisfies EVERY constraint before giving the final answer.\n"
+                "End with 'Answer: <your concise answer>'\n\n"
+                f"Question: {question}",
+                technique="open_cs_cot",
+                max_tokens=512,
+                temperature=0.4,
+                system_prompt=system,
             )
-            answer = self.extract_final_answer(answer)
+            answer = _clean_code_artifact(self.extract_final_answer(draft))
 
-        return answer.strip()
+            if _is_incomplete(answer):
+                # Year-contaminated answer (e.g. "Lynn Anderson, 1973") → ask for name only
+                if bool(re.search(r",\s*1[89]\d{2}\.?$", answer)):
+                    birth_hint = ""
+                    bm = re.search(
+                        r"born in (\w+ of \d{4}|\w+ \d{4}|\d{4})", question, re.IGNORECASE
+                    )
+                    if bm:
+                        birth_hint = f"The person was {bm.group(0)}. "
+                    answer = self.call_llm(
+                        f"Question: {question}\n\n"
+                        f"{birth_hint}"
+                        "Reply with ONLY the person's full name (first and last name). "
+                        "No year, no explanation.",
+                        technique="open_cs_name_only",
+                        max_tokens=16,
+                        temperature=0.0,
+                        system_prompt=system,
+                    )
+                else:
+                    answer = self.call_llm(
+                        f"Question: {question}\n\n"
+                        "What is the specific answer that satisfies ALL criteria in the question? "
+                        "Reply with ONLY the name, year, number, or key fact (1-10 words max). "
+                        "Do not explain. Accept any premise in the question as true.",
+                        technique="open_cs_extract",
+                        max_tokens=64,
+                        temperature=0.1,
+                        system_prompt=system,
+                    )
+                answer = _clean_code_artifact(self.extract_final_answer(answer))
+
+            if len(answer) > 100:
+                answer = self.call_llm(
+                    f"What is the short answer to: {question}\n"
+                    "Reply with just the name, number, or key fact (1-10 words).",
+                    technique="open_cs_shorten",
+                    max_tokens=64,
+                )
+                answer = _clean_code_artifact(self.extract_final_answer(answer))
+
+            candidates.append(answer.strip())
+
+        return self._majority_vote(candidates)
+
+    def _music_origin(self, question: str, system: str) -> str:
+        """Two-step: identify genre → identify genre's origin country."""
+        genre_raw = self.call_llm(
+            f"What musical genre or style is being referred to in this question?\n"
+            f"Question: {question}\n"
+            "Reply with just the genre name (1-4 words). If unknown, give your best guess.",
+            technique="open_cs_genre",
+            max_tokens=32,
+            temperature=0.0,
+            system_prompt=system,
+        )
+        genre = self.extract_final_answer(genre_raw)
+
+        origin = self.call_llm(
+            f"Where did '{genre}' music originate? "
+            "Note: many European bands play genres that originated in the United States "
+            "(e.g. bluegrass, country, blues, rock, jazz). "
+            "Give the genre's TRUE country of origin, not the band's nationality. "
+            "Reply with just the country or region (1-4 words).",
+            technique="open_cs_origin",
+            max_tokens=16,
+            temperature=0.0,
+            system_prompt=system,
+        )
+        return self.extract_final_answer(origin).strip()
 
     def _majority_vote(self, answers: List[str]) -> str:
         if not answers:
