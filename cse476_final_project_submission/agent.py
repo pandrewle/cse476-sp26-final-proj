@@ -9,6 +9,7 @@ load_dotenv()
 from cse476_final_project_submission.agents.coding_agent import CodingAgent, detect_coding_domain
 from cse476_final_project_submission.agents.future_prediction_agent import FuturePredictionAgent
 from cse476_final_project_submission.agents.math_agent import MathAgent
+from cse476_final_project_submission.agents.common_sense_agent import CommonSenseAgent
 
 
 class ReasoningAgent:
@@ -21,9 +22,9 @@ class ReasoningAgent:
         self._math_agent = MathAgent()
         self._coding_agent = CodingAgent()
         self._future_prediction_agent = FuturePredictionAgent()
+        self._common_sense_agent = CommonSenseAgent()
         # Future agents registered here:
         # self._planning_agent = PlanningAgent()
-        # self._common_sense_agent = CommonSenseAgent()
 
     def __call__(self, question: str) -> str:
         return self.answer(question)
@@ -36,6 +37,8 @@ class ReasoningAgent:
             return self._coding_agent.answer(question)
         if domain == "future_prediction":
             return self._future_prediction_agent.answer(question)
+        if domain == "common_sense":
+            return self._common_sense_agent.answer(question)
         raise NotImplementedError(f"No agent registered for domain: {domain!r}")
 
     def _detect_domain(self, question: str) -> str:
