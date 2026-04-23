@@ -18,6 +18,10 @@ class CommonSenseAgent(BaseAgent):
         ql = q.lower()
 
         is_numbered_mc = bool(re.search(r"\d\)\s+\w", q))
+        has_context = (
+            "answer the question using the context" in ql
+            or re.search(r"\bcontext\b\s*:", ql) is not None
+        )
         is_yes_no = bool(re.match(
             r"^\s*(is|does|do|are|was|were|has|have|can|could|will|would|should|did)\b",
             ql
@@ -25,6 +29,10 @@ class CommonSenseAgent(BaseAgent):
 
         if is_numbered_mc:
             return self._numbered_mc(question)
+        if has_context:
+            return self._context_qa(question)
+        if len(q) > 500:
+            return self._context_qa(question)
         if is_yes_no:
             return self._yes_no(question)
         return self._open_ended(question)
@@ -48,6 +56,63 @@ class CommonSenseAgent(BaseAgent):
             answer = re.sub(r"^\d+\)\s*", "", answer).strip()
             candidates.append(answer)
         return self._majority_vote(candidates)
+
+    def _context_qa(self, question: str) -> str:
+        """Extract answer from passage with retry logic."""
+        #splitting question from context
+        parts = re.split(r'Answer the question using the context\.?\s*', question, maxsplit=1)
+        if len(parts) == 2:
+            actual_q = parts[0].strip()
+            context = parts[1].strip()
+            prompt = (
+                f"Question: {actual_q}\n\n"
+                f"Context: {context}\n\n"
+                "Extract the answer from the context. "
+                "Reply with ONLY a short phrase (1-5 words). No sentences."
+            )
+        else:
+            #try to find the question in the text
+            q_match = re.search(r'^(.+?\?)', question)
+            if q_match:
+                actual_q = q_match.group(1).strip()
+                context = question[q_match.end():].strip()
+                prompt = (
+                    f"Question: {actual_q}\n\n"
+                    f"Context: {context}\n\n"
+                    "Find the answer in the context. "
+                    "Reply with ONLY a short phrase (1-5 words)."
+                )
+            else:
+                actual_q = question[:200]
+                prompt = (
+                    "Read the text and answer the question.\n"
+                    "Reply with ONLY a short phrase (1-5 words).\n\n"
+                    f"{question}"
+                )
+
+        raw = self.call_llm(prompt, technique="context_qa", max_tokens=64)
+        answer = self.extract_final_answer(raw)
+
+        #retry if answer is too long, echoes question or not in context
+        needs_retry = (
+            len(answer) > 100
+            or "not provide" in answer.lower()
+            or "not in context" in answer.lower()
+            or "does not" in answer.lower()
+            or answer.lower().startswith(actual_q[:15].lower())
+        )
+        if needs_retry:
+            raw = self.call_llm(
+                f"The answer IS in the text. Look more carefully.\n"
+                f"Question: {actual_q}\n\n"
+                f"Text: {question[-3000:]}\n\n"
+                "Answer with 1-5 words ONLY:",
+                technique="context_qa_retry",
+                max_tokens=32,
+            )
+            answer = self.extract_final_answer(raw)
+
+        return answer
 
     def _yes_no(self, question: str) -> str:
         """Dedicated yes/no handler with verification."""
