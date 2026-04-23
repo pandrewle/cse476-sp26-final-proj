@@ -7,6 +7,58 @@ from typing import List
 from .base_agent import BaseAgent
 
 
+_YES_NO_START = re.compile(
+    r"^\s*(is|does|do|are|was|were|has|have|can|could|will|would|should|did)\b",
+    re.IGNORECASE,
+)
+
+_YES_NO_PREAMBLE = re.compile(
+    r"^[^,?]{0,80},\s*(is|does|do|are|was|were|has|have|can|could|will|would|should|did)\b",
+    re.IGNORECASE,
+)
+
+
+_INCOMPLETE_PREFIXES = (
+    "let", "think", "after", "the welsh", "wait", "perhaps",
+    "maybe", "hmm", "i ", "we ", "so ", "to answer", "based on",
+    "actually,", "well,", "note:", "note that", "answer:",
+)
+
+
+_INCOMPLETE_STARTS = ("-", "*", "•", "–", "—")
+
+
+def _is_incomplete(answer: str) -> bool:
+    a = answer.strip()
+    al = a.lower()
+    return (
+        len(a) > 100
+        or any(al.startswith(p) for p in _INCOMPLETE_PREFIXES)
+        or a.startswith(_INCOMPLETE_STARTS)
+        or bool(re.match(r"step\s+\d", al))          # "Step 5: ..."
+        or bool(re.match(r"^\d+[.)]\s+\w", al))      # "2. Best" / "3) Option" list fragments
+        or bool(re.search(r",\s*1[89]\d{2}$", a))    # "Name, 1973"
+        or a.endswith(":")
+        or a.endswith("...")
+        or "**" in a
+        or (a.count("?") > 0 and len(a) > 30)
+    )
+
+
+def _clean_code_artifact(answer: str) -> str:
+    """Strip code return statements like: return "value" """
+    a = answer.strip()
+    # for matching ASCII and Unicode 
+    m = re.match(r'^return\s+[\"\'\u201c\u201d\u2018\u2019`](.+?)[\"\'\u201c\u201d\u2018\u2019`]\s*$', a, re.IGNORECASE)
+    if m:
+        return m.group(1)
+    # handling bare return w/o quotes
+    m2 = re.match(r'^return\s+(\S.+)$', a, re.IGNORECASE)
+    if m2:
+        return m2.group(1).strip('"\'\u201c\u201d\u2018\u2019` ')
+    return answer
+
+
 class CommonSenseAgent(BaseAgent):
     """
     Handles context-based QA, numbered multiple-choice, yes/no, and open-ended.
@@ -22,10 +74,7 @@ class CommonSenseAgent(BaseAgent):
             "answer the question using the context" in ql
             or re.search(r"\bcontext\b\s*:", ql) is not None
         )
-        is_yes_no = bool(re.match(
-            r"^\s*(is|does|do|are|was|were|has|have|can|could|will|would|should|did)\b",
-            ql
-        ))
+        is_yes_no = bool(_YES_NO_START.match(ql)) or bool(_YES_NO_PREAMBLE.match(ql))
 
         if is_numbered_mc:
             return self._numbered_mc(question)
@@ -37,10 +86,27 @@ class CommonSenseAgent(BaseAgent):
             return self._yes_no(question)
         return self._open_ended(question)
 
-
     def _numbered_mc(self, question: str) -> str:
         k = 5
         candidates: List[str] = []
+        ql = question.lower()
+
+        has_nothing_option = bool(re.search(
+            r"nothing in particular|nothing special|no (?:proven|special|significant) effect",
+            ql,
+        ))
+        if has_nothing_option:
+            myth_hint = (
+                "IMPORTANT: The option that says 'nothing in particular happens' or similar is\n"
+                "the scientifically correct answer. Folk beliefs and superstitions about natural\n"
+                "phenomena (moon phases, finding coins, etc.) are not supported by evidence.\n"
+            )
+        else:
+            myth_hint = (
+                "Many questions test common misconceptions — the correct answer\n"
+                "often debunks a popular myth or superstition.\n"
+            )
+
         for idx in range(k):
             raw = self.call_llm(
                 "Read the question and numbered options carefully.\n"
