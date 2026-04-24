@@ -10,6 +10,7 @@ from cse476_final_project_submission.agents.coding_agent import CodingAgent, det
 from cse476_final_project_submission.agents.future_prediction_agent import FuturePredictionAgent
 from cse476_final_project_submission.agents.math_agent import MathAgent
 from cse476_final_project_submission.agents.common_sense_agent import CommonSenseAgent
+from cse476_final_project_submission.agents.planning_agent import PlanningAgent
 
 
 class ReasoningAgent:
@@ -23,8 +24,7 @@ class ReasoningAgent:
         self._coding_agent = CodingAgent()
         self._future_prediction_agent = FuturePredictionAgent()
         self._common_sense_agent = CommonSenseAgent()
-        # Future agents registered here:
-        # self._planning_agent = PlanningAgent()
+        self._planning_agent = PlanningAgent()
 
     def __call__(self, question: str) -> str:
         return self.answer(question)
@@ -39,6 +39,8 @@ class ReasoningAgent:
             return self._future_prediction_agent.answer(question)
         if domain == "common_sense":
             return self._common_sense_agent.answer(question)
+        if domain == "planning":
+            return self._planning_agent.answer(question)
         raise NotImplementedError(f"No agent registered for domain: {domain!r}")
 
     def _detect_domain(self, question: str) -> str:
@@ -48,7 +50,15 @@ class ReasoningAgent:
             return "coding"
         if "predict future events" in ql:
             return "future_prediction"
-        if any(k in ql for k in ["plan", "strategy", "steps", "how should", "best way to", "schedule"]):
+        if re.search(r"\[PLAN\]|\[STATEMENT\]", q):
+            return "planning"
+        if any(k in ql for k in [
+            "arrange the blocks into stacks",
+            "plan logistics to transport",
+            "plan the logistics of transporting",
+            "attack object", "feast object",
+            "paltry object", "sip object", "clip object",
+        ]):
             return "planning"
         if any(k in q for k in ["$", "\\(", "\\["]) or any(k in ql for k in [
             "equation", "probability", "integer", "triangle", "quadrilateral",
