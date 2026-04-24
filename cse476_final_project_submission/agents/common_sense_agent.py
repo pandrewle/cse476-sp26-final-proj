@@ -28,6 +28,17 @@ _INCOMPLETE_PREFIXES = (
 _INCOMPLETE_STARTS = ("-", "*", "•", "–", "—")
 
 
+_REFUSAL_PATTERNS = (
+    "not known for", "i don't know", "i'm not aware", "no information",
+    "cannot find", "not familiar with", "don't have information",
+    "no record", "no evidence", "is not known", "not publicly known",
+    "cannot be determined", "unable to determine", "not able to",
+    "is not real", "is fictional", "does not exist", "no such",
+    "there is no ", "not aware of any",
+    "context does not", "does not provide information",
+)
+
+
 def _is_incomplete(answer: str) -> bool:
     a = answer.strip()
     al = a.lower()
@@ -35,14 +46,19 @@ def _is_incomplete(answer: str) -> bool:
         len(a) > 100
         or any(al.startswith(p) for p in _INCOMPLETE_PREFIXES)
         or a.startswith(_INCOMPLETE_STARTS)
-        or bool(re.match(r"step\s+\d", al))          # "Step 5: ..."
-        or bool(re.match(r"^\d+[.)]\s+\w", al))      # "2. Best" / "3) Option" list fragments
-        or bool(re.search(r",\s*1[89]\d{2}$", a))    # "Name, 1973"
+        or bool(re.match(r"step\s+\d", al))          
+        or bool(re.match(r"^\d+[.)]\s+\w", al))      
+        or bool(re.search(r",\s*1[89]\d{2}\.?$", a)) 
         or a.endswith(":")
         or a.endswith("...")
         or "**" in a
         or (a.count("?") > 0 and len(a) > 30)
     )
+
+
+def _is_refusal(answer: str) -> bool:
+    al = answer.strip().lower()
+    return any(p in al for p in _REFUSAL_PATTERNS)
 
 
 def _clean_code_artifact(answer: str) -> str:
@@ -160,25 +176,54 @@ class CommonSenseAgent(BaseAgent):
         raw = self.call_llm(prompt, technique="context_qa", max_tokens=64, temperature=0.0)
         answer = _clean_code_artifact(self.extract_final_answer(raw))
 
+        _NOT_IN_CTX = ("not provide", "not in context", "does not", "cannot", "not found",
+                       "not mention", "not in the", "not specify", "no information", "context does")
+        _context_missing = any(p in answer.lower() for p in _NOT_IN_CTX)
         needs_retry = (
             len(answer) > 100
-            or "not provide" in answer.lower()
-            or "not in context" in answer.lower()
-            or "does not" in answer.lower()
+            or _context_missing
             or answer.lower().startswith(actual_q[:15].lower())
         )
         if needs_retry:
-            raw = self.call_llm(
-                f"The answer IS in the text. Look more carefully.\n"
-                f"Question: {actual_q}\n\n"
-                f"Text: {question[-3000:]}\n\n"
-                "Answer with 1-5 words ONLY:",
-                technique="context_qa_retry",
-                max_tokens=32,
-                temperature=0.0,
-            )
-            answer = _clean_code_artifact(self.extract_final_answer(raw))
+            if _context_missing:
+                
+                trivia_system = (
+                    "You are a pop culture and general knowledge trivia expert. "
+                    "Always give a specific, concise factual answer from your knowledge. "
+                    "Never say 'context does not provide' — just state the fact directly."
+                )
+                _bad = ("context", "does not", "cannot", "not provide", "no information", "not able")
+                _trivia_prompts = [
+                    f"{actual_q}\nReply with ONLY the answer (1-5 words).",
+                    f"TV/film trivia: {actual_q} Give just the factual answer.",
+                    f"From your knowledge of TV shows and films: {actual_q} (1-4 words only)",
+                ]
+                for attempt, tp in enumerate(_trivia_prompts):
+                    dr = self.call_llm(
+                        tp,
+                        technique=f"context_qa_general_{attempt}",
+                        max_tokens=8,
+                        temperature=0.4 * attempt,
+                        system_prompt=trivia_system,
+                    )
+                    da = _clean_code_artifact(self.extract_final_answer(dr))
+                    if da and not _is_refusal(da) and not any(b in da.lower() for b in _bad) and len(da) < 60:
+                        return da
+                return self._open_ended(actual_q)
+            else:
+                raw = self.call_llm(
+                    f"The answer IS in the text. Look more carefully.\n"
+                    f"Question: {actual_q}\n\n"
+                    f"Text: {question[-3000:]}\n\n"
+                    "Answer with 1-5 words ONLY:",
+                    technique="context_qa_retry",
+                    max_tokens=32,
+                    temperature=0.0,
+                )
+                answer = _clean_code_artifact(self.extract_final_answer(raw))
 
+        # to Strip comma-separated years
+        answer = re.sub(r',\s*\d{3,4}\.?$', '', answer).strip()
         return answer
 
     def _context_qa_comprehension(self, question: str) -> str:
