@@ -150,7 +150,19 @@ class BaseAgent:
         raise NotImplementedError
 
     def decomposition(self, question: str) -> str:
-        raise NotImplementedError
+        prompt = (
+            "Read this task and respond with a numbered list, max 15 lines, no code. "
+            "Each line is one task to satisfy: checks and raises (copy any error text if the prompt gives it), "
+            "what to return, any file/db/plot work, libraries they name, weird edge cases.\n\n"
+            f"{question}"
+        )
+        return self.call_llm(
+            prompt,
+            technique="decomposition",
+            temperature=0.0,
+            max_tokens=384,
+            system_prompt="Only output the numbered list. No title paragraph.",
+        )
 
     def retrieval_augmented_reasoning(self, question: str) -> str:
         raise NotImplementedError
