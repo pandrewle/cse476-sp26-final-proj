@@ -10647,16 +10647,16 @@
     "output": "Solution: 13 + 13 - 1 - 1"
   },
   {
-    "output": "Placeholder answer for question 3550"
+    "output": "Solution: (4 * 2) * (2 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3551"
+    "output": "Solution: (5 + 1) * (2 + 2)"
   },
   {
-    "output": "Placeholder answer for question 3552"
+    "output": "Solution: (6 + 2) * (2 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3553"
+    "output": "Solution: (7 - 1) * (2 + 2)"
   },
   {
     "output": "Placeholder answer for question 3554"
@@ -10890,16 +10890,16 @@
     "output": "Try: (4 × 5) + (3 + 1) = 2"
   },
   {
-    "output": "Placeholder answer for question 3631"
+    "output": "Solution: 6 / (1 - 3 / 4)"
   },
   {
-    "output": "Placeholder answer for question 3632"
+    "output": "Solution: (7 * 4) - (3 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3633"
+    "output": "Solution: (8 + 4) * (3 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3634"
+    "output": "Expression: 9 * 3 - 4 +"
   },
   {
     "output": "Placeholder answer for question 3635"
@@ -14900,7 +14900,7 @@
   {
     "output": "Placeholder answer for question 4967"
   },
-   {
+  {
     "output": "Placeholder answer for question 4968"
   },
   {
