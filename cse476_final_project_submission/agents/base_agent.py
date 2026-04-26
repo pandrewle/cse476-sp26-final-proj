@@ -19,22 +19,6 @@ API_BASE = os.getenv("API_BASE", "https://openai.rc.asu.edu/v1")
 MODEL = os.getenv("MODEL_NAME", "qwen3-30b-a3b-instruct-2507")
 
 
-_SAFE_OPS: Dict[str, Any] = {
-    "__builtins__": {},
-    "abs": abs, "round": round, "int": int, "float": float,
-    "min": min, "max": max, "sum": sum, "pow": pow,
-    "math": math,
-}
-
-
-def _safe_eval(expr: str) -> Optional[float]:
-    try:
-        result = eval(expr, _SAFE_OPS, {})  # noqa: S307
-        return float(result)
-    except Exception:
-        return None
-
-
 def load_json(path: Path) -> Any:
     with path.open("r", encoding="utf-8") as fp:
         return json.load(fp)
