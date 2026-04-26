@@ -2,6 +2,10 @@
 
 A multi-agent reasoning system that routes questions across five domains (math, coding, planning, future prediction, common sense) and applies domain-specific inference-time techniques.
 
+## Architecture
+
+`ReasoningAgent` in `agent.py` detects the question domain using keyword heuristics and delegates to the appropriate domain agent. Each domain agent inherits shared LLM infrastructure from `BaseAgent` and implements its own `answer()` method with domain-specific routing and techniques.
+
 ## Requirements
 
 - Python 3.10+
@@ -60,7 +64,3 @@ python cse476_final_project_submission/generate_answer_template.py
 ```
 
 The script automatically retries failed requests (up to 3 times with exponential backoff) and saves partial progress to disk before exiting on a fatal error.
-
-## Architecture
-
-`ReasoningAgent` in `agent.py` detects the question domain using keyword heuristics and delegates to the appropriate domain agent. Each domain agent inherits shared LLM infrastructure from `BaseAgent` and implements its own `answer()` method with domain-specific routing and techniques.
