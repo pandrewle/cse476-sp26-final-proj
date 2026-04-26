@@ -80,8 +80,8 @@ class BaseAgent:
         random.seed(self.config.random_seed)
 
 
-    # Generic inference time techniques (reusable across domains)
-
+    
+    # infrence technqiues 
     def chain_of_thought(self, question: str) -> str:
         prompt = (
             "Think step-by-step to solve the problem. "
@@ -128,10 +128,40 @@ class BaseAgent:
         return extracted.strip()
 
     def verification_pipeline(self, question: str) -> str:
-        raise NotImplementedError
-    
+        initial = self.call_llm(
+                "Solve this questions using reasoning then return you answer as 'Answer: <your answer>'.\n\n" + question, 
+            technique="verification_initial",
+            max_tokens=512
+        )
+        answer = self.extract_final_answer(initial)
+        # time to verify 
+        verifed = self.call_llm(
+            f"Verify that this answer is correct for this questions. The questions is: {question} and the answer is {answer}. If its correct return the  answer else return the correct answer",
+            technique="verification_verify",
+            max_tokens=80
+        )
+        verified_answer = self.extract_final_answer(verifed)
+        return verified_answer
+
     def tree_of_thought(self, question: str) -> str:
-        raise NotImplementedError
+        paths = []
+        for i in range(self.config.tot_beam_width):
+            branch = self.call_llm(f" Try approaching this problem with a different line of reasoning {i+1}. go through it step by step going deep, then return your answer as 'Answer: <your answer>'.\n\n{question}",
+             technique="tree_of_thought_branch", 
+             max_tokens=512)
+            paths.append(branch)
+
+        combined_paths = ""
+        for i, p in enumerate(paths):
+            combined_paths += f"Path {i+1}:\n{p}\n\n"
+
+
+        bestPath = self.call_llm(
+            f"With these different paths, pick the best one that makes the most logical sense. Question : {question}. The paths are : {combined_paths}. Return Answer: <your answer>'.\n\n",
+            technique="tree_of_thought_best",
+            max_tokens=512
+        )
+        return self.extract_final_answer(bestPath)
 
     def decomposition(self, question: str) -> str:
         prompt = (
@@ -166,9 +196,6 @@ class BaseAgent:
     def planning_pipeline(self, question: str) -> str:
         raise NotImplementedError
 
-    # ------------------------------------------------------------------
-    # Output utilities
-    # ------------------------------------------------------------------
 
     def extract_final_answer(self, text: str) -> str:
         t = text.strip()
@@ -193,9 +220,6 @@ class BaseAgent:
     def _normalize(self, text: str) -> str:
         return re.sub(r"\s+", " ", text).strip()
 
-    # ------------------------------------------------------------------
-    # LLM plumbing
-    # ------------------------------------------------------------------
 
     def call_llm(
         self,
