@@ -1,276 +1,276 @@
 [
   {
-    "output": "A. condensation"
+    "output": "# Remove punctuation and convert to lowercase\n        text = re.sub(r'[^\\w\\s]', '', text.lower())\n        # Split into words and remove stopwords and duplicates\n        words = text.split()\n        filtered_words = [word for word in words if word not in STOPWORDS]\n        unique_words = list(dict.fromkeys(filtered_words))\n        # Reconstruct the cleaned text\n        cleaned_text = ' '.join(unique_words)\n        # Analyze sentiment using TextBlob\n        blob = TextBlob(cleaned_text)\n        sentiment = blob.sentiment.polarity\n        # Output the sentiment\n        print(f\"Sentiment: {sentiment}\")"
   },
   {
-    "output": "450"
+    "output": "from scipy import fftpack\n    from matplotlib import pyplot as plt\n    def task_func(arr):\n        row_sums = arr.sum(axis=1)\n        fft_coeffs = fftpack.fft(row_sums)\n        abs_fft_coeffs = np.abs(fft_coeffs)\n\n        fig, ax = plt.subplots()\n        ax.plot(abs_fft_coeffs)\n        ax.set_title('Absolute Values of FFT Coefficients')\n        ax.set_xlabel('Frequency Index')\n        ax.set_ylabel('Magnitude')\n\n        return ax"
   },
   {
-    "output": "Warner Bros. Records"
+    "output": "if not isinstance(df, pd.DataFrame) or df.empty:\n            raise ValueError(\"If the input is not a DataFrame or has no columns\")\n        return skew(df.iloc[:, -1])"
   },
   {
-    "output": "7"
+    "output": "with open(file_path, 'r') as f:\n        data = json.load(f)\n\n    cleaned_data = [{k: v for k, v in d.items() if k != key} for d in data]\n\n    df = pd.DataFrame(cleaned_data)\n\n    df.to_json(file_path, orient='records', indent=2)\n\n    return df"
   },
   {
-    "output": "But perhaps the total population can be inferred from the Buddhist number? Only if we know the"
+    "output": "if not all(np.issubdtype(dtype, np.number) for dtype in df[value_col].dtype):\n            raise TypeError(\"Value has non-numeric values\")\n\n        # Group data by group_col and calculate mean and std for value_col\n        grouped = df.groupby(group_col)[value_col].agg(['mean', 'std']).reset_index()\n\n        # Extract values for plotting\n        groups = grouped[group_col]\n        means = grouped['mean']\n        stds = grouped['std']\n\n        # Set up colors, repeating if necessary\n        colors = [COLORS[i % len(COLORS)] for i in range(len(groups))]\n\n        # Create the bar chart\n        fig, ax = plt.subplots()\n        bars = ax.bar(groups, means, yerr=stds, color=colors, capsize=5)\n\n        # Set labels and title\n        ax.set_xlabel(group_col)\n        ax.set_ylabel(value_col)\n        ax.set_title(f\"Bar chart of {value_col} by {group_col}\")\n\n        return ax"
   },
   {
-    "output": "1939"
+    "output": "try:\n            with urllib.request.urlopen(url) as response:\n                with open(TARGET_FILE, 'wb') as f:\n                    f.write(response.read())\n            with open(TARGET_FILE, 'r', encoding='utf-8') as f:\n                content = f.read()\n            occurrences = len(re.findall(SEARCH_PATTERN, content))\n        except:\n            occurrences = 0\n        finally:\n            if os.path.exists(TARGET_FILE):\n                os.remove(TARGET_FILE)\n        return occurrences"
   },
   {
-    "output": "The host of Wall of Fame known for his partnership with is Donald C. Paup."
+    "output": "np.random.seed(seed)\n    if N >= len(CATEGORIES):\n        categories = np.random.choice(CATEGORIES, size=N, replace=True)\n        # Ensure each category appears at least once\n        for cat in CATEGORIES:\n            if not any(c == cat for c in categories):\n                idx = np.random.choice(N)\n                categories[idx] = cat\n    else:\n        categories = np.random.choice(CATEGORIES, size=N, replace=False)\n\n    x = np.random.randn(N)\n    y = np.random.randn(N)\n\n    df = pd.DataFrame({\"x\": x, \"y\": y, \"category\": categories})\n\n    fig, ax = plt.subplots()\n    scatter = ax.scatter(df[\"x\"], df[\"y\"], c=df[\"category\"].astype('category').cat.codes, cmap='viridis')\n    ax.set_xlabel(\"x\")\n    ax.set_ylabel(\"y\")\n    ax.set_title(\"Scatter plot of x vs y colored by category\")\n\n    # Create legend\n    unique_categories = df[\"category\"].unique()\n    for i, cat in enumerate(unique_categories):\n        ax.scatter([], [], c=plt.cm.viridis(i / len(unique_categories)), label=cat)\n    ax.legend()\n\n    return df, ax"
   },
   {
-    "output": "7"
+    "output": "df = pd.DataFrame(data)\n    filtered_series = df[df['Name'].str.startswith(letter)]['Name']\n    return filtered_series"
   },
   {
-    "output": "221"
+    "output": "int_list = []\n    for item in T1:\n        for elem in item:\n            int_list.append(int(elem))\n\n    num_cols = sum(int_list)\n\n    if seed is not None:\n        np.random.seed(seed)\n\n    data = np.random.randint(0, 100, size=(row_num, num_cols))\n\n    col_names = [f\"Col_{i+1}\" for i in range(num_cols)]\n\n    df = pd.DataFrame(data, columns=col_names)\n    return df"
   },
   {
-    "output": "(C) blue ball"
+    "output": "if not isinstance(start_date, datetime) or not isinstance(end_date, datetime):\n            raise ValueError(\"start_date and end_date must be datetime.datetime instances\")\n        if start_date > end_date:\n            raise ValueError(\"start_date must be earlier than or equal to end_date\")\n\n        random_seed(seed)\n\n        delta = end_date - start_date\n        num_days = delta.days + 1\n\n        random_days = [randint(0, delta.days) for _ in range(num_days)]\n        dates = [start_date + timedelta(days=rd) for rd in random_days]\n\n        return pd.Series(dates)"
   },
   {
-    "output": "True"
+    "output": "if not isinstance(iterations, int) or iterations <= 0:\n        raise ValueError(\"iterations must be a positive integer\")\n    if not isinstance(min_delay, (int, float)) or min_delay <= 0:\n        raise ValueError(\"min_delay must be a positive floating point value\")\n    if not isinstance(max_delay, (int, float)) or max_delay <= 0:\n        raise ValueError(\"max_delay must be a positive floating point value\")\n    if seed is not None:\n        random.seed(seed)\n    messages = []\n    total_delay = 0.0\n    for _ in range(iterations):\n        delay = random.uniform(min_delay, max_delay)\n        time.sleep(delay)\n        messages.append(f\"{delay:.2f} seconds have passed\")\n        total_delay += delay\n    return messages, total_delay"
   },
   {
-    "output": "Children's Memorial Health Institute"
+    "output": "if df.empty:\n        return None\n\n    required_cols = [col_a, col_b, col_c]\n    if not all(col in df.columns for col in required_cols):\n        return None\n\n    for col in required_cols:\n        if not pd.api.types.is_numeric_dtype(df[col]):\n            return None\n\n    filtered_df = df[(df[col_b] > 50) & (df[col_c] == 900)]\n    if filtered_df.empty:\n        return None\n\n    X = filtered_df[col_a].values.reshape(-1, 1)\n    y = filtered_df[col_b].values\n\n    X_train, X_test, y_train, y_test = train_test_split(\n        X, y, test_size=0.2, random_state=seed\n    )\n\n    model = LinearRegression()\n    model.fit(X_train, y_train)\n    predictions = model.predict(X_test)\n\n    return predictions, model"
   },
   {
-    "output": "False"
+    "output": "if not isinstance(df, pd.DataFrame) or 'Letters' not in df.columns:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks the 'Letters' column.\")\n\n    letter_counts = df['Letters'].value_counts().reindex(letters, fill_value=0)\n\n    fig, ax = plt.subplots()\n    ax.bar(letter_counts.index, letter_counts.values)\n    ax.set_xlabel('Letters')\n    ax.set_ylabel('Frequency')\n    ax.set_title('Letter Frequency')\n\n    return ax"
   },
   {
-    "output": "260"
+    "output": "flattened = list(chain.from_iterable(L))\n    data = np.array(flattened).reshape(-1, 1)\n    kmeans = KMeans(n_clusters=3, random_state=42)\n    labels = kmeans.fit_predict(data)\n    import matplotlib.pyplot as plt\n    fig, ax = plt.subplots()\n    ax.scatter(data, [0] * len(data), c=labels, cmap='viridis', alpha=0.7)\n    ax.set_xlabel('Value')\n    ax.set_yticks([])\n    ax.set_title('KMeans Clustering of Flattened Data')\n    return ax"
   },
   {
-    "output": "840"
+    "output": "def task_func(range_start=-10, range_end=10, step=0.1):\n        def generator():\n            x = range_start\n            while x <= range_end:\n                yield (x, np.sin(x), np.cos(x), abs(np.sin(x) - np.cos(x)))\n                x += step\n\n        gen = generator()\n        x_vals, sin_vals, cos_vals, diff_vals = zip(*gen)\n\n        fig, ax = plt.subplots()\n        ax.plot(x_vals, sin_vals, label='sin(x)')\n        ax.plot(x_vals, cos_vals, label='cos(x)')\n        ax.plot(x_vals, diff_vals, label='|sin(x) - cos(x)|')\n        ax.legend()\n        ax.set_xlabel('x')\n        ax.set_ylabel('y')\n        ax.set_title('Sine, Cosine, and Absolute Difference')\n\n        diff_array = np.array(diff_vals)\n        fft_result = fft(diff_array)\n        mean_fft = np.mean(fft_result)\n        median_fft = np.median(fft_result)\n\n        return generator(), ax, abs(mean_fft), abs(median_fft)"
   },
   {
-    "output": "15"
+    "output": "data = {f\"Category_{i+1}\": [randint(integer_range[0], integer_range[1]) for _ in range(num_types)] for i in range(num_types)}\n    df = pd.DataFrame(data)\n    fig, ax = plt.subplots(figsize=(10, 6))\n    df.plot(kind='barh', stacked=True, ax=ax, color=plt.cm.Set3.colors)\n    ax.set_xlabel(\"Values\")\n    ax.set_ylabel(\"Categories\")\n    ax.set_title(\"Horizontal Stacked Bar Chart of Random Integer Values\")\n    plt.tight_layout()\n    return fig, ax"
   },
   {
-    "output": "(C) The"
+    "output": "# Remove URLs starting with http or https\n        text = re.sub(r'https?://\\S+', '', text)\n        # Convert to lowercase and extract words (alphanumeric only)\n        words = re.findall(r'\\b[a-zA-Z]+\\b', text.lower())\n        # Count word frequencies\n        word_counts = Counter(words)\n        # Return top_n most common words as list of tuples\n        return word_counts.most_common(top_n)"
   },
   {
-    "output": "Napoleon"
+    "output": "workbook = xlwt.Workbook()\n    worksheet = workbook.add_sheet('Sheet1')\n\n    # Write header row\n    for col_idx, field in enumerate(FIELDS):\n        worksheet.write(0, col_idx, field)\n\n    # Write data rows\n    for row_idx, row in enumerate(values, start=1):\n        for col_idx, field in enumerate(FIELDS):\n            value = row.get(field, '')\n            worksheet.write(row_idx, col_idx, value)\n\n    # Save workbook\n    abs_path = os.path.abspath(filename)\n    workbook.save(abs_path)\n\n    return abs_path"
   },
   {
-    "output": "(B) little old green snorkeling sweater"
+    "output": "np.random.seed(42)\n    data = np.random.randn(num_samples, num_features)\n    df = pd.DataFrame(data, columns=[f'feature_{i}' for i in range(num_features)])\n    corr_matrix = df.corr()\n    ax = sns.heatmap(corr_matrix, annot=True, fmt='.2f', cmap='coolwarm', square=True, cbar_kws={'shrink': .8})\n    return df, ax"
   },
   {
-    "output": "26"
+    "output": "mean = np.mean(L)\n        median = np.median(L)\n        mode = Counter(L).most_common(1)[0][0]\n        std_dev = np.std(L)\n\n        fig, ax = plt.subplots()\n        ax.hist(L, bins='auto', edgecolor='black')\n        ax.set_title('Histogram of L')\n        ax.set_xlabel('Value')\n        ax.set_ylabel('Frequency')\n\n        return {\n            'mean': mean,\n            'median': median,\n            'mode': mode,\n            'std_dev': std_dev,\n            'plot': ax\n        }"
   },
   {
-    "output": "C. There would be nothing left of the chair."
+    "output": "spec = inspect.getfullargspec(f)\n    result = {\n        'name': f.__name__,\n        'is_lambda': f.__name__ == '<lambda>',\n        'args': spec.args,\n        'defaults': spec.defaults,\n        'annotations': spec.annotations\n    }\n    return result"
   },
   {
-    "output": "False"
+    "output": "if not os.path.isfile(log_file):\n            raise ValueError(f\"Log file {log_file} does not exist.\")\n\n        pattern = re.compile(r'^(.+?): \\[(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2})\\] - (.+)$')\n\n        log_data = []\n        valid_entries = 0\n\n        with open(log_file, 'r') as f:\n            for line_num, line in enumerate(f, 1):\n                line = line.strip()\n                if not line:\n                    continue\n                match = pattern.match(line)\n                if not match:\n                    continue\n                log_type, timestamp_str, message = match.groups()\n                try:\n                    datetime.strptime(timestamp_str, '%Y-%m-%d %H:%M:%S')\n                except ValueError:\n                    continue\n                log_data.append({'type': log_type, 'timestamp': timestamp_str, 'message': message})\n                valid_entries += 1\n\n        if not valid_entries:\n            raise ValueError(\"No valid log entries found.\")\n\n        df = pd.DataFrame(log_data)\n        csv_file = log_file.replace('.log', '.csv')\n        df.to_csv(csv_file, index=False)\n\n        return csv_file"
   },
   {
-    "output": "The exact number is not specified in the text."
+    "output": "if df.empty or not all(col in df.columns for col in ['date', 'value']):\n            raise ValueError(\"If the DataFrame is empty or lacks required columns.\")\n\n        df = df.copy()\n        df['date'] = pd.to_datetime(df['date']).map(pd.Timestamp.toordinal)\n\n        X = df[['date', 'value']].values\n        kmeans = KMeans(n_clusters=n_clusters, random_state=random_state)\n        df['cluster'] = kmeans.fit_predict(X)\n\n        ax = plt.scatter(df['date'], df['value'], c=df['cluster'], cmap='viridis')\n        plt.xlabel('Date (ordinal)')\n        plt.ylabel('Value')\n        plt.title('KMeans Clustering of Value vs Date')\n\n        return plt.gca()"
   },
   {
-    "output": "No"
+    "output": "br = mechanize.Browser()\n    br.set_handle_robots(False)\n    response = br.open(url)\n    br.select_form(nr=0 if form_id is None else int(form_id))\n    for key, value in data.items():\n        br[key] = value\n    submission_response = br.submit()\n    soup = BeautifulSoup(submission_response.read(), 'html.parser')\n    title_tag = soup.find('title')\n    return title_tag.get_text().strip() if title_tag else 'No Title'"
   },
   {
-    "output": "Wolverine/Nick Fury: The Scorpio Connection"
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n    if df.empty:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n    if 'Date' not in df.columns or 'Sales' not in df.columns:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n\n    df = df[['Date', 'Sales']].copy()\n    df['Date'] = pd.to_datetime(df['Date'])\n    df = df.sort_values('Date')\n\n    fig, ax = plt.subplots()\n    ax.plot(df['Date'], df['Sales'], marker='o', linestyle='-', color='b')\n    ax.set_title('Daily Turnover')\n    ax.set_xlabel('Date')\n    ax.set_ylabel('Sales')\n    ax.grid(True)\n\n    return ax"
   },
   {
-    "output": "B. chemical energy into radiant energy"
+    "output": "X_train, X_test, Y_train, Y_test = train_test_split(X, Y, test_size=0.25, random_state=42)\n    model = Sequential()\n    model.add(Dense(10, input_dim=2, activation='sigmoid'))\n    model.compile(loss='binary_crossentropy', optimizer=SGD(learning_rate=0.01))\n    history = model.fit(X_train, Y_train, epochs=100, verbose=0, validation_data=(X_test, Y_test))\n    plt.figure()\n    plt.plot(history.history['loss'], label='Train')\n    plt.plot(history.history['val_loss'], label='Test')\n    plt.title('Model loss')\n    plt.xlabel('Epoch')\n    plt.ylabel('Loss')\n    plt.legend()\n    ax = plt.gca()\n    return model, ax"
   },
   {
-    "output": "C"
+    "output": "if not isinstance(my_dict['array'], np.ndarray):\n            raise TypeError(\"Value under 'array' key must be a numpy array\")\n        scaler = MinMaxScaler()\n        normalized_array = scaler.fit_transform(my_dict['array'].reshape(-1, 1)).flatten()\n        my_dict['normalized_array'] = normalized_array\n        return my_dict"
   },
   {
-    "output": "A. Water can change phase."
+    "output": "if not data_str or not data_str.strip():\n        raise ValueError(\"Data string is empty or contains only whitespace\")\n\n    try:\n        values = pd.Series(data_str.strip().split(separator), dtype='int64')\n    except (ValueError, TypeError) as e:\n        raise ValueError(\"Failed to convert data to integers\") from e\n\n    fig, ax = plt.subplots()\n    ax.hist(values, bins=bins, rwidth=0.9, color='#607c8e', grid=True)\n    ax.grid(True)\n\n    return values, ax"
   },
   {
-    "output": "1430"
+    "output": "series1 = data_dict[data_keys[0]]\n    series2 = data_dict[data_keys[1]]\n    corr, _ = stats.pearsonr(series1, series2)\n    fig, ax = plt.subplots()\n    ax.scatter(series1, series2)\n    ax.set_xlabel(data_keys[0])\n    ax.set_ylabel(data_keys[1])\n    return corr, ax"
   },
   {
-    "output": "D. respiratory"
+    "output": "num_words = np.random.randint(MIN_WORDS, MAX_WORDS + 1)\n\n        if not (MIN_WORDS <= num_words <= MAX_WORDS):\n            raise ValueError(\"Generated sentence length is outside the allowed range\")\n\n        half_size = (num_words + 1) // 2\n        first_half = [random.choice(WORDS_POOL) for _ in range(half_size)]\n\n        if num_words % 2 == 0:\n            second_half = first_half[::-1]\n        else:\n            second_half = first_half[-2::-1]\n\n        palindrome_words = first_half + second_half\n        sentence = ' '.join(palindrome_words)\n\n        return sentence"
   },
   {
-    "output": "gradients of microscopic potentials"
+    "output": "class CustomJSONEncoder(json.JSONEncoder):\n        def default(self, obj):\n            if isinstance(obj, datetime):\n                return obj.isoformat()\n            if isinstance(obj, np.ndarray):\n                return obj.tolist()\n            if isinstance(obj, Decimal):\n                return float(obj)\n            return super().default(obj)\n\n        try:\n            return json.dumps(my_obj, cls=CustomJSONEncoder)\n        except (TypeError, ValueError) as e:\n            raise TypeError(\"If an object of an unsupported type is encountered that cannot be serialized by both the custom and default JSON encoders.\") from e"
   },
   {
-    "output": "Madagascar"
+    "output": "# Convert the dictionary to a DataFrame\n        df = pd.DataFrame(data_dict)\n\n        # Initialize the MinMaxScaler\n        scaler = MinMaxScaler()\n\n        # Fit and transform the data\n        scaled_data = scaler.fit_transform(df)\n\n        # Convert back to DataFrame with original column names\n        scaled_df = pd.DataFrame(scaled_data, columns=df.columns)\n\n        # Plot the scaled data\n        ax = scaled_df.plot(title=PLOT_TITLE, figsize=(10, 6))\n        plt.ylabel(\"Scaled Value\")\n        plt.xlabel(\"Index\")\n        plt.grid(True)\n\n        return scaled_df, ax"
   },
   {
-    "output": "raven"
+    "output": "if seed is not None:\n        random.seed(seed)\n\n    modified_strings = []\n    for s in data_list:\n        if not s:\n            modified_strings.append(s)\n            continue\n        parts = [part.strip() for part in s.split(',') if part.strip()]\n        if len(parts) <= 1:\n            modified_strings.append(s)\n            continue\n        to_remove = random.choice(parts)\n        modified = s.replace(to_remove, '', 1).replace(',,', ',', 1).strip(', ')\n        modified_strings.append(modified)\n\n    return pd.DataFrame({\n        'Original String': data_list,\n        'Modified String': modified_strings\n    })"
   },
   {
-    "output": "221"
+    "output": "scaler = MinMaxScaler()\n    scaled_data = scaler.fit_transform(l.reshape(-1, 1))\n    return pd.DataFrame(scaled_data, columns=['Scaled Values'])"
   },
   {
-    "output": "Breakfast at Tiffany's"
+    "output": "ip_pattern = re.compile(r'\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b')\n    ip_counter = Counter()\n\n    for root, _, files in os.walk(folder_path):\n        for file in files:\n            file_path = os.path.join(root, file)\n            if not os.path.isfile(file_path):\n                continue\n            try:\n                with open(file_path, 'r', encoding='utf-8') as f:\n                    content = f.read()\n                    ips = ip_pattern.findall(content)\n                    ip_counter.update(ips)\n            except (IOError, OSError):\n                continue\n\n    return dict(ip_counter)"
   },
   {
-    "output": "60"
+    "output": "# Ensure source and target directories exist\n        if not os.path.exists(source_dir):\n            raise FileNotFoundError(f\"Source directory not found: {source_dir}\")\n        if not os.path.exists(target_dir):\n            os.makedirs(target_dir)\n\n        # Define the archive path\n        archive_path = os.path.join(target_dir, archive_name)\n\n        # Create a new zip archive\n        with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as zipf:\n            # Iterate over all files in the source directory\n            for filename in os.listdir(source_dir):\n                file_path = os.path.join(source_dir, filename)\n                # Check if it's a file and has the '_processed' suffix\n                if os.path.isfile(file_path) and filename.endswith('_processed'):\n                    # Add the file to the archive with its basename\n                    zipf.write(file_path, arcname=filename)\n\n        return archive_path"
   },
   {
-    "output": "120"
+    "output": "flattened = list(chain.from_iterable(\n        x if isinstance(x, (list, tuple)) else [x] for item in L\n        for x in (item if isinstance(item, (list, tuple)) else [item])\n    ))\n    mean = np.mean(flattened)\n    variance = np.var(flattened)\n    return {'mean': mean, 'variance': variance}"
   },
   {
-    "output": "A. to perform repetitive tasks"
+    "output": "if not data:\n            return {\n                'sum': 0,\n                'mean': np.nan,\n                'min': np.inf,\n                'max': -np.inf,\n                'plot': None\n            }\n\n        df = pd.DataFrame(data, columns=['date', 'temperature', 'humidity', 'wind_speed', 'precipitation'])\n        column_data = df[column].values\n\n        result = {\n            'sum': np.sum(column_data),\n            'mean': np.mean(column_data),\n            'min': np.min(column_data),\n            'max': np.max(column_data)\n        }\n\n        plt.figure(figsize=(8, 5))\n        plot = plt.hist(column_data, bins=20, edgecolor='black', alpha=0.7)\n        plt.title(f'Histogram of {column}')\n        plt.xlabel(column)\n        plt.ylabel('Frequency')\n        plt.tight_layout()\n\n        result['plot'] = plot[2]  # BarContainer object\n\n        return result"
   },
   {
-    "output": "The Addams Family"
+    "output": "# Split text into sentences using regex to handle sentence endings\n        sentences = re.split(r'[.!?]+', text)\n        # Remove empty strings and strip whitespace\n        sentences = [s.strip() for s in sentences if s.strip()]\n\n        # Initialize dictionary to store sentence number and word count\n        sentence_word_count = {}\n\n        # Process each sentence\n        for i, sentence in enumerate(sentences, 1):\n            # Split sentence into words and convert to lowercase\n            words = sentence.lower().split()\n            # Filter out stopwords\n            filtered_words = [word for word in words if word not in STOPWORDS]\n            # Count remaining words\n            word_count = len(filtered_words)\n            # Only include non-empty sentences\n            if word_count > 0:\n                sentence_key = f\"Sentence {i}\"\n                sentence_word_count[sentence_key] = word_count\n\n        # Create and return pandas Series from the dictionary\n        return pd.Series(sentence_word_count)"
   },
   {
-    "output": "B. a tornado"
+    "output": "with urllib.request.urlopen(url_str) as response:\n        data = response.read().decode('utf-8')\n    json_data = json.loads(data)\n    with gzip.open(file_path, 'wt', encoding='utf-8') as f:\n        json.dump(json_data, f)\n    return file_path"
   },
   {
-    "output": "Argentina"
+    "output": "dll_name = os.path.basename(filepath)\n    ctypes.CDLL(filepath)\n    dll_dir = os.path.dirname(filepath)\n    dll_pattern = os.path.join(dll_dir, \"*.dll\")\n    dll_files = glob.glob(dll_pattern)\n    for dll_file in dll_files:\n        if os.path.basename(dll_file) != dll_name:\n            shutil.move(dll_file, destination_dir)\n    return dll_name"
   },
   {
-    "output": "(D) 01/28/2017"
+    "output": "source_path = os.path.join(DIRECTORY, filename)\n        backup_path = os.path.join(BACKUP_DIRECTORY, filename)\n\n        if not os.path.isfile(source_path):\n            return -1\n\n        try:\n            shutil.copy2(source_path, backup_path)\n        except Exception:\n            return -1\n\n        try:\n            result = subprocess.run([sys.executable, backup_path], capture_output=True, text=True)\n            return result.returncode\n        except Exception:\n            return -1"
   },
   {
-    "output": "decreasing plurality"
+    "output": "if 'Age' not in df.columns or 'Weight' not in df.columns:\n        raise KeyError(\"KeyError: If the input DataFrame does not contain the required columns 'Age' and 'Weight'.\")\n    filtered_df = df[(df['Age'] < age) & (df['Weight'] > weight)]\n    if filtered_df.empty:\n        return pd.DataFrame(columns=df.columns)\n    numerical_cols = filtered_df.select_dtypes(include=[np.number]).columns\n    scaler = StandardScaler()\n    standardized_values = scaler.fit_transform(filtered_df[numerical_cols])\n    standardized_df = pd.DataFrame(standardized_values, columns=numerical_cols, index=filtered_df.index)\n    return standardized_df"
   },
   {
-    "output": "- Dave:"
+    "output": "X_train, X_test, y_train, y_test = train_test_split(feature.values.reshape(-1, 1), target, test_size=0.2, random_state=42)\n    model = LogisticRegression()\n    model.fit(X_train, y_train)\n    y_pred = model.predict(X_test)\n    cm = confusion_matrix(y_test, y_pred)\n    fig, ax = plt.subplots()\n    ax.imshow(cm, interpolation='nearest', cmap=plt.cm.Blues)\n    ax.set_title('Confusion Matrix')\n    ax.set_xlabel('Predicted')\n    ax.set_ylabel('Actual')\n    thresh = cm.max() / 2.0\n    for i in range(cm.shape[0]):\n        for j in range(cm.shape[1]):\n            ax.text(j, i, format(cm[i, j], 'd'),\n                    ha=\"center\", va=\"center\",\n                    color=\"white\" if cm[i, j] > thresh else \"black\")\n    return cm, ax"
   },
   {
-    "output": "18"
+    "output": "if not hex_keys:\n            raise ValueError(\"hex_keys must not be empty\")\n        for key in hex_keys:\n            if not isinstance(key, str) or not key:\n                raise ValueError(\"All keys must be non-empty strings\")\n            if not all(c in '0123456789abcdefABCDEF' for c in key):\n                raise ValueError(\"Contains invalid hexadecimal strings\")\n        random.seed(seed)\n        selected_key = random.choice(hex_keys)\n        float_value = struct.unpack('!f', bytes.fromhex(selected_key))[0]\n        md5_hash = hashlib.md5(str(float_value).encode()).hexdigest()\n        return md5_hash"
   },
   {
-    "output": "World War II"
+    "output": "try:\n        network = ipaddress.IPv4Network(ip_range, strict=False)\n    except ValueError as e:\n        raise ValueError(\"Invalid IP range provided.\") from e\n\n    active_ips = []\n    for ip in network.hosts():\n        ip_str = str(ip)\n        try:\n            response = requests.get(f\"http://{ip_str}\", timeout=timeout)\n            if response.status_code == 200:\n                active_ips.append(ip_str)\n        except requests.RequestException:\n            continue\n\n    return active_ips"
   },
   {
-    "output": "B. Identify the problem, explore possible solutions, select a solution, and evaluate the solution."
+    "output": "hex_float = random.choice(hex_keys)\n        float_num = struct.unpack('>f', bytes.fromhex(hex_float))[0]\n        encoded_bytes = str(float_num).encode('utf-8')\n        return encoded_bytes"
   },
   {
-    "output": "67"
+    "output": "if not data or not all(key in student for student in data.values() for key in ['Name', 'Age', 'Scores']):\n            raise ValueError(\"If the dictionary does not have the required keys.\")\n\n        df = pd.DataFrame(data.values())\n        df = df.sort_values(by=['Name', 'Age'], ascending=[True, True])\n\n        avg_scores = df['Scores'].apply(lambda x: sum(x) / len(x) if x else 0)\n        avg_scores = pd.Series(avg_scores, index=df['Name'])\n\n        ages = df['Age'].tolist()\n        if not ages:\n            most_common_age = None\n        else:\n            age_counts = Counter(ages)\n            most_common_age = age_counts.most_common(1)[0][0]\n\n        return df, avg_scores, most_common_age"
   },
   {
-    "output": "7000"
+    "output": "arr = np.random.randint(low=1, high=101, size=ARRAY_SIZE)\n    mean = np.mean(arr)\n    std = np.std(arr)\n    fig, ax = plt.subplots()\n    ax.hist(arr, bins=50, edgecolor='black', alpha=0.7)\n    ax.axvline(mean, color='red', linestyle='--')\n    ax.axvline(mean + std, color='purple', linestyle='--')\n    ax.axvline(mean - std, color='purple', linestyle='--')\n    ax.set_xlabel('Val')\n    ax.set_ylabel('Freq')\n    ax.set_title('Histogram of Random Values')\n    return arr, mean, std, ax"
   },
   {
-    "output": "A. shivering in cold temperatures"
+    "output": "public_key, private_key = rsa.newkeys(2048)\n        zip_filename = \"encrypted_files.zip\"\n\n        with zipfile.ZipFile(zip_filename, 'w', zipfile.ZIP_DEFLATED) as zipf:\n            for root, _, files in os.walk(directory):\n                for file in files:\n                    file_path = os.path.join(root, file)\n                    with open(file_path, 'rb') as f:\n                        file_data = f.read()\n\n                    # Encrypt file data with RSA public key\n                    encrypted_data = rsa.encrypt(file_data, public_key)\n\n                    # Save encrypted data to zip with original filename\n                    arcname = os.path.relpath(file_path, directory)\n                    zipf.writestr(arcname, encrypted_data)\n\n        return public_key, zip_filename"
   },
   {
-    "output": "A. wind energy"
+    "output": "merged_list = []\n    for lst in list_of_lists:\n        merged_list.extend(lst)\n\n    # Reshape for sklearn OneHotEncoder\n    merged_array = np.array(merged_list).reshape(-1, 1)\n\n    # Initialize and fit the encoder\n    encoder = OneHotEncoder(sparse_output=False, handle_unknown='ignore')\n    one_hot = encoder.fit_transform(merged_array)\n\n    return one_hot"
   },
   {
-    "output": "The LA Galaxy were not suspended."
+    "output": "response = requests.get(csv_url)\n    if response.status_code != 200:\n        raise Exception(\"If the response status code is not 200.\")\n    data = StringIO(response.text)\n    df = pd.read_csv(data)\n    df_sorted = df.sort_values(by=sort_by_column)\n    return df_sorted"
   },
   {
-    "output": "False"
+    "output": "context = ssl.create_default_context()\n    conn = http.client.HTTPSConnection(SERVER_NAME, SERVER_PORT, context=context)\n    try:\n        conn.request(\"GET\", path)\n        response = conn.getresponse()\n        return response.read().decode('utf-8')\n    except ssl.SSLError as e:\n        raise e\n    finally:\n        conn.close()"
   },
   {
-    "output": "Bahrain"
+    "output": "np.random.seed(rng_seed)\n    if start_year > end_year:\n        raise ValueError(\"start_year must be less than or equal to end_year\")\n    if not email_domain or not isinstance(email_domain, str):\n        raise ValueError(\"email_domain must be a non-empty string\")\n    if not latin_names or not other_names:\n        raise ValueError(\"name lists must contain at least one name\")\n\n    all_names = latin_names + other_names\n    ids = np.random.choice(range(1, 101), size=100, replace=False)\n\n    def normalize_name(name):\n        name = name.encode('latin1').decode('utf-8', 'ignore')\n        name = ''.join(c if c.isalnum() or c.isspace() else '' for c in name)\n        return name\n\n    names = [normalize_name(np.random.choice(all_names)) for _ in range(100)]\n\n    birth_years = np.random.randint(start_year, end_year + 1, size=100)\n    birth_months = np.random.randint(1, 13, size=100)\n    birth_days = np.random.randint(1, 29, size=100)\n\n    dates_of_birth = [\n        datetime(year=int(y), month=int(m), day=int(d))\n        for y, m, d in zip(birth_years, birth_months, birth_days)\n    ]\n\n    emails = [\n        f\"{name.lower()}{year}@{email_domain}\"\n        for name, year in zip(names, birth_years)\n    ]\n\n    df = pd.DataFrame({\n        'ID': ids,\n        'Name': names,\n        'Date of Birth': dates_of_birth,\n        'Email': emails\n    })\n\n    df['Date of Birth'] = pd.to_datetime(df['Date of Birth'])\n    return df"
   },
   {
-    "output": "15 times"
+    "output": "product = np.tensordot(P, T, axes=([1], [0]))\n    flattened = product.reshape(product.shape[0], -1)\n    kmeans = KMeans(n_clusters=n_clusters, random_state=random_state, n_init=n_init)\n    cluster_labels = kmeans.fit_predict(flattened)\n    from sklearn.decomposition import PCA\n    pca = PCA(n_components=2, random_state=random_state)\n    reduced_data = pca.fit_transform(flattened)\n    fig, ax = plt.subplots(figsize=(8, 6))\n    scatter = ax.scatter(reduced_data[:, 0], reduced_data[:, 1], c=cluster_labels, cmap='viridis', alpha=0.6)\n    ax.set_title('KMeans Clustering Visualization')\n    ax.set_xlabel('First Principal Component')\n    ax.set_ylabel('Second Principal Component')\n    plt.colorbar(scatter, ax=ax)\n    return cluster_labels, ax"
   },
   {
-    "output": "20"
+    "output": "if rng_seed is not None:\n            seed(rng_seed)\n        data = []\n        for team in teams:\n            goals_scored = randint(0, goals)\n            penalty_cost = randint(0, penalties) * penalty_cost\n            data.append({'Team': team, 'Goals': goals_scored, 'Penalty Cost': penalty_cost})\n        df = pd.DataFrame(data)\n        fig, ax = plt.subplots()\n        df.plot(kind='bar', x='Team', y=['Goals', 'Penalty Cost'], ax=ax)\n        ax.set_ylabel('Goals and Penalty Cost')\n        ax.set_title('Football Match Results')\n        return df, ax"
   },
   {
-    "output": "(C) Ambiguous"
+    "output": "if len(data) < 2:\n        return float('nan')\n\n        # Convert scores from string to float\n        scores = pd.to_numeric(data['scores'], errors='coerce')\n\n        # Encode grades into numerical values based on rank order\n        grade_order = data['grades'].dropna().unique()\n        grade_to_num = {grade: i for i, grade in enumerate(sorted(grade_order))}\n        encoded_grades = data['grades'].map(grade_to_num)\n\n        # Compute Pearson correlation coefficient\n        correlation, _ = pearsonr(scores.dropna(), encoded_grades.dropna())\n\n        return correlation"
   },
   {
-    "output": "30"
+    "output": "if seed is not None:\n        random.seed(seed)\n\n    data = []\n    for _ in range(num_entries):\n        user = random.choice(USERS)\n        action = random.choice(['login', 'logout', 'upload', 'download', 'delete'])\n        days_ago = random.randint(0, 6)\n        base_time = datetime.now() - timedelta(days=days_ago)\n        seconds = random.randint(0, 86399)\n        timestamp = base_time + timedelta(seconds=seconds)\n        data.append({\n            'user': user,\n            'action': action,\n            'timestamp': timestamp.isoformat()\n        })\n\n    with open(file_path, 'w') as f:\n        json.dump(data, f, indent=2)\n\n    return file_path"
   },
   {
-    "output": "C. grow a thicker coat of fur"
+    "output": "if not isinstance(df, pd.DataFrame) or 'Name' not in df.columns:\n        return \"Invalid input\"\n\n    # Drop duplicates based on 'Name' to ensure unique names\n    df_unique = df.drop_duplicates(subset='Name')\n\n    # Create a figure with two subplots\n    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 6))\n\n    # Histogram of scores\n    ax1.hist(df_unique['Score'], bins=20, edgecolor='black', alpha=0.7)\n    ax1.set_title(\"Histogram of Scores\")\n    ax1.set_xlabel(\"Score\")\n    ax1.set_ylabel(\"Frequency\")\n\n    # Boxplot of scores by country\n    sns.boxplot(data=df_unique, x='Country', y='Score', ax=ax2)\n    ax2.set_title(\"Boxplot of Scores by Country\")\n    ax2.set_xlabel(\"Country\")\n    ax2.set_ylabel(\"Score\")\n\n    # Adjust layout to prevent overlap\n    plt.tight_layout()\n\n    return fig"
   },
   {
-    "output": "A. Archaebacteria"
+    "output": "X = data[columns]\n    y = data[target_column]\n    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\n    model = LogisticRegression(max_iter=1000)\n    model.fit(X_train, y_train)\n    y_pred = model.predict(X_test)\n    accuracy = accuracy_score(y_test, y_pred)\n    return accuracy"
   },
   {
-    "output": "False"
+    "output": "# Calculate Z-scores for each row\n        z_scores = pd.DataFrame(zscore(data_matrix, axis=1), columns=[f'Feature {i+1}' for i in range(data_matrix.shape[1])])\n\n        # Add the mean of Z-scores per row as a new column\n        z_scores['Mean'] = z_scores.mean(axis=1)\n\n        # Calculate the correlation matrix of the Z-scores\n        corr_matrix = z_scores.corr()\n\n        # Create a heatmap of the correlation matrix\n        ax = sns.heatmap(corr_matrix, annot=True, fmt=\".2f\", cmap='coolwarm', square=True, cbar_kws={\"shrink\": .8})\n\n        return z_scores, ax"
   },
   {
-    "output": "21"
+    "output": "if days_in_past < 0:\n        raise ValueError(\"days_in_past must be non-negative\")\n    today = datetime.now(pytz.UTC).date()\n    target_date = today - timedelta(days=days_in_past)\n    weekday_index = target_date.weekday()\n    return calendar.day_name[weekday_index]"
   },
   {
-    "output": "Green Bay is in Wisconsin."
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"If the input is not a DataFrame, or if the DataFrame is empty.\")\n    if df.empty:\n        raise ValueError(\"If the input is not a DataFrame, or if the DataFrame is empty.\")\n    pca = PCA(n_components=2)\n    components = pca.fit_transform(df)\n    result_df = pd.DataFrame(components, columns=['Principal Component 1', 'Principal Component 2'])\n    fig, ax = plt.subplots()\n    ax.scatter(components[:, 0], components[:, 1])\n    ax.set_title('2 Component PCA')\n    ax.set_xlabel('Principal Component 1')\n    ax.set_ylabel('Principal Component 2')\n    return result_df, ax"
   },
   {
-    "output": "18"
+    "output": "if path_to_append not in sys.path:\n        sys.path.append(path_to_append)\n    conn = sqlite3.connect(database)\n    try:\n        conn.execute(\"\"\"\n            CREATE TABLE IF NOT EXISTS paths (\n                path TEXT PRIMARY KEY\n            )\n        \"\"\")\n        conn.execute(\"INSERT OR IGNORE INTO paths (path) VALUES (?)\", (path_to_append,))\n        conn.commit()\n    finally:\n        conn.close()\n    return path_to_append"
   },
   {
-    "output": "Mozart"
+    "output": "if hex_key is None:\n            hex_key = random.choice(KEYS)\n        float_value = struct.unpack('!f', bytes.fromhex(hex_key))[0]\n        rounded_float = round(float_value, 2)\n        return rounded_float"
   },
   {
-    "output": "27"
+    "output": "if not os.path.exists(source_directory):\n        raise OSError(f\"Source directory does not exist: {source_directory}\")\n\n    Path(target_directory).mkdir(parents=True, exist_ok=True)\n\n    zip_path = os.path.join(target_directory, f\"{zip_name}.zip\")\n\n    with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as zipf:\n        valid_extensions = {'.txt', '.docx', '.xlsx', '.csv'}\n        for ext in valid_extensions:\n            pattern = os.path.join(source_directory, f\"*{ext}\")\n            for file_path in glob.glob(pattern):\n                if os.path.isfile(file_path):\n                    arcname = os.path.basename(file_path)\n                    zipf.write(file_path, arcname=arcname)\n\n    return zip_path"
   },
   {
-    "output": "organic composition of capital"
+    "output": "data = {}\n        for col in range(columns):\n            col_name = f'col{col}'\n            dtype = choice(DATA_TYPES)\n            if dtype == str:\n                data[col_name] = [\"\".join(np.random.choice(list('abcdefghijklmnopqrstuvwxyz'), size=5)) for _ in range(rows)]\n            elif dtype == int:\n                data[col_name] = np.random.randint(0, 10, size=rows).tolist()\n            elif dtype == float:\n                data[col_name] = np.random.randint(0, 10, size=rows).astype(float).tolist()\n            elif dtype == list:\n                data[col_name] = [np.random.randint(0, 10, size=np.random.randint(1, 6)).tolist() for _ in range(rows)]\n            elif dtype == tuple:\n                data[col_name] = [tuple(np.random.randint(0, 10, size=np.random.randint(1, 6)).tolist()) for _ in range(rows)]\n            elif dtype == dict:\n                data[col_name] = [dict(zip(np.random.randint(0, 10, size=np.random.randint(1, 6)), np.random.randint(0, 10, size=np.random.randint(1, 6)))) for _ in range(rows)]\n            elif dtype == set:\n                data[col_name] = [set(np.random.randint(0, 10, size=np.random.randint(1, 6))) for _ in range(rows)]\n        return pd.DataFrame(data)"
   },
   {
-    "output": "350"
+    "output": "df = pd.DataFrame(d)\n    X = df[['x', 'y']]\n    y = df[target]\n    model = LinearRegression()\n    model.fit(X, y)\n    return model"
   },
   {
-    "output": "Andrea Bocelli became blind at the age of 12."
+    "output": "np.random.seed(seed)\n    sample = np.random.normal(mu, sigma, sample_size)\n    fig, ax = plt.subplots()\n    kde = stats.gaussian_kde(sample)\n    x = np.linspace(ax.get_xlim()[0], ax.get_xlim()[1], 100)\n    ax.plot(x, kde(x))\n    return ax"
   },
   {
-    "output": "Shen Kuo"
+    "output": "# Preprocess the text: remove punctuation, convert to lowercase, split into words\n        words = re.findall(r'\\b[a-zA-Z]+\\b', text.lower())\n\n        # Remove stopwords\n        stop_words = set(stopwords.words('english'))\n        words = [word for word in words if word not in stop_words]\n\n        # Remove duplicate consecutive words\n        cleaned_words = []\n        for word in words:\n            if not cleaned_words or cleaned_words[-1] != word:\n                cleaned_words.append(word)\n\n        # Create co-occurrence matrix using CountVectorizer with n-grams\n        vectorizer = CountVectorizer(ngram_range=(1, 1), token_pattern=r'\\b[a-zA-Z]+\\b')\n        word_matrix = vectorizer.fit_transform([' '.join(cleaned_words)])\n        feature_names = vectorizer.get_feature_names_out()\n\n        # Build co-occurrence matrix\n        co_occurrence = np.zeros((len(feature_names), len(feature_names)))\n        word_indices = {word: idx for idx, word in enumerate(feature_names)}\n\n        for i, word in enumerate(cleaned_words):\n            idx = word_indices[word]\n            # Look at context window of size n\n            start = max(0, i - n)\n            end = min(len(cleaned_words), i + n + 1)\n            for j in range(start, end):\n                if i != j:\n                    other_word = cleaned_words[j]\n                    if other_word in word_indices:\n                        other_idx = word_indices[other_word]\n                        co_occurrence[idx, other_idx] += 1\n\n        # Convert to DataFrame\n        df = pd.DataFrame(co_occurrence, index=feature_names, columns=feature_names)\n\n        # Plot the co-occurrence matrix\n        fig, ax = plt.subplots(figsize=(10, 8))\n        im = ax.imshow(df.values, cmap='Blues', aspect='auto')\n        ax.set_title('Co-occurrence Matrix')\n        ax.set_xlabel('Words')\n        ax.set_ylabel('Words')\n\n        # Add text annotations\n        for i in range(len(df)):\n            for j in range(len(df)):\n                text = ax.text(j, i, f'{df.iloc[i, j]:.0f}',\n                               ha=\"center\", va=\"center\", color=\"black\")\n\n        # Add colorbar\n        plt.colorbar(im, ax=ax)\n\n        # Adjust layout\n        plt.tight_layout()\n\n        return df, ax"
   },
   {
-    "output": "Sir Robert Walpole"
+    "output": "(feast a c)\n(succumb a)\n(feast b c)\n(succumb b)\n(attack c)\n(overcome c e)\n(attack b)\n(overcome b d)"
   },
   {
-    "output": "D. 210 km/h"
+    "output": "(pick-up red)\n(stack red blue)\n(pick-up blue)\n(stack blue yellow)\n(pick-up yellow)\n(stack yellow orange)"
   },
   {
-    "output": "India"
+    "output": "(clip o10 o4 o7)\n(wretched o4 o7 o8 o1)\n(tightfisted o10 o4 o8)\n(clip o10 o5 o8)\n(wretched o5 o8 o9 o2)\n(tightfisted o10 o5 o9)\n(memory o1 o7 o8)\n(paltry o10 o1 o8)\n(wretched o6 o9 o7 o3)\n(tightfisted o10 o6 o7)"
   },
   {
-    "output": "C. a graduated cylinder and a balance"
+    "output": "Solution: (11 - 7) * (4 + 1)"
   },
   {
-    "output": "145"
+    "output": "That uses all numbers exactly once, only +, and no parentheses needed"
   },
   {
-    "output": "22"
+    "output": "Try: (13 - 1) * (7 - 4) = 12 * 3"
   },
   {
-    "output": "True"
+    "output": "That uses: 8,"
   },
   {
-    "output": "In many math problems, when it says \"more than X\" and asks for a calculation,"
+    "output": "Alternative: (9 - 1) * (8 / 4) = 8 * 2 = 16"
   },
   {
-    "output": "25"
+    "output": "Solution: (11 + 1) * (8 / 4)"
   },
   {
-    "output": "B. muscular movement"
+    "output": "Try: (8"
   },
   {
-    "output": "1962"
+    "output": "Solution: (13 - 1) * (8 / 4)"
   },
   {
-    "output": "Peter Parker and his origin as a superhero bitten by a radioactive/genetically altered spider"
+    "output": "Try: (10 - 4) * (9 - 1) = 6 * 8 = 48 → too big."
   },
   {
-    "output": "D. circulatory system"
+    "output": "Try: (9 - 1) = 8, (11 - 4) = 7 →"
   },
   {
-    "output": "A. heat insulation"
+    "output": "Solution: 12 * ((9 - 1) / 4)"
   },
   {
-    "output": "320"
+    "output": "36 - 13 = 23, 23 + 1 = 24 →"
   },
   {
-    "output": "5600"
+    "output": "Try: 10 * (1 + 4) -"
   },
   {
-    "output": "Alice has the black ball."
+    "output": "Solution: (11 - 1) * (10 - 4)"
   },
   {
-    "output": "19"
+    "output": "Try: (12 + 1) * (4 - 10) = 13 * (-"
   },
   {
-    "output": "1989"
+    "output": "12 / 6"
   },
   {
-    "output": "(A) 04/27/2004"
+    "output": "Solution: 5 * (5 - 1 / 5)"
   },
   {
-    "output": "No"
+    "output": "Try: 5 * (6 - 1) - 5 = 5 *"
   },
   {
     "output": "Simply Red"
@@ -8511,226 +8511,226 @@
     "output": "if not file_list:\n            return None\n        selected_file = random.choice(file_list)\n        file_path = os.path.join(directory, selected_file)\n        if not os.path.isfile(file_path):\n            return None\n        try:\n            result = subprocess.run([file_path], capture_output=True, text=True)\n            return result.returncode\n        except Exception:\n            return None"
   },
   {
-    "output": "Placeholder answer for question 2838"
+    "output": "if not isinstance(data, pd.DataFrame):\n        raise TypeError(\"The function will raise an error if the input data is not pandas DataFrame\")\n\n    data[key] = np.random.uniform(low=min_value, high=max_value, size=len(data))\n\n    return data"
   },
   {
-    "output": "Placeholder answer for question 2839"
+    "output": "# Create a DataFrame to hold the data for plotting\n        df = pd.DataFrame({\n            'value': pd.concat([s1, s2], ignore_index=True),\n            'series': ['s1'] * len(s1) + ['s2'] * len(s2)\n        })\n\n        # Create the swarm plot\n        ax = sns.swarmplot(data=df, x='series', y='value', palette='Set2')\n\n        # Find the intersection of unique values between s1 and s2\n        intersection = set(s1.unique()) & set(s2.unique())\n        intersection_count = len(intersection)\n\n        # Highlight the intersecting data points with red dashed lines\n        for val in intersection:\n            # Draw a red dashed line at each intersecting value\n            ax.axhline(y=val, color='red', linestyle='--', linewidth=1)\n\n        # Return the Axes object and the count of unique intersecting points\n        return ax, intersection_count"
   },
   {
-    "output": "Placeholder answer for question 2840"
+    "output": "random.seed(seed)\n        selected_words = random.choices(WORDS, k=n)\n        data = {\"words\": selected_words}\n        with open(file_name, 'w') as f:\n            json.dump(data, f)\n        return file_name"
   },
   {
-    "output": "Placeholder answer for question 2841"
+    "output": "if not os.path.isfile(config_path):\n            raise FileNotFoundError(f\"Configuration file not found: {config_path}\")\n        with open(config_path, 'r') as file:\n            config = json.load(file)\n        return config"
   },
   {
-    "output": "Placeholder answer for question 2842"
+    "output": "# Identify duplicate points\n        duplicates = df[df.duplicated(keep=False)]\n        duplicate_counts = Counter(map(tuple, duplicates.values))\n\n        # Drop duplicates to get unique points for clustering\n        unique_df = df.drop_duplicates()\n\n        # Perform KMeans clustering on unique points\n        kmeans = KMeans(n_clusters=n_clusters, random_state=random_state, n_init=n_init)\n        cluster_labels = kmeans.fit_predict(unique_df)\n\n        # Add cluster labels to the unique DataFrame\n        unique_df = unique_df.copy()\n        unique_df['cluster'] = cluster_labels\n\n        # Create scatter plot\n        fig, ax = plt.subplots()\n        scatter = ax.scatter(unique_df.iloc[:, 0], unique_df.iloc[:, 1], c=cluster_labels, cmap='viridis', alpha=0.6)\n        ax.set_title('KMeans Clustering of Unique Points')\n        ax.set_xlabel(df.columns[0])\n        ax.set_ylabel(df.columns[1])\n        plt.colorbar(scatter, ax=ax)\n\n        return duplicate_counts, unique_df, ax"
   },
   {
-    "output": "Placeholder answer for question 2843"
+    "output": "if not os.path.exists(source_directory):\n            raise FileNotFoundError(f\"Source directory not found: {source_directory}\")\n\n        if not os.path.exists(target_directory):\n            os.makedirs(target_directory)\n\n        extensions = {\".txt\", \".docx\", \".xlsx\", \".csv\"}\n        moved_count = 0\n\n        for ext in extensions:\n            pattern = os.path.join(source_directory, \"**\", f\"*{ext}\")\n            for file_path in glob.glob(pattern, recursive=True):\n                if not os.path.isfile(file_path):\n                    continue\n\n                file_name = os.path.basename(file_path)\n                base_name, _ = os.path.splitext(file_name)\n                ext_lower = ext.lower()\n                target_path = os.path.join(target_directory, file_name)\n\n                # Handle naming conflicts\n                counter = 1\n                while os.path.exists(target_path):\n                    target_path = os.path.join(target_directory, f\"{base_name}-{counter}.{ext_lower}\")\n                    counter += 1\n\n                shutil.move(file_path, target_path)\n                moved_count += 1\n\n        return moved_count"
   },
   {
-    "output": "Placeholder answer for question 2844"
+    "output": "server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n        server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)\n        server_socket.bind((server_address, server_port))\n        server_socket.listen(5)\n        server_socket.setblocking(False)\n\n        inputs = [server_socket]\n        outputs = []\n        message_queues = {}\n\n        start_time = datetime.now()\n        end_time = start_time + timedelta(seconds=run_duration)\n        status_message = f\"Echo server started on {server_address}:{server_port}, running for {run_duration} seconds.\"\n\n        try:\n            while inputs and datetime.now() < end_time:\n                readable, writable, exceptional = select.select(inputs, outputs, inputs, 1.0)\n\n                for s in exceptional:\n                    if s in message_queues:\n                        del message_queues[s]\n                    if s in inputs:\n                        inputs.remove(s)\n                    if s in outputs:\n                        outputs.remove(s)\n                    s.close()\n\n                for s in readable:\n                    if s is server_socket:\n                        try:\n                            client_socket, client_address = s.accept()\n                            client_socket.setblocking(False)\n                            inputs.append(client_socket)\n                            message_queues[client_socket] = queue.Queue()\n                            status_message = f\"New connection from {client_address}\"\n                        except socket.error:\n                            continue\n                    else:\n                        try:\n                            data = s.recv(buffer_size)\n                            if data:\n                                current_time = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n                                response = data + f\" | Server time: {current_time}\".encode()\n                                message_queues[s].put(response)\n                                if s not in outputs:\n                                    outputs.append(s)\n                            else:\n                                if s in outputs:\n                                    outputs.remove(s)\n                                if s in inputs:\n                                    inputs.remove(s)\n                                del message_queues[s]\n                                s.close()\n                        except socket.error:\n                            if s in outputs:\n                                outputs.remove(s)\n                            if s in inputs:\n                                inputs.remove(s)\n                            del message_queues[s]\n                            s.close()\n\n                for s in writable:\n                    try:\n                        if not message_queues[s].empty():\n                            next_msg = message_queues[s].get_nowait()\n                            s.send(next_msg)\n                        else:\n                            if s in outputs:\n                                outputs.remove(s)\n                    except socket.error:\n                        if s in outputs:\n                            outputs.remove(s)\n                        if s in inputs:\n                            inputs.remove(s)\n                        del message_queues[s]\n                        s.close()\n\n        except Exception as e:\n            status_message = f\"Server error: {e}\"\n        finally:\n            for s in inputs + outputs:\n                try:\n                    s.close()\n                except:\n                    pass\n            server_socket.close()\n\n        run_time = (datetime.now() - start_time).total_seconds()\n        return f\"{status_message} Run duration: {run_time:.2f} seconds.\""
   },
   {
-    "output": "Placeholder answer for question 2845"
+    "output": "df = pd.DataFrame(np.random.randint(0, 10, size=(rows, len(COLUMNS))), columns=COLUMNS)\n    non_zero_counts = df.astype(bool).sum(axis=0)\n    fig, ax = plt.subplots()\n    non_zero_counts.plot(kind='bar', ax=ax)\n    ax.set_title('Non-Zero Values per Column')\n    ax.set_ylabel('Count')\n    return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2846"
+    "output": "if not file_path.endswith('.csv'):\n            raise ValueError(\"File must have a .csv extension\")\n\n        if not os.path.isfile(file_path):\n            raise ValueError(\"File does not exist\")\n\n        duplicate_rows = []\n        seen = set()\n\n        with open(file_path, mode='r', newline='', encoding='utf-8') as csvfile:\n            reader = csv.reader(csvfile)\n            headers = next(reader)\n\n            for row in reader:\n                row_tuple = tuple(row)\n                if row_tuple in seen:\n                    duplicate_rows.append(row_tuple)\n                else:\n                    seen.add(row_tuple)\n\n        if not duplicate_rows:\n            return {'': 0}, plt.subplots()[1]\n\n        counter = Counter(duplicate_rows)\n        duplicate_dict = dict(counter)\n\n        df = pd.DataFrame(duplicate_dict.items(), columns=['Row', 'Count'])\n\n        fig, ax = plt.subplots()\n        ax.bar(df['Row'], df['Count'], color='skyblue')\n        ax.set_xlabel('Duplicate Rows')\n        ax.set_ylabel('Count')\n        ax.set_title('Duplicate Rows Count')\n        ax.tick_params(axis='x', rotation=45)\n\n        return duplicate_dict, ax"
   },
   {
-    "output": "Placeholder answer for question 2847"
+    "output": "# Calculate the mean of each row\n        row_means = np.mean(data_matrix, axis=1)\n\n        # Calculate the population mean (mean of the entire matrix)\n        population_mean = np.mean(data_matrix)\n\n        # Perform t-test for each row mean against the population mean\n        _, p_values = ttest_1samp(row_means, population_mean)\n\n        # Find indices where p-value is less than ALPHA (significant differences)\n        significant_indices = [i for i, p in enumerate(p_values) if p < ALPHA]\n\n        # Create the plot\n        fig, ax = plt.subplots()\n\n        # Plot the mean of each row in red\n        ax.plot(row_means, color='red', label='Means')\n\n        # Plot significant means in blue\n        if significant_indices:\n            ax.plot([i for i in significant_indices], [row_means[i] for i in significant_indices], 'bo', label='Significant Means')\n\n        # Plot horizontal line for population mean in green\n        ax.axhline(y=population_mean, color='green', linestyle='--', label='Population Mean')\n\n        # Add legend\n        ax.legend()\n\n        return significant_indices, ax"
   },
   {
-    "output": "Placeholder answer for question 2848"
+    "output": "pattern = r\"Name: (.*?), Email: (.*?), Age: (.*?), Country: (.*?)(?:$|\\n)\"\n        matches = re.findall(pattern, text, flags=re.DOTALL)\n\n        df = pd.DataFrame(matches, columns=COLUMN_NAMES)\n\n        df['Age'] = pd.to_numeric(df['Age'], errors='coerce')\n\n        df = df.dropna(subset=['Age'])\n\n        plt.figure(figsize=(10, 6))\n        sns.histplot(df['Age'], bins=20, kde=True, color='skyblue')\n        plt.title('Age Distribution')\n        plt.xlabel('Age')\n        plt.ylabel('Frequency')\n        plt.tight_layout()\n        plt.show()\n\n        return df"
   },
   {
-    "output": "Placeholder answer for question 2849"
+    "output": "scaler = StandardScaler()\n    standardized_data = pd.DataFrame(scaler.fit_transform(data), columns=data.columns)\n\n    fig, axes_list = plt.subplots(nrows=data.shape[1], ncols=1, figsize=(8, 4 * data.shape[1]))\n    if data.shape[1] == 1:\n        axes_list = [axes_list]\n\n    for i, column in enumerate(data.columns):\n        axes_list[i].hist(standardized_data[column], bins=20, edgecolor='black')\n        axes_list[i].set_title(f'Histogram of {column}')\n        axes_list[i].set_xlabel('Standardized Value')\n        axes_list[i].set_ylabel('Frequency')\n\n    plt.tight_layout()\n    return standardized_data, axes_list"
   },
   {
-    "output": "Placeholder answer for question 2850"
+    "output": "def quadratic(x, a, b, c):\n        return a * x**2 + b * x + c\n\n    params, _ = curve_fit(quadratic, x_data, l, p0=[1, 1, 1])\n    fitted_values = quadratic(x_data, *params)\n\n    if plot:\n        fig, ax = plt.subplots()\n        ax.plot(x_data, l, 'o', label='Data')\n        ax.plot(x_data, fitted_values, '-', label='Fitted quadratic')\n        ax.legend()\n        ax.set_xlabel('x')\n        ax.set_ylabel('y')\n        return params, fitted_values, ax\n    else:\n        return params, fitted_values"
   },
   {
-    "output": "Placeholder answer for question 2851"
+    "output": "if df.empty:\n        return pd.Series(dtype=int), None\n\n        # Convert input dict of lists to DataFrame\n        df = pd.DataFrame(df)\n\n        # Find rows where any cell equals target_value\n        mask = df == target_value\n\n        # Count occurrences per column\n        counts = mask.sum(axis=0)\n\n        # Plot the counts\n        ax = counts.plot(kind='bar', title=f'Count of \"{target_value}\" per column')\n        ax.set_ylabel('Count')\n        ax.set_xlabel('Columns')\n\n        return counts, ax"
   },
   {
-    "output": "Placeholder answer for question 2852"
+    "output": "if not os.path.isfile(file_path):\n        raise FileNotFoundError(f\"Log file not found: {file_path}\")\n\n    pattern = re.compile(r'(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}\\.\\d{6}) - (\\w+) - (.*)')\n    entries = []\n\n    with open(file_path, 'r') as file:\n        for line in file:\n            match = pattern.match(line.strip())\n            if match:\n                timestamp, level, message = match.groups()\n                entries.append({'Timestamp': timestamp, 'Level': level, 'Message': message})\n\n    return pd.DataFrame(entries, columns=['Timestamp', 'Level', 'Message'])"
   },
   {
-    "output": "Placeholder answer for question 2853"
+    "output": "if not re.match(IP_REGEX, ip_address):\n            return 'Invalid IP address received'\n        return ip_address"
   },
   {
-    "output": "Placeholder answer for question 2854"
+    "output": "invalid_chars = {'<', '>', ':', '\"', '|', '?', '*'}\n        if any(char in path for char in invalid_chars):\n            raise ValueError(\"Path contains invalid characters\")\n        path = path.replace('\\\\', '/')\n        components = path.split(delimiter)\n        return components"
   },
   {
-    "output": "Placeholder answer for question 2855"
+    "output": "letter_counts = Counter()\n        for word in word_dict.keys():\n            letter_counts.update(word)\n        return dict(letter_counts)"
   },
   {
-    "output": "Placeholder answer for question 2856"
+    "output": "flat = []\n        def flatten(x):\n            for item in x:\n                if isinstance(item, list):\n                    flatten(item)\n                else:\n                    flat.append(item)\n        flatten(L)\n\n        flat.sort()\n\n        n = len(flat)\n        if n % 2 == 1:\n            median = float(flat[n // 2])\n        else:\n            median = float(flat[n // 2 - 1] + flat[n // 2]) / 2.0\n\n        return median"
   },
   {
-    "output": "Placeholder answer for question 2857"
+    "output": "if not os.path.isfile(csv_file_path):\n            raise FileNotFoundError(f\"CSV file not found: {csv_file_path}\")\n\n        count = Counter({'goals': 0, 'penalties': 0})\n\n        with open(csv_file_path, 'r', newline='') as file:\n            reader = csv.DictReader(file)\n            for row in reader:\n                count['goals'] += int(row['goals'])\n                count['penalties'] += int(row['penalties'])\n\n        count['goals'] += goals\n        count['penalties'] += penalties\n\n        with open(csv_file_path, 'w', newline='') as file:\n            writer = csv.DictWriter(file, fieldnames=['team', 'goals', 'penalties'])\n            writer.writeheader()\n            for team in ['Team A', 'Team B', 'Team C']:\n                writer.writerow({'team': team, 'goals': '0', 'penalties': '0'})\n\n        return count"
   },
   {
-    "output": "Placeholder answer for question 2858"
+    "output": "if not os.path.isfile(file) or not file.endswith('.csv'):\n        return []\n\n    try:\n        split_cmd = ['split', '-l', '100', file, 'split_']\n        subprocess.run(split_cmd, check=True)\n\n        split_files = glob.glob('split_*')\n        if not split_files:\n            return []\n\n        result_paths = []\n        for split_file in split_files:\n            with open(split_file, 'r', newline='') as f:\n                reader = csv.reader(f)\n                rows = list(reader)\n\n            random.shuffle(rows)\n\n            with open(split_file, 'w', newline='') as f:\n                writer = csv.writer(f)\n                writer.writerows(rows)\n\n            result_paths.append(split_file)\n\n        return result_paths\n\n    except (subprocess.CalledProcessError, IOError, csv.Error, Exception):\n        return []"
   },
   {
-    "output": "Placeholder answer for question 2859"
+    "output": "random.seed(seed)\n        pairs = [random.choice(LETTERS) + random.choice(LETTERS) for _ in range(count)]\n        return Counter(pairs)"
   },
   {
-    "output": "Placeholder answer for question 2860"
+    "output": "if seed is not None:\n            np.random.seed(seed)\n\n        data = df[column].dropna()\n        mu, std = data.mean(), data.std()\n\n        plt.figure(figsize=(8, 6))\n        ax = plt.hist(data, bins=bins, density=density, alpha=alpha, color=color, edgecolor='black', linewidth=0.5)\n\n        x = np.linspace(data.min(), data.max(), 100)\n        y = norm.pdf(x, mu, std)\n        if density:\n            y = y\n        else:\n            y = y * (data.max() - data.min()) / bins * len(data)\n\n        plt.plot(x, y, color='red', linewidth=2, label='Fitted Normal')\n        plt.legend()\n        plt.xlabel(column)\n        plt.ylabel('Density' if density else 'Frequency')\n        plt.title(f'Histogram and Fitted Normal Distribution for {column}')\n\n        return plt.gca()"
   },
   {
-    "output": "Placeholder answer for question 2861"
+    "output": "if not isinstance(path, str):\n        raise ValueError(\"If the 'path' is empty, not a string, or contain invalid components.\")\n    if not path:\n        raise ValueError(\"If the 'path' is empty, not a string, or contain invalid components.\")\n    if not isinstance(delimiter, str) or not delimiter:\n        raise ValueError(\"If the 'path' is empty, not a string, or contain invalid components.\")\n    components = path.split(delimiter)\n    if any(not comp for comp in components):\n        raise ValueError(\"If the 'path' is empty, not a string, or contain invalid components.\")\n    result = []\n    for i, comp in enumerate(components):\n        full_path = delimiter.join(components[:i + 1])\n        if not os.path.exists(full_path):\n            raise FileNotFoundError(\"If the 'path' does not exist in the filesystem.\")\n        if not os.path.isdir(full_path):\n            continue\n        usage = shutil.disk_usage(full_path)\n        result.append((comp, {'total': usage.total, 'used': usage.used, 'free': usage.free}))\n    return result"
   },
   {
-    "output": "Placeholder answer for question 2862"
+    "output": "if not os.path.isfile(file_path):\n        raise FileNotFoundError(f\"CSV file not found at {file_path}\")\n\n    df = pd.read_csv(file_path)\n    data = df.iloc[:, 0].dropna().values\n\n    if len(data) == 0:\n        mean_val = float('nan')\n        median_val = float('nan')\n    else:\n        numeric_data = pd.to_numeric(data, errors='coerce')\n        if not any(pd.notna(numeric_data)):\n            mean_val = float('nan')\n            median_val = float('nan')\n        else:\n            mean_val = float(numeric_data.mean())\n            median_val = float(numeric_data.median())\n\n    plt.figure()\n    plt.plot(data)\n    plt.title(\"Data Visualization\")\n    plt.xlabel(\"Index\")\n    plt.ylabel(\"Value\")\n    plt.savefig(plot_path)\n    plt.close()\n\n    return mean_val, median_val, plot_path"
   },
   {
-    "output": "Placeholder answer for question 2863"
+    "output": "if l is None:\n            l = random.sample(ELEMENTS, k=10)\n        arr = np.array(l)\n        if len(arr) < 3:\n            return arr\n        return np.concatenate((arr[3:], arr[:3]))"
   },
   {
-    "output": "Placeholder answer for question 2864"
+    "output": "if path_to_append not in sys.path:\n            sys.path.insert(0, path_to_append)\n\n        result = subprocess.run([f'python{python_version}', '--version'], capture_output=True, text=True)\n        if result.returncode != 0:\n            raise RuntimeError(f\"Failed to switch to Python version {python_version}\")\n\n        sys.version = f\"Python {python_version}\"\n        return python_version"
   },
   {
-    "output": "Placeholder answer for question 2865"
+    "output": "if not isinstance(s, str):\n        raise TypeError(\"Input must be a string\")\n\n    s = s.lower()\n    freq = {}\n    for char in s:\n        if char in string.ascii_lowercase:\n            freq[char] = freq.get(char, 0) + 1\n\n    fig, ax = plt.subplots()\n    ax.bar(freq.keys(), freq.values())\n    ax.set_title('Letter Frequencies')\n    ax.set_xlabel('Letters')\n    ax.set_ylabel('Frequency')\n\n    return freq, ax"
   },
   {
-    "output": "Placeholder answer for question 2866"
+    "output": "results = []\n    def thread_task(thread_id):\n        time.sleep(delay_time)\n        results.append(f'Delay in thread {thread_id} completed')\n\n    threads = []\n    for i in range(num_threads):\n        thread = threading.Thread(target=thread_task, args=(i,))\n        threads.append(thread)\n        thread.start()\n\n    for thread in threads:\n        thread.join()\n\n    return results"
   },
   {
-    "output": "Placeholder answer for question 2867"
+    "output": "np.random.seed(seed)\n    sample = np.random.normal(loc=mu, scale=sigma, size=sample_size)\n    empirical_mean = np.mean(sample)\n    empirical_std = np.std(sample, ddof=1)\n\n    fig, ax = plt.subplots()\n    ax.hist(sample, bins=50, density=True, alpha=0.6, color='skyblue', edgecolor='black')\n\n    x = np.linspace(mu - 4*sigma, mu + 4*sigma, 1000)\n    pdf = stats.norm.pdf(x, loc=mu, scale=sigma)\n    ax.plot(x, pdf, 'r-', linewidth=2, label='PDF')\n\n    ax.set_title(f'Normal Distribution with $\\\\mu = {mu:0.2f}, \\\\sigma = {sigma:0.2f}$')\n    ax.set_xlabel('Value')\n    ax.set_ylabel('Density')\n    ax.legend()\n\n    return ax, empirical_mean, empirical_std"
   },
   {
-    "output": "Placeholder answer for question 2868"
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"Input df is not a DataFrame.\")\n\n        # Remove duplicate customer names, keeping the first occurrence\n        df_unique = df.drop_duplicates(subset='customer_name', keep='first')\n\n        # Calculate total sales\n        total_sales = df_unique['sales'].sum()\n\n        # Find the most popular category (first in alphabetical order in case of tie)\n        category_counts = df_unique['category'].value_counts()\n        most_popular_category = category_counts.idxmax()\n\n        return {\n            'Total Sales': total_sales,\n            'Most Popular Category': most_popular_category\n        }"
   },
   {
-    "output": "Placeholder answer for question 2869"
+    "output": "series_list = []\n    for sub_list in list_of_lists:\n        indices = sub_list\n        values = np.arange(1, len(sub_list) + 1)\n        np.random.shuffle(values)\n        series = pd.Series(values, index=indices)\n        series_list.append(series)\n    return series_list"
   },
   {
-    "output": "Placeholder answer for question 2870"
+    "output": "try:\n            os.makedirs(temp_dir, exist_ok=True)\n            script_name = os.path.basename(script_path)\n            target_script_path = os.path.join(temp_dir, script_name)\n            shutil.copy2(script_path, target_script_path)\n            original_cwd = os.getcwd()\n            os.chdir(temp_dir)\n            result = subprocess.run([sys.executable, script_name], capture_output=True, text=True, timeout=30)\n            os.chdir(original_cwd)\n            if result.returncode == 0:\n                return \"Script executed successfully!\"\n            else:\n                return \"Script execution failed!\"\n        except Exception as e:\n            return \"Script execution failed!\""
   },
   {
-    "output": "Placeholder answer for question 2871"
+    "output": "if not os.path.isdir(directory):\n            raise ValueError(f\"Directory {directory} does not exist or is not a directory\")\n\n        files = glob.glob(os.path.join(directory, \"*.txt\"))\n        if not files:\n            return []\n\n        result = []\n        for file_path in files:\n            try:\n                with open(file_path, 'r', encoding='utf-8') as file:\n                    content = file.read().strip()\n                    if not content:\n                        continue\n                    dict_obj = ast.literal_eval(content)\n                    if not isinstance(dict_obj, dict):\n                        raise ValueError(f\"File {file_path} does not contain a valid dictionary representation\")\n                    result.append(dict_obj)\n            except (SyntaxError, ValueError) as e:\n                raise ValueError(f\"Invalid dictionary representation in file {file_path}\") from e\n\n        return result"
   },
   {
-    "output": "Placeholder answer for question 2872"
+    "output": "if not isinstance(n_samples, int) or n_samples <= 0:\n        raise ValueError(\"n_samples must be a positive integer\")\n    if sales_lower > sales_upper:\n        raise ValueError(\"sales_lower must be less than or equal to sales_upper\")\n    if not isinstance(products, list) or not all(isinstance(p, str) for p in products):\n        raise TypeError(\"products must be a list of strings\")\n    if not all(isinstance(x, (int, float)) for x in [sales_lower, sales_upper, profit_margin_min, profit_margin_max]):\n        raise TypeError(\"sales_lower, sales_upper, profit_margin_min, and profit_margin_max must be numeric\")\n\n    np.random.seed(random_seed)\n    sales_data = np.random.uniform(sales_lower, sales_upper, size=n_samples)\n    profit_margins = np.random.uniform(profit_margin_min, profit_margin_max, size=n_samples)\n    profits = sales_data * profit_margins\n\n    product_data = []\n    for product in products:\n        sampled_sales = np.random.choice(sales_data, size=n_samples // len(products), replace=True)\n        sampled_profits = np.random.choice(profits, size=n_samples // len(products), replace=True)\n        total_sales = np.sum(sampled_sales)\n        total_profit = np.sum(sampled_profits)\n        product_data.append({'product': product, 'total_sales': total_sales, 'total_profit': total_profit})\n\n    df = pd.DataFrame(product_data)\n    return df.sort_values(by='total_profit', ascending=False)"
   },
   {
-    "output": "Placeholder answer for question 2873"
+    "output": "import pandas as pd\n        import numpy as np\n        def task_func(rows=100, columns=3):\n            alphabet = 'abcdefghijklmnopqrstuvwxyz'\n            np.random.seed(42)\n            data = np.random.choice(list(alphabet), size=(rows, columns))\n            column_names = [alphabet[i] for i in range(columns)]\n            df = pd.DataFrame(data, columns=column_names)\n            return df"
   },
   {
-    "output": "Placeholder answer for question 2874"
+    "output": "df_replaced = df.apply(lambda col: col.where(col.isin(target_values), 0))\n\n    fig, axes = plt.subplots(nrows=len(df_replaced.columns), ncols=1, figsize=(8, 4 * len(df_replaced.columns)))\n    if len(df_replaced.columns) == 1:\n        axes = [axes]\n\n    for ax, col_name in zip(axes, df_replaced.columns):\n        sns.histplot(df_replaced[col_name], kde=False, ax=ax, bins=20)\n        ax.set_title(f'Distribution of {col_name}')\n        ax.set_xlabel(col_name)\n        ax.set_ylabel('Frequency')\n\n    plt.tight_layout()\n    return axes[0] if len(df_replaced.columns) == 1 else axes"
   },
   {
-    "output": "Placeholder answer for question 2875"
+    "output": "df = pd.read_csv(file_path)\n    df[column_name] = df[column_name].astype(str).str.replace('\\n', '<br>')\n    le = LabelEncoder()\n    df[column_name] = le.fit_transform(df[column_name])\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2876"
+    "output": "if num_of_students <= 0:\n        raise ValueError(\"num_of_students must be positive\")\n    set_seed(seed)\n    if name_list is None:\n        name_list = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eve', 'Frank', 'Grace', 'Henry']\n    if gender_list is None:\n        gender_list = ['Male', 'Female', 'Non-binary']\n    if not isinstance(age_range, (tuple, list)) or len(age_range) != 2 or not all(isinstance(x, int) for x in age_range) or age_range[0] > age_range[1]:\n        raise ValueError(\"age_range must be a tuple or list of two integers with start ≤ end\")\n    if not isinstance(score_range, (tuple, list)) or len(score_range) != 2 or not all(isinstance(x, int) for x in score_range) or score_range[0] > score_range[1]:\n        raise ValueError(\"score_range must be a tuple or list of two integers with start ≤ end\")\n    names = [choice(name_list) for _ in range(num_of_students)]\n    ages = np.random.randint(low=age_range[0], high=age_range[1] + 1, size=num_of_students)\n    genders = [choice(gender_list) for _ in range(num_of_students)]\n    scores = np.random.randint(low=score_range[0], high=score_range[1] + 1, size=num_of_students)\n    df = pd.DataFrame({'Name': names, 'Age': ages, 'Gender': genders, 'Score': scores})\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2877"
+    "output": "if not isinstance(api_url, str):\n        raise TypeError(\"api_url must be a string\")\n\n    try:\n        response = requests.get(api_url)\n        response.raise_for_status()\n        data = response.json()\n    except requests.exceptions.HTTPError as e:\n        raise HTTPError(\"API request failed\") from e\n\n    if not data:\n        return pd.DataFrame(), None\n\n    df = pd.DataFrame(data)\n    ax = df.plot()\n    return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2878"
+    "output": "np.random.seed(seed)\n    transformed = fft(signal)\n    rounded_transformed = np.round(transformed, precision)\n\n    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(10, 6))\n    ax1.plot(signal, label='Signal')\n    ax1.set_title('Original Signal')\n    ax1.set_ylabel('Amplitude')\n    ax1.grid(True)\n    ax1.legend()\n\n    ax2.plot(rounded_transformed, label='Transformed Signal', color='orange')\n    ax2.set_title('Transformed Signal')\n    ax2.set_ylabel('Magnitude')\n    ax2.grid(True)\n    ax2.legend()\n\n    plt.tight_layout()\n\n    return rounded_transformed, (ax1, ax2)"
   },
   {
-    "output": "Placeholder answer for question 2879"
+    "output": "created_dirs = {}\n    for filename in os.listdir(directory):\n        filepath = os.path.join(directory, filename)\n        if not os.path.isfile(filepath):\n            continue\n        with open(filepath, 'r', encoding='utf-8') as f:\n            content = f.read()\n        match = re.search(r'^(?!.*\\[(?:[^[\\]]|\\[(?:[^[\\]]|\\[.*\\])*])*])([^[\\n]+)', content, re.MULTILINE)\n        if not match:\n            continue\n        subdir_name = match.group(1).strip()\n        if not subdir_name:\n            continue\n        subdir_path = os.path.join(directory, subdir_name)\n        if not os.path.exists(subdir_path):\n            os.makedirs(subdir_path)\n            created_dirs[subdir_name] = []\n        shutil.move(filepath, subdir_path)\n        created_dirs[subdir_name].append(filename)\n    return directory, created_dirs"
   },
   {
-    "output": "Placeholder answer for question 2880"
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"Input df is not a DataFrame\")\n\n    ax = df['value'].value_counts().plot(kind='bar', title='Value Distribution', xlabel='Value', ylabel='Count')\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2881"
+    "output": "if not os.path.exists(output_dir):\n            os.makedirs(output_dir)\n\n        full_path = os.path.join(output_dir, file_path)\n\n        matrix = np.random.choice(LETTERS, size=(10, 10))\n        df = pd.DataFrame(matrix)\n        df.to_csv(full_path, index=False, header=False)"
   },
   {
-    "output": "Placeholder answer for question 2882"
+    "output": "data = json.loads(base64.b64decode(raw_string))\n    file_path = os.path.join(output_dir, filename)\n    with open(file_path, 'w', newline='') as csvfile:\n        if not data:\n            return file_path\n        writer = csv.DictWriter(csvfile, fieldnames=data[0].keys())\n        writer.writeheader()\n        writer.writerows(data)\n    return file_path"
   },
   {
-    "output": "Placeholder answer for question 2883"
+    "output": "if not data:\n            raise ValueError(\"Data list is empty.\")\n\n        valid_columns = {'steps', 'calories_burned', 'distance_walked'}\n        if column not in valid_columns:\n            raise KeyError(f\"Invalid column: {column}. Valid columns are {valid_columns}.\")\n\n        column_values = []\n        dates = []\n\n        for entry in data:\n            if not isinstance(entry, dict):\n                raise ValueError(\"Each data entry must be a dictionary.\")\n            if 'date' not in entry:\n                raise KeyError(\"Each entry must contain a 'date' key.\")\n            if column not in entry:\n                raise KeyError(f\"Column '{column}' not found in entry: {entry}\")\n\n            value = entry[column]\n            if not isinstance(value, (int, float)):\n                raise ValueError(f\"Value for '{column}' must be numeric, got {type(value).__name__}.\")\n\n            if value < 0:\n                raise ValueError(f\"Numeric value for '{column}' must be non-negative, got {value}.\")\n\n            column_values.append(value)\n            dates.append(entry['date'])\n\n        stats = {\n            'sum': sum(column_values),\n            'mean': np.mean(column_values),\n            'min': min(column_values),\n            'max': max(column_values)\n        }\n\n        plt.figure(figsize=(10, 6))\n        ax = plt.plot(dates, column_values, marker='o', linestyle='-', color='b')\n        plt.title(f\"Line Chart of {column}\")\n        plt.xlabel(\"Date\")\n        plt.ylabel(column.capitalize())\n        plt.xticks(rotation=45)\n        plt.tight_layout()\n\n        return stats, plt.gca()"
   },
   {
-    "output": "Placeholder answer for question 2884"
+    "output": "if random_seed is not None:\n        np.random.seed(random_seed)\n\n    column_names = [f'Feature_{i+1}' for i in range(data_dimensions)]\n    data = np.random.randn(num_rows, data_dimensions)\n\n    df = pd.DataFrame(data, columns=column_names)\n    df.to_csv(file_path, index=False)\n\n    return file_path"
   },
   {
-    "output": "Placeholder answer for question 2885"
+    "output": "if not d:\n        return pd.DataFrame(columns=['x', 'y', 'z'])\n\n    df = pd.DataFrame(d)\n    scaler = MinMaxScaler()\n    scaled_data = scaler.fit_transform(df[['x', 'y', 'z']])\n    return pd.DataFrame(scaled_data, columns=['x', 'y', 'z'])"
   },
   {
-    "output": "Placeholder answer for question 2886"
+    "output": "app = Flask(__name__, template_folder=template_folder)\n    api = Api(app)\n\n    class DataResource(Resource):\n        def get(self):\n            response = requests.get(api_url)\n            response.raise_for_status()\n            return response.json()\n\n    api.add_resource(DataResource, '/data')\n\n    return app"
   },
   {
-    "output": "Placeholder answer for question 2887"
+    "output": "scaler = MinMaxScaler()\n    normalized_data = scaler.fit_transform(data)\n    df = pd.DataFrame(normalized_data, columns=data.columns)\n    df['Average'] = df.mean(axis=1)\n    fig, ax = plt.subplots()\n    df['Average'].plot(kind='bar', ax=ax)\n    ax.set_title('Average of Each Row After MinMax Scaling')\n    ax.set_ylabel('Average Value')\n    return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2888"
+    "output": "corr_matrix = data.corr()\n    ax = sns.heatmap(corr_matrix, annot=True, fmt=\".2f\", cmap='coolwarm', square=True, cbar_kws={\"shrink\": .8})\n    ax.set_title('Correlation Matrix', fontsize=16, pad=20)\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2889"
+    "output": "if data is None:\n        return pd.DataFrame()\n    df = pd.DataFrame(data)\n    df = df.where(df >= 0.5, 0)\n    scaler = StandardScaler()\n    scaled_data = scaler.fit_transform(df)\n    return pd.DataFrame(scaled_data, columns=df.columns)"
   },
   {
-    "output": "Placeholder answer for question 2890"
+    "output": "result = {}\n    for filename in os.listdir(csv_dir):\n        if not filename.endswith('.csv'):\n            continue\n        filepath = os.path.join(csv_dir, filename)\n        if not os.path.isfile(filepath):\n            continue\n        found_index = None\n        with open(filepath, 'r', newline='') as csvfile:\n            reader = csv.reader(csvfile)\n            for index, row in enumerate(reader):\n                if row and row[0] == target_value:\n                    found_index = index\n                    break\n        if found_index is not None:\n            result[filename] = found_index\n        if not simulate and found_index is not None:\n            dest_path = os.path.join(processed_dir, filename)\n            os.makedirs(processed_dir, exist_ok=True)\n            shutil.move(filepath, dest_path)\n    return result"
   },
   {
-    "output": "Placeholder answer for question 2891"
+    "output": "data = [round(random.uniform(min_value, max_value), 3) for _ in range(n_data_points)]\n    df = pd.DataFrame(data, columns=['Value'])\n    train_df, test_df = train_test_split(df, test_size=test_size, random_state=42)\n    return train_df, test_df"
   },
   {
-    "output": "Placeholder answer for question 2892"
+    "output": "# Extract text outside square brackets\n        text = re.sub(r'\\[.*?\\]', '', example_str).strip()\n\n        # Split into words and remove empty strings\n        words = re.findall(r'\\b[a-zA-Z]+\\b', text.lower())\n\n        # Handle empty text\n        if not words:\n            return {}\n\n        # Use TfidfVectorizer to compute TF-IDF\n        vectorizer = TfidfVectorizer()\n        tfidf_matrix = vectorizer.fit_transform([text])\n\n        # Get feature names (words) and TF-IDF scores\n        feature_names = vectorizer.get_feature_names_out()\n        tfidf_scores = tfidf_matrix.toarray()[0]\n\n        # Create dictionary of word -> TF-IDF score\n        tfidf_dict = dict(zip(feature_names, tfidf_scores))\n\n        return tfidf_dict"
   },
   {
-    "output": "Placeholder answer for question 2893"
+    "output": "# Split content into words, remove punctuation, and convert to lowercase\n        words = re.findall(r'\\b[a-zA-Z]+\\b', content.lower())\n\n        # Stem each word except the last one\n        stemmed_words = [STEMMER.stem(word) for word in words[:-1]] + words[-1:]\n\n        # Count frequency of each stemmed word\n        frequency = Counter(stemmed_words)\n\n        # Return as dictionary\n        return dict(frequency)"
   },
   {
-    "output": "Placeholder answer for question 2894"
+    "output": "df = pd.DataFrame(test_scores)\n    if student not in df['Student'].values:\n        raise ValueError(\"student is not present in the test_scores dataframe\")\n    student_scores = df[df['Student'] == student]['Score']\n    avg_score = np.mean(student_scores)\n    std_score = np.std(student_scores, ddof=1)\n    return np.array([avg_score, std_score]), df"
   },
   {
-    "output": "Placeholder answer for question 2895"
+    "output": "# Create a histogram with density=True to normalize the histogram\n        counts, bins, patches = plt.hist(l, bins='auto', density=True, alpha=0.6, color='skyblue', edgecolor='black')\n\n        # Fit a normal distribution to the data\n        mu, std = stats.norm.fit(l)\n\n        # Generate a smooth curve for the Gaussian fit\n        pdf = stats.norm.pdf(bins, mu, std)\n\n        # Plot the Gaussian fit\n        ax = plt.plot(bins, pdf, 'r-', linewidth=2, label='Gaussian fit')\n\n        # Set the title with the fit results, rounded to two decimal places\n        plt.title(f\"Fit results: mu = {mu:.2f}, std = {std:.2f}\")\n\n        # Label the axes\n        plt.xlabel('Value')\n        plt.ylabel('Density')\n\n        # Return the axes object\n        return plt.gca()"
   },
   {
-    "output": "Placeholder answer for question 2896"
+    "output": "original_array = np.array(original)\n        if not original:\n            return original_array, np.array([]), None\n        fft_data = fft(original_array)\n        magnitude = np.abs(fft_data)\n        fig, ax = plt.subplots()\n        ax.hist(magnitude, bins='auto')\n        return original_array, fft_data, ax"
   },
   {
-    "output": "Placeholder answer for question 2897"
+    "output": "if not os.path.exists(directory_path):\n        raise FileNotFoundError(f\"Directory not found: {directory_path}\")\n\n    json_files = glob.glob(os.path.join(directory_path, \"*.json\"))\n    processed_files = []\n\n    for file_path in json_files:\n        with open(file_path, 'r', encoding='utf-8') as file:\n            content = file.read()\n\n        # Escape double quotes by prepending with double backslash\n        escaped_content = re.sub(r'\"', r'\\\\\"', content)\n\n        with open(file_path, 'w', encoding='utf-8') as file:\n            file.write(escaped_content)\n\n        processed_files.append(file_path)\n\n    return processed_files"
   },
   {
-    "output": "Placeholder answer for question 2898"
+    "output": "fig, ax = plt.subplots()\n    months = [f'Month {i+1}' for i in range(12)]\n    for product, sales in sales_data.items():\n        mean_sales = [statistics.mean(month_sales) for month_sales in sales]\n        std_sales = [statistics.stdev(month_sales) for month_sales in sales]\n        ax.plot(months, mean_sales, label=product)\n        ax.fill_between(months,\n                        [m - s for m, s in zip(mean_sales, std_sales)],\n                        [m + s for m, s in zip(mean_sales, std_sales)],\n                        alpha=0.2)\n    ax.set_xlabel('Month')\n    ax.set_ylabel('Sales')\n    ax.legend()\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2899"
+    "output": "# Generate time points if not already provided\n        if not isinstance(time, np.ndarray):\n            time = np.array(time)\n\n        # Ensure time is 1D\n        time = time.flatten()\n\n        # Generate complex wave: amplitude * (cos(2πft) + i*sin(2πft))\n        angular_freq = 2 * np.pi * frequency\n        complex_wave = amplitude * (np.cos(angular_freq * time) + 1j * np.sin(angular_freq * time))\n\n        # Apply Hann window to reduce edge effects\n        window = get_window('hann', len(time))\n        complex_wave *= window\n\n        # Create the plot\n        fig, ax = plt.subplots()\n        ax.plot(time, complex_wave.real, label='Real part')\n        ax.plot(time, complex_wave.imag, label='Imaginary part')\n        ax.set_title('Complex Wave with Hann Window')\n        ax.set_xlabel('Time')\n        ax.set_ylabel('Amplitude')\n        ax.legend()\n\n        return complex_wave, fig, ax"
   },
   {
-    "output": "Placeholder answer for question 2900"
+    "output": "import subprocess\n    import platform\n    import time\n    def task_func(url):\n        if platform.system() == \"Windows\":\n            subprocess.Popen([\"start\", url], shell=True)\n        elif platform.system() == \"Darwin\":\n            subprocess.Popen([\"open\", url])\n        else:\n            subprocess.Popen([\"xdg-open\", url])\n        time.sleep(0.1)\n        return 0"
   },
   {
-    "output": "Placeholder answer for question 2901"
+    "output": "result = {}\n    for letter in LETTERS:\n        random_list = [random.randint(0, 100) for _ in range(random.randint(1, 10))]\n        mean = sum(random_list) / len(random_list)\n        variance = sum((x - mean) ** 2 for x in random_list) / len(random_list)\n        std_dev = math.sqrt(variance)\n        result[letter] = std_dev\n    return result"
   },
   {
-    "output": "Placeholder answer for question 2902"
+    "output": "if not isinstance(dataframe, pd.DataFrame):\n        raise TypeError(\"Input must be a Pandas DataFrame\")\n    if \"UnicodeString\" not in dataframe.columns:\n        raise KeyError(\"Column 'UnicodeString' does not exist in the DataFrame\")\n\n    def decode_unicode_string(s):\n        if isinstance(s, str):\n            return codecs.decode(s, 'unicode_escape')\n        return s\n\n    dataframe[\"UnicodeString\"] = dataframe[\"UnicodeString\"].apply(decode_unicode_string)\n    return dataframe"
   },
   {
-    "output": "Placeholder answer for question 2903"
+    "output": "if not isinstance(d, list) or not all(isinstance(item, dict) for item in d):\n        raise ValueError(\"If input is not a list of dictionaries.\")\n\n    stats = {}\n    for key in [\"x\", \"y\", \"z\"]:\n        values = [item[key] for item in d if key in item]\n        if not values:\n            stats[key] = {\"mean\": None, \"sum\": None, \"max\": None, \"min\": None, \"std\": None}\n        else:\n            stats[key] = {\n                \"mean\": np.mean(values),\n                \"sum\": np.sum(values),\n                \"max\": np.max(values),\n                \"min\": np.min(values),\n                \"std\": np.std(values, ddof=1)\n            }\n    return stats"
   },
   {
-    "output": "Placeholder answer for question 2904"
+    "output": "unique, counts = np.unique(arr, return_counts=True)\n    uniform_distribution = len(set(counts)) == 1\n    bins = np.arange(len(unique) + 1) - 0.5\n    fig, ax = plt.subplots()\n    ax.hist(arr, bins=bins, edgecolor='black', rwidth=0.8)\n    ax.set_xticks(unique)\n    ax.set_xlabel('Value')\n    ax.set_ylabel('Frequency')\n    ax.set_title('Histogram of Value Distribution')\n    return uniform_distribution, ax"
   },
   {
-    "output": "Placeholder answer for question 2905"
+    "output": "X_train, X_test, Y_train, Y_test = train_test_split(X, Y, test_size=0.3, random_state=42)\n    model = keras.Sequential([\n        keras.layers.Dense(10, activation='sigmoid', input_shape=(X_train.shape[1],))\n    ])\n    model.compile(loss='binary_crossentropy', optimizer='sgd')\n    model.fit(X_train, Y_train, verbose=0)\n    precision, recall, _ = precision_recall_curve(Y_test, model.predict(X_test))\n    ax = plt.gca()\n    ax.plot(recall, precision)\n    ax.set_xlabel('Recall')\n    ax.set_ylabel('Precision')\n    ax.set_title('Precision-Recall Curve')\n    return model, ax"
   },
   {
-    "output": "Placeholder answer for question 2906"
+    "output": "copied_files = []\n    target_path = Path(target_dir)\n    target_path.mkdir(exist_ok=True)\n\n    for file_key, file_path in kwargs.items():\n        file_path = Path(file_path)\n        if file_path.is_file() and file_path.stat().st_size > 0:\n            shutil.copy2(file_path, target_path / file_path.name)\n            copied_files.append(str(target_path / file_path.name))\n\n    return copied_files"
   },
   {
-    "output": "Placeholder answer for question 2907"
+    "output": "keys = random.choices(LETTERS, k=n_keys)\n        result = {}\n        for key in keys:\n            if key not in result:\n                result[key] = []\n            result[key].append(len(result[key]) + 1)\n        return result"
   },
   {
-    "output": "Placeholder answer for question 2908"
+    "output": "os.makedirs(TARGET_DIR, exist_ok=True)\n    urllib.request.urlretrieve(url, TARGET_ZIP_FILE)\n    with zipfile.ZipFile(TARGET_ZIP_FILE, 'r') as zip_ref:\n        zip_ref.extractall(TARGET_DIR)\n    os.remove(TARGET_ZIP_FILE)\n    return TARGET_DIR"
   },
   {
-    "output": "Placeholder answer for question 2909"
+    "output": "bool_df = dataframe == target_value\n    plt.figure(figsize=(10, 8))\n    ax = sns.heatmap(bool_df, cmap='Blues', cbar=True, linewidths=0.5)\n    ax.set_title(f'Heatmap of occurrences of \"{target_value}\"', fontsize=14)\n    return bool_df, ax"
   },
   {
-    "output": "Placeholder answer for question 2910"
+    "output": "df = pd.read_csv(file_name)\n        numeric_cols = df.select_dtypes(include=[np.number]).columns\n        if len(numeric_cols) == 0:\n            raise ValueError(\"If input does not have numeric columns.\")\n        scaler = MinMaxScaler()\n        df[numeric_cols] = scaler.fit_transform(df[numeric_cols])\n        return df"
   },
   {
-    "output": "Placeholder answer for question 2911"
+    "output": "if not os.path.exists(directory):\n            raise FileNotFoundError(f\"Directory {directory} not found\")\n\n        zip_path = os.path.join(directory, 'files.zip')\n        files = glob.glob(os.path.join(directory, '*'))\n\n        if not files:\n            return None\n\n        with zipfile.ZipFile(zip_path, 'w') as zipf:\n            for file_path in files:\n                if os.path.isfile(file_path):\n                    arcname = os.path.basename(file_path)\n                    zipf.write(file_path, arcname=arcname)\n\n        return zip_path"
   },
   {
     "output": "if not os.path.isfile(db_file):\n        raise ValueError(\"If db_file does not exist.\")\n\n    conn = sqlite3.connect(db_file)\n    try:\n        query = f\"SELECT * FROM {table_name}\"\n        df = pd.read_sql_query(query, conn)\n    finally:\n        conn.close()\n\n    matches = df[column_name].str.contains(pattern, na=False)\n    return df[matches]"
@@ -8790,223 +8790,223 @@
     "output": "data = []\n    for product in product_list:\n        category = random.choice(categories)\n        quantity_sold = random.randint(min_value, max_value)\n        revenue = quantity_sold * random.uniform(1.0, 100.0)\n        total_revenue = revenue\n        data.append([product, category, quantity_sold, revenue, total_revenue])\n\n    df = pd.DataFrame(data, columns=['Product', 'Category', 'Quantity Sold', 'Revenue', 'Total Revenue'])\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2931"
+    "output": "# Remove punctuation and convert to lowercase\n        text = re.sub(r'[^\\w\\s]', '', text.lower())\n        # Split into words and remove stopwords and duplicates\n        words = text.split()\n        filtered_words = [word for word in words if word not in STOPWORDS]\n        unique_words = list(dict.fromkeys(filtered_words))\n        # Reconstruct the cleaned text\n        cleaned_text = ' '.join(unique_words)\n        # Analyze sentiment using TextBlob\n        blob = TextBlob(cleaned_text)\n        sentiment = blob.sentiment.polarity\n        # Output the sentiment\n        print(f\"Sentiment: {sentiment}\")"
   },
   {
-    "output": "Placeholder answer for question 2932"
+    "output": "from scipy import fftpack\n    from matplotlib import pyplot as plt\n    def task_func(arr):\n        row_sums = arr.sum(axis=1)\n        fft_coeffs = fftpack.fft(row_sums)\n        abs_fft_coeffs = np.abs(fft_coeffs)\n\n        fig, ax = plt.subplots()\n        ax.plot(abs_fft_coeffs)\n        ax.set_title('Absolute Values of FFT Coefficients')\n        ax.set_xlabel('Frequency Index')\n        ax.set_ylabel('Magnitude')\n\n        return ax"
   },
   {
-    "output": "Placeholder answer for question 2933"
+    "output": "if not isinstance(df, pd.DataFrame) or df.empty:\n            raise ValueError(\"If the input is not a DataFrame or has no columns\")\n        return skew(df.iloc[:, -1])"
   },
   {
-    "output": "Placeholder answer for question 2934"
+    "output": "with open(file_path, 'r') as f:\n        data = json.load(f)\n\n    cleaned_data = [{k: v for k, v in d.items() if k != key} for d in data]\n\n    df = pd.DataFrame(cleaned_data)\n\n    df.to_json(file_path, orient='records', indent=2)\n\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2935"
+    "output": "if not all(np.issubdtype(dtype, np.number) for dtype in df[value_col].dtype):\n            raise TypeError(\"Value has non-numeric values\")\n\n        # Group data by group_col and calculate mean and std for value_col\n        grouped = df.groupby(group_col)[value_col].agg(['mean', 'std']).reset_index()\n\n        # Extract values for plotting\n        groups = grouped[group_col]\n        means = grouped['mean']\n        stds = grouped['std']\n\n        # Set up colors, repeating if necessary\n        colors = [COLORS[i % len(COLORS)] for i in range(len(groups))]\n\n        # Create the bar chart\n        fig, ax = plt.subplots()\n        bars = ax.bar(groups, means, yerr=stds, color=colors, capsize=5)\n\n        # Set labels and title\n        ax.set_xlabel(group_col)\n        ax.set_ylabel(value_col)\n        ax.set_title(f\"Bar chart of {value_col} by {group_col}\")\n\n        return ax"
   },
   {
-    "output": "Placeholder answer for question 2936"
+    "output": "try:\n            with urllib.request.urlopen(url) as response:\n                with open(TARGET_FILE, 'wb') as f:\n                    f.write(response.read())\n            with open(TARGET_FILE, 'r', encoding='utf-8') as f:\n                content = f.read()\n            occurrences = len(re.findall(SEARCH_PATTERN, content))\n        except:\n            occurrences = 0\n        finally:\n            if os.path.exists(TARGET_FILE):\n                os.remove(TARGET_FILE)\n        return occurrences"
   },
   {
-    "output": "Placeholder answer for question 2937"
+    "output": "np.random.seed(seed)\n    if N >= len(CATEGORIES):\n        categories = np.random.choice(CATEGORIES, size=N, replace=True)\n        # Ensure each category appears at least once\n        for cat in CATEGORIES:\n            if not any(c == cat for c in categories):\n                idx = np.random.choice(N)\n                categories[idx] = cat\n    else:\n        categories = np.random.choice(CATEGORIES, size=N, replace=False)\n\n    x = np.random.randn(N)\n    y = np.random.randn(N)\n\n    df = pd.DataFrame({\"x\": x, \"y\": y, \"category\": categories})\n\n    fig, ax = plt.subplots()\n    scatter = ax.scatter(df[\"x\"], df[\"y\"], c=df[\"category\"].astype('category').cat.codes, cmap='viridis')\n    ax.set_xlabel(\"x\")\n    ax.set_ylabel(\"y\")\n    ax.set_title(\"Scatter plot of x vs y colored by category\")\n\n    # Create legend\n    unique_categories = df[\"category\"].unique()\n    for i, cat in enumerate(unique_categories):\n        ax.scatter([], [], c=plt.cm.viridis(i / len(unique_categories)), label=cat)\n    ax.legend()\n\n    return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2938"
+    "output": "df = pd.DataFrame(data)\n    filtered_series = df[df['Name'].str.startswith(letter)]['Name']\n    return filtered_series"
   },
   {
-    "output": "Placeholder answer for question 2939"
+    "output": "int_list = []\n    for item in T1:\n        for elem in item:\n            int_list.append(int(elem))\n\n    num_cols = sum(int_list)\n\n    if seed is not None:\n        np.random.seed(seed)\n\n    data = np.random.randint(0, 100, size=(row_num, num_cols))\n\n    col_names = [f\"Col_{i+1}\" for i in range(num_cols)]\n\n    df = pd.DataFrame(data, columns=col_names)\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2940"
+    "output": "if not isinstance(start_date, datetime) or not isinstance(end_date, datetime):\n            raise ValueError(\"start_date and end_date must be datetime.datetime instances\")\n        if start_date > end_date:\n            raise ValueError(\"start_date must be earlier than or equal to end_date\")\n\n        random_seed(seed)\n\n        delta = end_date - start_date\n        num_days = delta.days + 1\n\n        random_days = [randint(0, delta.days) for _ in range(num_days)]\n        dates = [start_date + timedelta(days=rd) for rd in random_days]\n\n        return pd.Series(dates)"
   },
   {
-    "output": "Placeholder answer for question 2941"
+    "output": "if not isinstance(iterations, int) or iterations <= 0:\n        raise ValueError(\"iterations must be a positive integer\")\n    if not isinstance(min_delay, (int, float)) or min_delay <= 0:\n        raise ValueError(\"min_delay must be a positive floating point value\")\n    if not isinstance(max_delay, (int, float)) or max_delay <= 0:\n        raise ValueError(\"max_delay must be a positive floating point value\")\n    if seed is not None:\n        random.seed(seed)\n    messages = []\n    total_delay = 0.0\n    for _ in range(iterations):\n        delay = random.uniform(min_delay, max_delay)\n        time.sleep(delay)\n        messages.append(f\"{delay:.2f} seconds have passed\")\n        total_delay += delay\n    return messages, total_delay"
   },
   {
-    "output": "Placeholder answer for question 2942"
+    "output": "if df.empty:\n        return None\n\n    required_cols = [col_a, col_b, col_c]\n    if not all(col in df.columns for col in required_cols):\n        return None\n\n    for col in required_cols:\n        if not pd.api.types.is_numeric_dtype(df[col]):\n            return None\n\n    filtered_df = df[(df[col_b] > 50) & (df[col_c] == 900)]\n    if filtered_df.empty:\n        return None\n\n    X = filtered_df[col_a].values.reshape(-1, 1)\n    y = filtered_df[col_b].values\n\n    X_train, X_test, y_train, y_test = train_test_split(\n        X, y, test_size=0.2, random_state=seed\n    )\n\n    model = LinearRegression()\n    model.fit(X_train, y_train)\n    predictions = model.predict(X_test)\n\n    return predictions, model"
   },
   {
-    "output": "Placeholder answer for question 2943"
+    "output": "if not isinstance(df, pd.DataFrame) or 'Letters' not in df.columns:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks the 'Letters' column.\")\n\n    letter_counts = df['Letters'].value_counts().reindex(letters, fill_value=0)\n\n    fig, ax = plt.subplots()\n    ax.bar(letter_counts.index, letter_counts.values)\n    ax.set_xlabel('Letters')\n    ax.set_ylabel('Frequency')\n    ax.set_title('Letter Frequency')\n\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2944"
+    "output": "flattened = list(chain.from_iterable(L))\n    data = np.array(flattened).reshape(-1, 1)\n    kmeans = KMeans(n_clusters=3, random_state=42)\n    labels = kmeans.fit_predict(data)\n    import matplotlib.pyplot as plt\n    fig, ax = plt.subplots()\n    ax.scatter(data, [0] * len(data), c=labels, cmap='viridis', alpha=0.7)\n    ax.set_xlabel('Value')\n    ax.set_yticks([])\n    ax.set_title('KMeans Clustering of Flattened Data')\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2945"
+    "output": "def task_func(range_start=-10, range_end=10, step=0.1):\n        def generator():\n            x = range_start\n            while x <= range_end:\n                yield (x, np.sin(x), np.cos(x), abs(np.sin(x) - np.cos(x)))\n                x += step\n\n        gen = generator()\n        x_vals, sin_vals, cos_vals, diff_vals = zip(*gen)\n\n        fig, ax = plt.subplots()\n        ax.plot(x_vals, sin_vals, label='sin(x)')\n        ax.plot(x_vals, cos_vals, label='cos(x)')\n        ax.plot(x_vals, diff_vals, label='|sin(x) - cos(x)|')\n        ax.legend()\n        ax.set_xlabel('x')\n        ax.set_ylabel('y')\n        ax.set_title('Sine, Cosine, and Absolute Difference')\n\n        diff_array = np.array(diff_vals)\n        fft_result = fft(diff_array)\n        mean_fft = np.mean(fft_result)\n        median_fft = np.median(fft_result)\n\n        return generator(), ax, abs(mean_fft), abs(median_fft)"
   },
   {
-    "output": "Placeholder answer for question 2946"
+    "output": "data = {f\"Category_{i+1}\": [randint(integer_range[0], integer_range[1]) for _ in range(num_types)] for i in range(num_types)}\n    df = pd.DataFrame(data)\n    fig, ax = plt.subplots(figsize=(10, 6))\n    df.plot(kind='barh', stacked=True, ax=ax, color=plt.cm.Set3.colors)\n    ax.set_xlabel(\"Values\")\n    ax.set_ylabel(\"Categories\")\n    ax.set_title(\"Horizontal Stacked Bar Chart of Random Integer Values\")\n    plt.tight_layout()\n    return fig, ax"
   },
   {
-    "output": "Placeholder answer for question 2947"
+    "output": "# Remove URLs starting with http or https\n        text = re.sub(r'https?://\\S+', '', text)\n        # Convert to lowercase and extract words (alphanumeric only)\n        words = re.findall(r'\\b[a-zA-Z]+\\b', text.lower())\n        # Count word frequencies\n        word_counts = Counter(words)\n        # Return top_n most common words as list of tuples\n        return word_counts.most_common(top_n)"
   },
   {
-    "output": "Placeholder answer for question 2948"
+    "output": "workbook = xlwt.Workbook()\n    worksheet = workbook.add_sheet('Sheet1')\n\n    # Write header row\n    for col_idx, field in enumerate(FIELDS):\n        worksheet.write(0, col_idx, field)\n\n    # Write data rows\n    for row_idx, row in enumerate(values, start=1):\n        for col_idx, field in enumerate(FIELDS):\n            value = row.get(field, '')\n            worksheet.write(row_idx, col_idx, value)\n\n    # Save workbook\n    abs_path = os.path.abspath(filename)\n    workbook.save(abs_path)\n\n    return abs_path"
   },
   {
-    "output": "Placeholder answer for question 2949"
+    "output": "np.random.seed(42)\n    data = np.random.randn(num_samples, num_features)\n    df = pd.DataFrame(data, columns=[f'feature_{i}' for i in range(num_features)])\n    corr_matrix = df.corr()\n    ax = sns.heatmap(corr_matrix, annot=True, fmt='.2f', cmap='coolwarm', square=True, cbar_kws={'shrink': .8})\n    return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2950"
+    "output": "mean = np.mean(L)\n        median = np.median(L)\n        mode = Counter(L).most_common(1)[0][0]\n        std_dev = np.std(L)\n\n        fig, ax = plt.subplots()\n        ax.hist(L, bins='auto', edgecolor='black')\n        ax.set_title('Histogram of L')\n        ax.set_xlabel('Value')\n        ax.set_ylabel('Frequency')\n\n        return {\n            'mean': mean,\n            'median': median,\n            'mode': mode,\n            'std_dev': std_dev,\n            'plot': ax\n        }"
   },
   {
-    "output": "Placeholder answer for question 2951"
+    "output": "spec = inspect.getfullargspec(f)\n    result = {\n        'name': f.__name__,\n        'is_lambda': f.__name__ == '<lambda>',\n        'args': spec.args,\n        'defaults': spec.defaults,\n        'annotations': spec.annotations\n    }\n    return result"
   },
   {
-    "output": "Placeholder answer for question 2952"
+    "output": "if not os.path.isfile(log_file):\n            raise ValueError(f\"Log file {log_file} does not exist.\")\n\n        pattern = re.compile(r'^(.+?): \\[(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2})\\] - (.+)$')\n\n        log_data = []\n        valid_entries = 0\n\n        with open(log_file, 'r') as f:\n            for line_num, line in enumerate(f, 1):\n                line = line.strip()\n                if not line:\n                    continue\n                match = pattern.match(line)\n                if not match:\n                    continue\n                log_type, timestamp_str, message = match.groups()\n                try:\n                    datetime.strptime(timestamp_str, '%Y-%m-%d %H:%M:%S')\n                except ValueError:\n                    continue\n                log_data.append({'type': log_type, 'timestamp': timestamp_str, 'message': message})\n                valid_entries += 1\n\n        if not valid_entries:\n            raise ValueError(\"No valid log entries found.\")\n\n        df = pd.DataFrame(log_data)\n        csv_file = log_file.replace('.log', '.csv')\n        df.to_csv(csv_file, index=False)\n\n        return csv_file"
   },
   {
-    "output": "Placeholder answer for question 2953"
+    "output": "if df.empty or not all(col in df.columns for col in ['date', 'value']):\n            raise ValueError(\"If the DataFrame is empty or lacks required columns.\")\n\n        df = df.copy()\n        df['date'] = pd.to_datetime(df['date']).map(pd.Timestamp.toordinal)\n\n        X = df[['date', 'value']].values\n        kmeans = KMeans(n_clusters=n_clusters, random_state=random_state)\n        df['cluster'] = kmeans.fit_predict(X)\n\n        ax = plt.scatter(df['date'], df['value'], c=df['cluster'], cmap='viridis')\n        plt.xlabel('Date (ordinal)')\n        plt.ylabel('Value')\n        plt.title('KMeans Clustering of Value vs Date')\n\n        return plt.gca()"
   },
   {
-    "output": "Placeholder answer for question 2954"
+    "output": "br = mechanize.Browser()\n    br.set_handle_robots(False)\n    response = br.open(url)\n    br.select_form(nr=0 if form_id is None else int(form_id))\n    for key, value in data.items():\n        br[key] = value\n    submission_response = br.submit()\n    soup = BeautifulSoup(submission_response.read(), 'html.parser')\n    title_tag = soup.find('title')\n    return title_tag.get_text().strip() if title_tag else 'No Title'"
   },
   {
-    "output": "Placeholder answer for question 2955"
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n    if df.empty:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n    if 'Date' not in df.columns or 'Sales' not in df.columns:\n        raise ValueError(\"If 'df' is not a DataFrame or lacks 'Date' or 'Sales' columns, or has no data to plot.\")\n\n    df = df[['Date', 'Sales']].copy()\n    df['Date'] = pd.to_datetime(df['Date'])\n    df = df.sort_values('Date')\n\n    fig, ax = plt.subplots()\n    ax.plot(df['Date'], df['Sales'], marker='o', linestyle='-', color='b')\n    ax.set_title('Daily Turnover')\n    ax.set_xlabel('Date')\n    ax.set_ylabel('Sales')\n    ax.grid(True)\n\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 2956"
+    "output": "X_train, X_test, Y_train, Y_test = train_test_split(X, Y, test_size=0.25, random_state=42)\n    model = Sequential()\n    model.add(Dense(10, input_dim=2, activation='sigmoid'))\n    model.compile(loss='binary_crossentropy', optimizer=SGD(learning_rate=0.01))\n    history = model.fit(X_train, Y_train, epochs=100, verbose=0, validation_data=(X_test, Y_test))\n    plt.figure()\n    plt.plot(history.history['loss'], label='Train')\n    plt.plot(history.history['val_loss'], label='Test')\n    plt.title('Model loss')\n    plt.xlabel('Epoch')\n    plt.ylabel('Loss')\n    plt.legend()\n    ax = plt.gca()\n    return model, ax"
   },
   {
-    "output": "Placeholder answer for question 2957"
+    "output": "if not isinstance(my_dict['array'], np.ndarray):\n            raise TypeError(\"Value under 'array' key must be a numpy array\")\n        scaler = MinMaxScaler()\n        normalized_array = scaler.fit_transform(my_dict['array'].reshape(-1, 1)).flatten()\n        my_dict['normalized_array'] = normalized_array\n        return my_dict"
   },
   {
-    "output": "Placeholder answer for question 2958"
+    "output": "if not data_str or not data_str.strip():\n        raise ValueError(\"Data string is empty or contains only whitespace\")\n\n    try:\n        values = pd.Series(data_str.strip().split(separator), dtype='int64')\n    except (ValueError, TypeError) as e:\n        raise ValueError(\"Failed to convert data to integers\") from e\n\n    fig, ax = plt.subplots()\n    ax.hist(values, bins=bins, rwidth=0.9, color='#607c8e', grid=True)\n    ax.grid(True)\n\n    return values, ax"
   },
   {
-    "output": "Placeholder answer for question 2959"
+    "output": "series1 = data_dict[data_keys[0]]\n    series2 = data_dict[data_keys[1]]\n    corr, _ = stats.pearsonr(series1, series2)\n    fig, ax = plt.subplots()\n    ax.scatter(series1, series2)\n    ax.set_xlabel(data_keys[0])\n    ax.set_ylabel(data_keys[1])\n    return corr, ax"
   },
   {
-    "output": "Placeholder answer for question 2960"
+    "output": "num_words = np.random.randint(MIN_WORDS, MAX_WORDS + 1)\n\n        if not (MIN_WORDS <= num_words <= MAX_WORDS):\n            raise ValueError(\"Generated sentence length is outside the allowed range\")\n\n        half_size = (num_words + 1) // 2\n        first_half = [random.choice(WORDS_POOL) for _ in range(half_size)]\n\n        if num_words % 2 == 0:\n            second_half = first_half[::-1]\n        else:\n            second_half = first_half[-2::-1]\n\n        palindrome_words = first_half + second_half\n        sentence = ' '.join(palindrome_words)\n\n        return sentence"
   },
   {
-    "output": "Placeholder answer for question 2961"
+    "output": "class CustomJSONEncoder(json.JSONEncoder):\n        def default(self, obj):\n            if isinstance(obj, datetime):\n                return obj.isoformat()\n            if isinstance(obj, np.ndarray):\n                return obj.tolist()\n            if isinstance(obj, Decimal):\n                return float(obj)\n            return super().default(obj)\n\n        try:\n            return json.dumps(my_obj, cls=CustomJSONEncoder)\n        except (TypeError, ValueError) as e:\n            raise TypeError(\"If an object of an unsupported type is encountered that cannot be serialized by both the custom and default JSON encoders.\") from e"
   },
   {
-    "output": "Placeholder answer for question 2962"
+    "output": "# Convert the dictionary to a DataFrame\n        df = pd.DataFrame(data_dict)\n\n        # Initialize the MinMaxScaler\n        scaler = MinMaxScaler()\n\n        # Fit and transform the data\n        scaled_data = scaler.fit_transform(df)\n\n        # Convert back to DataFrame with original column names\n        scaled_df = pd.DataFrame(scaled_data, columns=df.columns)\n\n        # Plot the scaled data\n        ax = scaled_df.plot(title=PLOT_TITLE, figsize=(10, 6))\n        plt.ylabel(\"Scaled Value\")\n        plt.xlabel(\"Index\")\n        plt.grid(True)\n\n        return scaled_df, ax"
   },
   {
-    "output": "Placeholder answer for question 2963"
+    "output": "if seed is not None:\n        random.seed(seed)\n\n    modified_strings = []\n    for s in data_list:\n        if not s:\n            modified_strings.append(s)\n            continue\n        parts = [part.strip() for part in s.split(',') if part.strip()]\n        if len(parts) <= 1:\n            modified_strings.append(s)\n            continue\n        to_remove = random.choice(parts)\n        modified = s.replace(to_remove, '', 1).replace(',,', ',', 1).strip(', ')\n        modified_strings.append(modified)\n\n    return pd.DataFrame({\n        'Original String': data_list,\n        'Modified String': modified_strings\n    })"
   },
   {
-    "output": "Placeholder answer for question 2964"
+    "output": "scaler = MinMaxScaler()\n    scaled_data = scaler.fit_transform(l.reshape(-1, 1))\n    return pd.DataFrame(scaled_data, columns=['Scaled Values'])"
   },
   {
-    "output": "Placeholder answer for question 2965"
+    "output": "ip_pattern = re.compile(r'\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b')\n    ip_counter = Counter()\n\n    for root, _, files in os.walk(folder_path):\n        for file in files:\n            file_path = os.path.join(root, file)\n            if not os.path.isfile(file_path):\n                continue\n            try:\n                with open(file_path, 'r', encoding='utf-8') as f:\n                    content = f.read()\n                    ips = ip_pattern.findall(content)\n                    ip_counter.update(ips)\n            except (IOError, OSError):\n                continue\n\n    return dict(ip_counter)"
   },
   {
-    "output": "Placeholder answer for question 2966"
+    "output": "# Ensure source and target directories exist\n        if not os.path.exists(source_dir):\n            raise FileNotFoundError(f\"Source directory not found: {source_dir}\")\n        if not os.path.exists(target_dir):\n            os.makedirs(target_dir)\n\n        # Define the archive path\n        archive_path = os.path.join(target_dir, archive_name)\n\n        # Create a new zip archive\n        with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as zipf:\n            # Iterate over all files in the source directory\n            for filename in os.listdir(source_dir):\n                file_path = os.path.join(source_dir, filename)\n                # Check if it's a file and has the '_processed' suffix\n                if os.path.isfile(file_path) and filename.endswith('_processed'):\n                    # Add the file to the archive with its basename\n                    zipf.write(file_path, arcname=filename)\n\n        return archive_path"
   },
   {
-    "output": "Placeholder answer for question 2967"
+    "output": "flattened = list(chain.from_iterable(\n        x if isinstance(x, (list, tuple)) else [x] for item in L\n        for x in (item if isinstance(item, (list, tuple)) else [item])\n    ))\n    mean = np.mean(flattened)\n    variance = np.var(flattened)\n    return {'mean': mean, 'variance': variance}"
   },
   {
-    "output": "Placeholder answer for question 2968"
+    "output": "if not data:\n            return {\n                'sum': 0,\n                'mean': np.nan,\n                'min': np.inf,\n                'max': -np.inf,\n                'plot': None\n            }\n\n        df = pd.DataFrame(data, columns=['date', 'temperature', 'humidity', 'wind_speed', 'precipitation'])\n        column_data = df[column].values\n\n        result = {\n            'sum': np.sum(column_data),\n            'mean': np.mean(column_data),\n            'min': np.min(column_data),\n            'max': np.max(column_data)\n        }\n\n        plt.figure(figsize=(8, 5))\n        plot = plt.hist(column_data, bins=20, edgecolor='black', alpha=0.7)\n        plt.title(f'Histogram of {column}')\n        plt.xlabel(column)\n        plt.ylabel('Frequency')\n        plt.tight_layout()\n\n        result['plot'] = plot[2]  # BarContainer object\n\n        return result"
   },
   {
-    "output": "Placeholder answer for question 2969"
+    "output": "# Split text into sentences using regex to handle sentence endings\n        sentences = re.split(r'[.!?]+', text)\n        # Remove empty strings and strip whitespace\n        sentences = [s.strip() for s in sentences if s.strip()]\n\n        # Initialize dictionary to store sentence number and word count\n        sentence_word_count = {}\n\n        # Process each sentence\n        for i, sentence in enumerate(sentences, 1):\n            # Split sentence into words and convert to lowercase\n            words = sentence.lower().split()\n            # Filter out stopwords\n            filtered_words = [word for word in words if word not in STOPWORDS]\n            # Count remaining words\n            word_count = len(filtered_words)\n            # Only include non-empty sentences\n            if word_count > 0:\n                sentence_key = f\"Sentence {i}\"\n                sentence_word_count[sentence_key] = word_count\n\n        # Create and return pandas Series from the dictionary\n        return pd.Series(sentence_word_count)"
   },
   {
-    "output": "Placeholder answer for question 2970"
+    "output": "with urllib.request.urlopen(url_str) as response:\n        data = response.read().decode('utf-8')\n    json_data = json.loads(data)\n    with gzip.open(file_path, 'wt', encoding='utf-8') as f:\n        json.dump(json_data, f)\n    return file_path"
   },
   {
-    "output": "Placeholder answer for question 2971"
+    "output": "dll_name = os.path.basename(filepath)\n    ctypes.CDLL(filepath)\n    dll_dir = os.path.dirname(filepath)\n    dll_pattern = os.path.join(dll_dir, \"*.dll\")\n    dll_files = glob.glob(dll_pattern)\n    for dll_file in dll_files:\n        if os.path.basename(dll_file) != dll_name:\n            shutil.move(dll_file, destination_dir)\n    return dll_name"
   },
   {
-    "output": "Placeholder answer for question 2972"
+    "output": "source_path = os.path.join(DIRECTORY, filename)\n        backup_path = os.path.join(BACKUP_DIRECTORY, filename)\n\n        if not os.path.isfile(source_path):\n            return -1\n\n        try:\n            shutil.copy2(source_path, backup_path)\n        except Exception:\n            return -1\n\n        try:\n            result = subprocess.run([sys.executable, backup_path], capture_output=True, text=True)\n            return result.returncode\n        except Exception:\n            return -1"
   },
   {
-    "output": "Placeholder answer for question 2973"
+    "output": "if 'Age' not in df.columns or 'Weight' not in df.columns:\n        raise KeyError(\"KeyError: If the input DataFrame does not contain the required columns 'Age' and 'Weight'.\")\n    filtered_df = df[(df['Age'] < age) & (df['Weight'] > weight)]\n    if filtered_df.empty:\n        return pd.DataFrame(columns=df.columns)\n    numerical_cols = filtered_df.select_dtypes(include=[np.number]).columns\n    scaler = StandardScaler()\n    standardized_values = scaler.fit_transform(filtered_df[numerical_cols])\n    standardized_df = pd.DataFrame(standardized_values, columns=numerical_cols, index=filtered_df.index)\n    return standardized_df"
   },
   {
-    "output": "Placeholder answer for question 2974"
+    "output": "X_train, X_test, y_train, y_test = train_test_split(feature.values.reshape(-1, 1), target, test_size=0.2, random_state=42)\n    model = LogisticRegression()\n    model.fit(X_train, y_train)\n    y_pred = model.predict(X_test)\n    cm = confusion_matrix(y_test, y_pred)\n    fig, ax = plt.subplots()\n    ax.imshow(cm, interpolation='nearest', cmap=plt.cm.Blues)\n    ax.set_title('Confusion Matrix')\n    ax.set_xlabel('Predicted')\n    ax.set_ylabel('Actual')\n    thresh = cm.max() / 2.0\n    for i in range(cm.shape[0]):\n        for j in range(cm.shape[1]):\n            ax.text(j, i, format(cm[i, j], 'd'),\n                    ha=\"center\", va=\"center\",\n                    color=\"white\" if cm[i, j] > thresh else \"black\")\n    return cm, ax"
   },
   {
-    "output": "Placeholder answer for question 2975"
+    "output": "if not hex_keys:\n            raise ValueError(\"hex_keys must not be empty\")\n        for key in hex_keys:\n            if not isinstance(key, str) or not key:\n                raise ValueError(\"All keys must be non-empty strings\")\n            if not all(c in '0123456789abcdefABCDEF' for c in key):\n                raise ValueError(\"Contains invalid hexadecimal strings\")\n        random.seed(seed)\n        selected_key = random.choice(hex_keys)\n        float_value = struct.unpack('!f', bytes.fromhex(selected_key))[0]\n        md5_hash = hashlib.md5(str(float_value).encode()).hexdigest()\n        return md5_hash"
   },
   {
-    "output": "Placeholder answer for question 2976"
+    "output": "try:\n        network = ipaddress.IPv4Network(ip_range, strict=False)\n    except ValueError as e:\n        raise ValueError(\"Invalid IP range provided.\") from e\n\n    active_ips = []\n    for ip in network.hosts():\n        ip_str = str(ip)\n        try:\n            response = requests.get(f\"http://{ip_str}\", timeout=timeout)\n            if response.status_code == 200:\n                active_ips.append(ip_str)\n        except requests.RequestException:\n            continue\n\n    return active_ips"
   },
   {
-    "output": "Placeholder answer for question 2977"
+    "output": "hex_float = random.choice(hex_keys)\n        float_num = struct.unpack('>f', bytes.fromhex(hex_float))[0]\n        encoded_bytes = str(float_num).encode('utf-8')\n        return encoded_bytes"
   },
   {
-    "output": "Placeholder answer for question 2978"
+    "output": "if not data or not all(key in student for student in data.values() for key in ['Name', 'Age', 'Scores']):\n            raise ValueError(\"If the dictionary does not have the required keys.\")\n\n        df = pd.DataFrame(data.values())\n        df = df.sort_values(by=['Name', 'Age'], ascending=[True, True])\n\n        avg_scores = df['Scores'].apply(lambda x: sum(x) / len(x) if x else 0)\n        avg_scores = pd.Series(avg_scores, index=df['Name'])\n\n        ages = df['Age'].tolist()\n        if not ages:\n            most_common_age = None\n        else:\n            age_counts = Counter(ages)\n            most_common_age = age_counts.most_common(1)[0][0]\n\n        return df, avg_scores, most_common_age"
   },
   {
-    "output": "Placeholder answer for question 2979"
+    "output": "arr = np.random.randint(low=1, high=101, size=ARRAY_SIZE)\n    mean = np.mean(arr)\n    std = np.std(arr)\n    fig, ax = plt.subplots()\n    ax.hist(arr, bins=50, edgecolor='black', alpha=0.7)\n    ax.axvline(mean, color='red', linestyle='--')\n    ax.axvline(mean + std, color='purple', linestyle='--')\n    ax.axvline(mean - std, color='purple', linestyle='--')\n    ax.set_xlabel('Val')\n    ax.set_ylabel('Freq')\n    ax.set_title('Histogram of Random Values')\n    return arr, mean, std, ax"
   },
   {
-    "output": "Placeholder answer for question 2980"
+    "output": "public_key, private_key = rsa.newkeys(2048)\n        zip_filename = \"encrypted_files.zip\"\n\n        with zipfile.ZipFile(zip_filename, 'w', zipfile.ZIP_DEFLATED) as zipf:\n            for root, _, files in os.walk(directory):\n                for file in files:\n                    file_path = os.path.join(root, file)\n                    with open(file_path, 'rb') as f:\n                        file_data = f.read()\n\n                    # Encrypt file data with RSA public key\n                    encrypted_data = rsa.encrypt(file_data, public_key)\n\n                    # Save encrypted data to zip with original filename\n                    arcname = os.path.relpath(file_path, directory)\n                    zipf.writestr(arcname, encrypted_data)\n\n        return public_key, zip_filename"
   },
   {
-    "output": "Placeholder answer for question 2981"
+    "output": "merged_list = []\n    for lst in list_of_lists:\n        merged_list.extend(lst)\n\n    # Reshape for sklearn OneHotEncoder\n    merged_array = np.array(merged_list).reshape(-1, 1)\n\n    # Initialize and fit the encoder\n    encoder = OneHotEncoder(sparse_output=False, handle_unknown='ignore')\n    one_hot = encoder.fit_transform(merged_array)\n\n    return one_hot"
   },
   {
-    "output": "Placeholder answer for question 2982"
+    "output": "response = requests.get(csv_url)\n    if response.status_code != 200:\n        raise Exception(\"If the response status code is not 200.\")\n    data = StringIO(response.text)\n    df = pd.read_csv(data)\n    df_sorted = df.sort_values(by=sort_by_column)\n    return df_sorted"
   },
   {
-    "output": "Placeholder answer for question 2983"
+    "output": "context = ssl.create_default_context()\n    conn = http.client.HTTPSConnection(SERVER_NAME, SERVER_PORT, context=context)\n    try:\n        conn.request(\"GET\", path)\n        response = conn.getresponse()\n        return response.read().decode('utf-8')\n    except ssl.SSLError as e:\n        raise e\n    finally:\n        conn.close()"
   },
   {
-    "output": "Placeholder answer for question 2984"
+    "output": "np.random.seed(rng_seed)\n    if start_year > end_year:\n        raise ValueError(\"start_year must be less than or equal to end_year\")\n    if not email_domain or not isinstance(email_domain, str):\n        raise ValueError(\"email_domain must be a non-empty string\")\n    if not latin_names or not other_names:\n        raise ValueError(\"name lists must contain at least one name\")\n\n    all_names = latin_names + other_names\n    ids = np.random.choice(range(1, 101), size=100, replace=False)\n\n    def normalize_name(name):\n        name = name.encode('latin1').decode('utf-8', 'ignore')\n        name = ''.join(c if c.isalnum() or c.isspace() else '' for c in name)\n        return name\n\n    names = [normalize_name(np.random.choice(all_names)) for _ in range(100)]\n\n    birth_years = np.random.randint(start_year, end_year + 1, size=100)\n    birth_months = np.random.randint(1, 13, size=100)\n    birth_days = np.random.randint(1, 29, size=100)\n\n    dates_of_birth = [\n        datetime(year=int(y), month=int(m), day=int(d))\n        for y, m, d in zip(birth_years, birth_months, birth_days)\n    ]\n\n    emails = [\n        f\"{name.lower()}{year}@{email_domain}\"\n        for name, year in zip(names, birth_years)\n    ]\n\n    df = pd.DataFrame({\n        'ID': ids,\n        'Name': names,\n        'Date of Birth': dates_of_birth,\n        'Email': emails\n    })\n\n    df['Date of Birth'] = pd.to_datetime(df['Date of Birth'])\n    return df"
   },
   {
-    "output": "Placeholder answer for question 2985"
+    "output": "product = np.tensordot(P, T, axes=([1], [0]))\n    flattened = product.reshape(product.shape[0], -1)\n    kmeans = KMeans(n_clusters=n_clusters, random_state=random_state, n_init=n_init)\n    cluster_labels = kmeans.fit_predict(flattened)\n    from sklearn.decomposition import PCA\n    pca = PCA(n_components=2, random_state=random_state)\n    reduced_data = pca.fit_transform(flattened)\n    fig, ax = plt.subplots(figsize=(8, 6))\n    scatter = ax.scatter(reduced_data[:, 0], reduced_data[:, 1], c=cluster_labels, cmap='viridis', alpha=0.6)\n    ax.set_title('KMeans Clustering Visualization')\n    ax.set_xlabel('First Principal Component')\n    ax.set_ylabel('Second Principal Component')\n    plt.colorbar(scatter, ax=ax)\n    return cluster_labels, ax"
   },
   {
-    "output": "Placeholder answer for question 2986"
+    "output": "if rng_seed is not None:\n            seed(rng_seed)\n        data = []\n        for team in teams:\n            goals_scored = randint(0, goals)\n            penalty_cost = randint(0, penalties) * penalty_cost\n            data.append({'Team': team, 'Goals': goals_scored, 'Penalty Cost': penalty_cost})\n        df = pd.DataFrame(data)\n        fig, ax = plt.subplots()\n        df.plot(kind='bar', x='Team', y=['Goals', 'Penalty Cost'], ax=ax)\n        ax.set_ylabel('Goals and Penalty Cost')\n        ax.set_title('Football Match Results')\n        return df, ax"
   },
   {
-    "output": "Placeholder answer for question 2987"
+    "output": "if len(data) < 2:\n        return float('nan')\n\n        # Convert scores from string to float\n        scores = pd.to_numeric(data['scores'], errors='coerce')\n\n        # Encode grades into numerical values based on rank order\n        grade_order = data['grades'].dropna().unique()\n        grade_to_num = {grade: i for i, grade in enumerate(sorted(grade_order))}\n        encoded_grades = data['grades'].map(grade_to_num)\n\n        # Compute Pearson correlation coefficient\n        correlation, _ = pearsonr(scores.dropna(), encoded_grades.dropna())\n\n        return correlation"
   },
   {
-    "output": "Placeholder answer for question 2988"
+    "output": "if seed is not None:\n        random.seed(seed)\n\n    data = []\n    for _ in range(num_entries):\n        user = random.choice(USERS)\n        action = random.choice(['login', 'logout', 'upload', 'download', 'delete'])\n        days_ago = random.randint(0, 6)\n        base_time = datetime.now() - timedelta(days=days_ago)\n        seconds = random.randint(0, 86399)\n        timestamp = base_time + timedelta(seconds=seconds)\n        data.append({\n            'user': user,\n            'action': action,\n            'timestamp': timestamp.isoformat()\n        })\n\n    with open(file_path, 'w') as f:\n        json.dump(data, f, indent=2)\n\n    return file_path"
   },
   {
-    "output": "Placeholder answer for question 2989"
+    "output": "if not isinstance(df, pd.DataFrame) or 'Name' not in df.columns:\n        return \"Invalid input\"\n\n    # Drop duplicates based on 'Name' to ensure unique names\n    df_unique = df.drop_duplicates(subset='Name')\n\n    # Create a figure with two subplots\n    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 6))\n\n    # Histogram of scores\n    ax1.hist(df_unique['Score'], bins=20, edgecolor='black', alpha=0.7)\n    ax1.set_title(\"Histogram of Scores\")\n    ax1.set_xlabel(\"Score\")\n    ax1.set_ylabel(\"Frequency\")\n\n    # Boxplot of scores by country\n    sns.boxplot(data=df_unique, x='Country', y='Score', ax=ax2)\n    ax2.set_title(\"Boxplot of Scores by Country\")\n    ax2.set_xlabel(\"Country\")\n    ax2.set_ylabel(\"Score\")\n\n    # Adjust layout to prevent overlap\n    plt.tight_layout()\n\n    return fig"
   },
   {
-    "output": "Placeholder answer for question 2990"
+    "output": "X = data[columns]\n    y = data[target_column]\n    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\n    model = LogisticRegression(max_iter=1000)\n    model.fit(X_train, y_train)\n    y_pred = model.predict(X_test)\n    accuracy = accuracy_score(y_test, y_pred)\n    return accuracy"
   },
   {
-    "output": "Placeholder answer for question 2991"
+    "output": "# Calculate Z-scores for each row\n        z_scores = pd.DataFrame(zscore(data_matrix, axis=1), columns=[f'Feature {i+1}' for i in range(data_matrix.shape[1])])\n\n        # Add the mean of Z-scores per row as a new column\n        z_scores['Mean'] = z_scores.mean(axis=1)\n\n        # Calculate the correlation matrix of the Z-scores\n        corr_matrix = z_scores.corr()\n\n        # Create a heatmap of the correlation matrix\n        ax = sns.heatmap(corr_matrix, annot=True, fmt=\".2f\", cmap='coolwarm', square=True, cbar_kws={\"shrink\": .8})\n\n        return z_scores, ax"
   },
   {
-    "output": "Placeholder answer for question 2992"
+    "output": "if days_in_past < 0:\n        raise ValueError(\"days_in_past must be non-negative\")\n    today = datetime.now(pytz.UTC).date()\n    target_date = today - timedelta(days=days_in_past)\n    weekday_index = target_date.weekday()\n    return calendar.day_name[weekday_index]"
   },
   {
-    "output": "Placeholder answer for question 2993"
+    "output": "if not isinstance(df, pd.DataFrame):\n        raise ValueError(\"If the input is not a DataFrame, or if the DataFrame is empty.\")\n    if df.empty:\n        raise ValueError(\"If the input is not a DataFrame, or if the DataFrame is empty.\")\n    pca = PCA(n_components=2)\n    components = pca.fit_transform(df)\n    result_df = pd.DataFrame(components, columns=['Principal Component 1', 'Principal Component 2'])\n    fig, ax = plt.subplots()\n    ax.scatter(components[:, 0], components[:, 1])\n    ax.set_title('2 Component PCA')\n    ax.set_xlabel('Principal Component 1')\n    ax.set_ylabel('Principal Component 2')\n    return result_df, ax"
   },
   {
-    "output": "Placeholder answer for question 2994"
+    "output": "if path_to_append not in sys.path:\n        sys.path.append(path_to_append)\n    conn = sqlite3.connect(database)\n    try:\n        conn.execute(\"\"\"\n            CREATE TABLE IF NOT EXISTS paths (\n                path TEXT PRIMARY KEY\n            )\n        \"\"\")\n        conn.execute(\"INSERT OR IGNORE INTO paths (path) VALUES (?)\", (path_to_append,))\n        conn.commit()\n    finally:\n        conn.close()\n    return path_to_append"
   },
   {
-    "output": "Placeholder answer for question 2995"
+    "output": "if hex_key is None:\n            hex_key = random.choice(KEYS)\n        float_value = struct.unpack('!f', bytes.fromhex(hex_key))[0]\n        rounded_float = round(float_value, 2)\n        return rounded_float"
   },
   {
-    "output": "Placeholder answer for question 2996"
+    "output": "if not os.path.exists(source_directory):\n        raise OSError(f\"Source directory does not exist: {source_directory}\")\n\n    Path(target_directory).mkdir(parents=True, exist_ok=True)\n\n    zip_path = os.path.join(target_directory, f\"{zip_name}.zip\")\n\n    with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as zipf:\n        valid_extensions = {'.txt', '.docx', '.xlsx', '.csv'}\n        for ext in valid_extensions:\n            pattern = os.path.join(source_directory, f\"*{ext}\")\n            for file_path in glob.glob(pattern):\n                if os.path.isfile(file_path):\n                    arcname = os.path.basename(file_path)\n                    zipf.write(file_path, arcname=arcname)\n\n    return zip_path"
   },
   {
-    "output": "Placeholder answer for question 2997"
+    "output": "data = {}\n        for col in range(columns):\n            col_name = f'col{col}'\n            dtype = choice(DATA_TYPES)\n            if dtype == str:\n                data[col_name] = [\"\".join(np.random.choice(list('abcdefghijklmnopqrstuvwxyz'), size=5)) for _ in range(rows)]\n            elif dtype == int:\n                data[col_name] = np.random.randint(0, 10, size=rows).tolist()\n            elif dtype == float:\n                data[col_name] = np.random.randint(0, 10, size=rows).astype(float).tolist()\n            elif dtype == list:\n                data[col_name] = [np.random.randint(0, 10, size=np.random.randint(1, 6)).tolist() for _ in range(rows)]\n            elif dtype == tuple:\n                data[col_name] = [tuple(np.random.randint(0, 10, size=np.random.randint(1, 6)).tolist()) for _ in range(rows)]\n            elif dtype == dict:\n                data[col_name] = [dict(zip(np.random.randint(0, 10, size=np.random.randint(1, 6)), np.random.randint(0, 10, size=np.random.randint(1, 6)))) for _ in range(rows)]\n            elif dtype == set:\n                data[col_name] = [set(np.random.randint(0, 10, size=np.random.randint(1, 6))) for _ in range(rows)]\n        return pd.DataFrame(data)"
   },
   {
-    "output": "Placeholder answer for question 2998"
+    "output": "df = pd.DataFrame(d)\n    X = df[['x', 'y']]\n    y = df[target]\n    model = LinearRegression()\n    model.fit(X, y)\n    return model"
   },
   {
-    "output": "Placeholder answer for question 2999"
+    "output": "np.random.seed(seed)\n    sample = np.random.normal(mu, sigma, sample_size)\n    fig, ax = plt.subplots()\n    kde = stats.gaussian_kde(sample)\n    x = np.linspace(ax.get_xlim()[0], ax.get_xlim()[1], 100)\n    ax.plot(x, kde(x))\n    return ax"
   },
   {
-    "output": "Placeholder answer for question 3000"
+    "output": "# Preprocess the text: remove punctuation, convert to lowercase, split into words\n        words = re.findall(r'\\b[a-zA-Z]+\\b', text.lower())\n\n        # Remove stopwords\n        stop_words = set(stopwords.words('english'))\n        words = [word for word in words if word not in stop_words]\n\n        # Remove duplicate consecutive words\n        cleaned_words = []\n        for word in words:\n            if not cleaned_words or cleaned_words[-1] != word:\n                cleaned_words.append(word)\n\n        # Create co-occurrence matrix using CountVectorizer with n-grams\n        vectorizer = CountVectorizer(ngram_range=(1, 1), token_pattern=r'\\b[a-zA-Z]+\\b')\n        word_matrix = vectorizer.fit_transform([' '.join(cleaned_words)])\n        feature_names = vectorizer.get_feature_names_out()\n\n        # Build co-occurrence matrix\n        co_occurrence = np.zeros((len(feature_names), len(feature_names)))\n        word_indices = {word: idx for idx, word in enumerate(feature_names)}\n\n        for i, word in enumerate(cleaned_words):\n            idx = word_indices[word]\n            # Look at context window of size n\n            start = max(0, i - n)\n            end = min(len(cleaned_words), i + n + 1)\n            for j in range(start, end):\n                if i != j:\n                    other_word = cleaned_words[j]\n                    if other_word in word_indices:\n                        other_idx = word_indices[other_word]\n                        co_occurrence[idx, other_idx] += 1\n\n        # Convert to DataFrame\n        df = pd.DataFrame(co_occurrence, index=feature_names, columns=feature_names)\n\n        # Plot the co-occurrence matrix\n        fig, ax = plt.subplots(figsize=(10, 8))\n        im = ax.imshow(df.values, cmap='Blues', aspect='auto')\n        ax.set_title('Co-occurrence Matrix')\n        ax.set_xlabel('Words')\n        ax.set_ylabel('Words')\n\n        # Add text annotations\n        for i in range(len(df)):\n            for j in range(len(df)):\n                text = ax.text(j, i, f'{df.iloc[i, j]:.0f}',\n                               ha=\"center\", va=\"center\", color=\"black\")\n\n        # Add colorbar\n        plt.colorbar(im, ax=ax)\n\n        # Adjust layout\n        plt.tight_layout()\n\n        return df, ax"
   },
   {
-    "output": "Placeholder answer for question 3001"
+    "output": "(feast a c)\n(succumb a)\n(feast b c)\n(succumb b)\n(attack c)\n(overcome c e)\n(attack b)\n(overcome b d)"
   },
   {
-    "output": "Placeholder answer for question 3002"
+    "output": "(pick-up red)\n(stack red blue)\n(pick-up blue)\n(stack blue yellow)\n(pick-up yellow)\n(stack yellow orange)"
   },
   {
-    "output": "Placeholder answer for question 3003"
+    "output": "(clip o10 o4 o7)\n(wretched o4 o7 o8 o1)\n(tightfisted o10 o4 o8)\n(clip o10 o5 o8)\n(wretched o5 o8 o9 o2)\n(tightfisted o10 o5 o9)\n(memory o1 o7 o8)\n(paltry o10 o1 o8)\n(wretched o6 o9 o7 o3)\n(tightfisted o10 o6 o7)"
   },
   {
     "output": "(lift hoist0 crate1 crate0 depot0)\n(load hoist0 crate1 truck0 depot0)\n(lift hoist0 crate0 pallet0 depot0)\n(load hoist0 crate0 truck0 depot0)\n(Drive truck0 depot0 depot1)\n(unload hoist1 crate1 truck0 depot1)\n(Drive truck0 depot1 depot2)\n(unload hoist2 crate0 truck0 depot2)\n(drop hoist2 crate0 pallet2 depot2)\n(lift hoist0 crate2 crate1 depot0)\n(load hoist0 crate2 truck1 depot0)\n(Drive truck1 depot0 depot1)\n(unload hoist1 crate2 truck1 depot1)\n(Drive truck1 depot1 distributor0)\n(unload hoist3 crate2 truck1 distributor0)\n(drop hoist3 crate2 pallet3 distributor0)\n(drop hoist0 crate1 pallet1 depot1)\n(drop hoist0 crate1 pallet0 depot1)"
@@ -10659,10 +10659,10 @@
     "output": "Solution: (7 - 1) * (2 + 2)"
   },
   {
-    "output": "Placeholder answer for question 3554"
+    "output": "(8 + 2) × (2"
   },
   {
-    "output": "Placeholder answer for question 3555"
+    "output": "9 + 2 + 1"
   },
   {
     "output": "Solution: (10 - 2) * (2 + 1)"
@@ -10902,280 +10902,280 @@
     "output": "Expression: 9 * 3 - 4 +"
   },
   {
-    "output": "Placeholder answer for question 3635"
+    "output": "Solution: 10 * (3 - 1) + 4"
   },
   {
-    "output": "Placeholder answer for question 3636"
+    "output": "Solution: (4 - 1) * (11 - 3)"
   },
   {
-    "output": "Placeholder answer for question 3637"
+    "output": "Try: (12 + 1) * (3 - 1) = 13 * 2 = 26 → no."
   },
   {
-    "output": "Placeholder answer for question 3638"
+    "output": "Solution: 13 + (4 * 3) - 1"
   },
   {
-    "output": "Placeholder answer for question 3639"
+    "output": "Try: (6 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3640"
+    "output": "Solution: (5 + 1) * (7 - 3)"
   },
   {
-    "output": "Placeholder answer for question 3641"
+    "output": "Solution: (8 / (1 - 3 / 5))"
   },
   {
-    "output": "Placeholder answer for question 3642"
+    "output": "Solution: (5 - 1) × (9 - 3)"
   },
   {
-    "output": "Placeholder answer for question 3643"
+    "output": "Solution: (10 * 3) - (5 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3644"
+    "output": "Solution: (11 - 5) * (3 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3645"
+    "output": "Try: (12 - (5 + 1)) * 3 = (12 -"
   },
   {
-    "output": "Placeholder answer for question 3646"
+    "output": "Need to use"
   },
   {
-    "output": "Placeholder answer for question 3647"
+    "output": "Try: (6 + 6) × (3 - 1) = 12 ×"
   },
   {
-    "output": "Placeholder answer for question 3648"
+    "output": "Solution: (6 * 3) + (7 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3649"
+    "output": "Try: ("
   },
   {
-    "output": "Placeholder answer for question 3650"
+    "output": "Try: 9 * 3 - 6 + 1 = 2"
   },
   {
-    "output": "Placeholder answer for question 3651"
+    "output": "Solution: (10 - 6) * (3 + 1) * 6"
   },
   {
-    "output": "Placeholder answer for question 3652"
+    "output": "Solution: (11 + 1) * (6 / 3)"
   },
   {
-    "output": "Placeholder answer for question 3653"
+    "output": "Solution: 12 / (1 - 3 / 6)"
   },
   {
-    "output": "Placeholder answer for question 3654"
+    "output": "Expression: (13 - 1) * (6"
   },
   {
-    "output": "Placeholder answer for question 3655"
+    "output": "Solution: (7 - 1) * (7 - 3)"
   },
   {
-    "output": "Placeholder answer for question 3656"
+    "output": "Solution: (8 / (7 - 3)) * 1 = 24"
   },
   {
-    "output": "Placeholder answer for question 3657"
+    "output": "Try: 7 * 3 = 21, 21 + 1 ="
   },
   {
-    "output": "Placeholder answer for question 3658"
+    "output": "Try: (7 - 1) * (10 -"
   },
   {
-    "output": "Placeholder answer for question 3659"
+    "output": "Solution: (12 / (7 - 3)) * (1 + 3)"
   },
   {
-    "output": "Placeholder answer for question 3660"
+    "output": "(7 - 1) * ("
   },
   {
-    "output": "Placeholder answer for question 3661"
+    "output": "(8 + 8) * (3"
   },
   {
-    "output": "Placeholder answer for question 3662"
+    "output": "Try: (9 - 3) * (8 / 1) = 6 * 8 = 48 →"
   },
   {
-    "output": "Placeholder answer for question 3663"
+    "output": "Try: (8 * 3)"
   },
   {
-    "output": "Placeholder answer for question 3664"
+    "output": "Solution: (11 - 1) * (3 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3665"
+    "output": "Try: 12 * (3 - 1) = 12 * 2 = 24 → that’s 24, but we haven"
   },
   {
-    "output": "Placeholder answer for question 3666"
+    "output": "Solution: (13 - 1) * (3 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3667"
+    "output": "Try: 3 * (9 - 1) = 3 * 8 = 24 — that’s promising"
   },
   {
-    "output": "Placeholder answer for question 3668"
+    "output": "Try: (10 - 1) * 3 = 27; 27 - 3 = 24 — again, need two 3s."
   },
   {
-    "output": "Placeholder answer for question 3669"
+    "output": "Try: (11 + 1) * (3 -"
   },
   {
-    "output": "Placeholder answer for question 3670"
+    "output": "Try: (9 + 3) * (1 + 1"
   },
   {
-    "output": "Placeholder answer for question 3671"
+    "output": "Solution: 13 + 9 + 3 - 1"
   },
   {
-    "output": "Placeholder answer for question 3672"
+    "output": "But let’s double-check: 10 + 10 = 20, 20 + 3 = 23, 23 +"
   },
   {
-    "output": "Placeholder answer for question 3673"
+    "output": "(11 + 1) * (10 - 3) = 12 * 7 = 84 → too"
   },
   {
-    "output": "Placeholder answer for question 3674"
+    "output": "Try: 10 * (12 / (3 + 1)) = 10 * (12"
   },
   {
-    "output": "Placeholder answer for question 3675"
+    "output": "Solution: (11 + 11) + (3 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3676"
+    "output": "Is there another way? Let"
   },
   {
-    "output": "Placeholder answer for question 3677"
+    "output": "Solution: (12 / (1 - 3 / 12))"
   },
   {
-    "output": "Placeholder answer for question 3678"
+    "output": "Used: 3, 12, 13,"
   },
   {
-    "output": "Placeholder answer for question 3679"
+    "output": "(13 + 1"
   },
   {
-    "output": "Placeholder answer for question 3680"
+    "output": "Solution: (4 + 4) × (4 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3681"
+    "output": "Solution: (5 - 1) * (4 + 2)"
   },
   {
-    "output": "Placeholder answer for question 3682"
+    "output": "(4 * 4) + 6 + 1 ="
   },
   {
-    "output": "Placeholder answer for question 3683"
+    "output": "In"
   },
   {
-    "output": "Placeholder answer for question 3684"
+    "output": "Try: (8 * 4) - (4 * 1) = 32 - 4 = 28 → no"
   },
   {
-    "output": "Placeholder answer for question 3685"
+    "output": "Solution: (9 - 1) * (4 + 2)"
   },
   {
-    "output": "Placeholder answer for question 3686"
+    "output": "10 + 4 + 4 + 1"
   },
   {
-    "output": "Placeholder answer for question 3687"
+    "output": "Solution: 4 * (11 - 4 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3688"
+    "output": "Solution: 12 * (1 + 4 / 4)"
   },
   {
-    "output": "Placeholder answer for question 3689"
+    "output": "But we used 5, 5, 1, 4 — yes, all numbers"
   },
   {
-    "output": "Placeholder answer for question 3690"
+    "output": "Can"
   },
   {
-    "output": "Placeholder answer for question 3691"
+    "output": "Solution: (7 * 4) - (5 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3692"
+    "output": "Solution: (8 - 4) * (5 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3693"
+    "output": "Solution: (9 - 5) * (4 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3694"
+    "output": "Solution: (10 - 4) * (5 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3695"
+    "output": "Try"
   },
   {
-    "output": "Placeholder answer for question 3696"
+    "output": "Check: 5 +"
   },
   {
-    "output": "Placeholder answer for question 3697"
+    "output": "Solution: (13 - 5) * (4 - 1)"
   },
   {
-    "output": "Placeholder answer for question 3698"
+    "output": "Try: 6 * (6 - 4 / 1) = 6 * (6 - 4) ="
   },
   {
-    "output": "Placeholder answer for question 3699"
+    "output": "Try: 7 * 4 ="
   },
   {
-    "output": "Placeholder answer for question 3700"
+    "output": "Try"
   },
   {
-    "output": "Placeholder answer for question 3701"
+    "output": "Try: 4 * (9 - 6) = 4 * 3 = 12, then 12 * 2 = 24 — need to make 2"
   },
   {
-    "output": "Placeholder answer for question 3702"
+    "output": "Try: (6 * 4) + (10 - 10) → no"
   },
   {
-    "output": "Placeholder answer for question 3703"
+    "output": "(6 * 4) * (11 / 11)"
   },
   {
-    "output": "Placeholder answer for question 3704"
+    "output": "Can we do: 6 * 4 * ("
   },
   {
-    "output": "Placeholder answer for question 3705"
+    "output": "Solution: (13 - 1) * (6 - 4)"
   },
   {
-    "output": "Placeholder answer for question 3706"
+    "output": "Solution: (7 + 1) * (7 - 4)"
   },
   {
-    "output": "Placeholder answer for question 3707"
+    "output": "Solution: (7 - 1) × (8 - 4)"
   },
   {
-    "output": "Placeholder answer for question 3708"
+    "output": "Solution: (9 - 1) * (7 - 4)"
   },
   {
-    "output": "Placeholder answer for question 3709"
+    "output": "Solution: (11 - 7) * (4 + 1)"
   },
   {
-    "output": "Placeholder answer for question 3710"
+    "output": "That uses all numbers exactly once, only +, and no parentheses needed"
   },
   {
-    "output": "Placeholder answer for question 3711"
+    "output": "Try: (13 - 1) * (7 - 4) = 12 * 3"
   },
   {
-    "output": "Placeholder answer for question 3712"
+    "output": "That uses: 8,"
   },
   {
-    "output": "Placeholder answer for question 3713"
+    "output": "Alternative: (9 - 1) * (8 / 4) = 8 * 2 = 16"
   },
   {
-    "output": "Placeholder answer for question 3714"
+    "output": "Solution: (11 + 1) * (8 / 4)"
   },
   {
-    "output": "Placeholder answer for question 3715"
+    "output": "Try: (8"
   },
   {
-    "output": "Placeholder answer for question 3716"
+    "output": "Solution: (13 - 1) * (8 / 4)"
   },
   {
-    "output": "Placeholder answer for question 3717"
+    "output": "Try: (10 - 4) * (9 - 1) = 6 * 8 = 48 → too big."
   },
   {
-    "output": "Placeholder answer for question 3718"
+    "output": "Try: (9 - 1) = 8, (11 - 4) = 7 →"
   },
   {
-    "output": "Placeholder answer for question 3719"
+    "output": "Solution: 12 * ((9 - 1) / 4)"
   },
   {
-    "output": "Placeholder answer for question 3720"
+    "output": "36 - 13 = 23, 23 + 1 = 24 →"
   },
   {
-    "output": "Placeholder answer for question 3721"
+    "output": "Try: 10 * (1 + 4) -"
   },
   {
-    "output": "Placeholder answer for question 3722"
+    "output": "Solution: (11 - 1) * (10 - 4)"
   },
   {
-    "output": "Placeholder answer for question 3723"
+    "output": "Try: (12 + 1) * (4 - 10) = 13 * (-"
   },
   {
-    "output": "Placeholder answer for question 3724"
+    "output": "12 / 6"
   },
   {
-    "output": "Placeholder answer for question 3725"
+    "output": "Solution: 5 * (5 - 1 / 5)"
   },
   {
-    "output": "Placeholder answer for question 3726"
+    "output": "Try: 5 * (6 - 1) - 5 = 5 *"
   },
   {
     "output": "Solution: (5 - 1) * (9 - 5)"
