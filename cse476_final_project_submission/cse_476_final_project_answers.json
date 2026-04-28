@@ -11178,226 +11178,226 @@
     "output": "Try: 5 * (6 - 1) - 5 = 5 *"
   },
   {
-    "output": "Solution: (5 - 1) * (9 - 5)"
+    "output": "Try: (5 +"
   },
   {
     "output": "Solution: (10 - 5) * (5 + 1)"
   },
   {
-    "output": "So: (11 - 5) = 6; (5 - 1) = 4; 6"
+    "output": "Solution: (5 - 1) * (11 - 5)"
   },
   {
-    "output": "But 12 / 12 uses"
+    "output": "Try: 5 * (5 - 1) = 5 * 4 = 20, then 20 + 12 ="
   },
   {
-    "output": "But"
+    "output": "Yes — uses each number exactly once, uses only allowed operations ("
   },
   {
-    "output": "Solution: (6 / (1 - 5 / 6))"
+    "output": "(6 * 6) / (5 - 1) = 36 /"
   },
   {
-    "output": "Solution: (7 - 1) * (6 - 5) * 24"
+    "output": "Try: (7 - 1) * (6 - 5) ="
   },
   {
-    "output": "Try: 8 * (6 / (5 - 1)) = 8 * (6 / 4) ="
+    "output": "Try: (8 - 6) = 2; (5 - 1) = 4;"
   },
   {
-    "output": "(6 * 5) - 9 + 1 = 30"
+    "output": "Solution: (9 - 5) * (6 + 1)"
   },
   {
-    "output": "Try: (6 - 1) * (5 - 1) ="
+    "output": "Solution: (10 - 6) * (5 + 1)"
   },
   {
-    "output": "1 - 5/11 ="
+    "output": "Compute 5/11 ≈ 0.4545; 1 - 0.4545 = 0.5455; 6 / 0.5455"
   },
   {
-    "output": "Solution: (12 / (6 - 5)) * (1 + 5)"
+    "output": "Is there any"
   },
   {
-    "output": "Can we make 2 from 1, 5, 6?"
+    "output": "Try: (13 - 5) * (6 - 1) = 8 * 5 = 40"
   },
   {
-    "output": "Try: (5 × 7) -"
+    "output": "Try: ("
   },
   {
     "output": "Solution: (9 - 5) * (7 - 1)"
   },
   {
-    "output": "Solution: (7 * 5) - (10 + 1)"
+    "output": "Verify"
   },
   {
-    "output": "Operations: +"
+    "output": "(11 - 7) = 4, (5 + 1) = 6, 4 * 6 = 24."
   },
   {
-    "output": "But let’s check: 12 * (7 - 5) * 1 = 12 * 2 * 1 = 24"
+    "output": "But let’s check: 12 * (7 - 5) * 1 ="
   },
   {
     "output": "Solution: 13 + 7 + 5 - 1"
   },
   {
-    "output": "Can we incorporate"
+    "output": "Try: (8 + 1) = 9, 9 - 5 ="
   },
   {
-    "output": "(9 + 1) * 2"
+    "output": "So: (8 - 5) = 3"
   },
   {
-    "output": "Solution: (10 - 8) * (5 + 1) * 12"
+    "output": "But the question doesn't require using all operations — just that"
   },
   {
-    "output": "(1"
+    "output": "But is that valid?"
   },
   {
     "output": "Solution: 12 * (8 / (5 - 1))"
   },
   {
-    "output": "Try"
+    "output": "Solution: (13 - 1) * (5 - 1)"
   },
   {
-    "output": "But let"
+    "output": "Try: (9 + 1) *"
   },
   {
     "output": "Solution: (10 - 1) * (5 - 1)"
   },
   {
-    "output": "Try: 11 * (1 +"
+    "output": "Try: 5 * (11 - 9) = 5 *"
   },
   {
-    "output": "But"
+    "output": "Solution: (12 - 9) * (5 + 1)"
   },
   {
-    "output": "Try: (5"
+    "output": "Try: 9 * (13 - 5) = 9 *"
   },
   {
-    "output": "Solution: (10 + 10) + (5 - 1)"
+    "output": "Solution: (10 + 10 + 1) * 1"
   },
   {
-    "output": "Expression: ("
+    "output": "Try: (5 * 10) - (11 + 1) = 50 - 1"
   },
   {
-    "output": "Try: 10 + 12 = 22, 5 -"
+    "output": "Try: (12 - 1) = 11, (10 - 5) = 5 → 11 *"
   },
   {
-    "output": "Try: (10 * 1) + (13 +"
+    "output": "Solution: (13 - 1) * (10 - 5)"
   },
   {
-    "output": "Try: (1"
+    "output": "Try: 11 * (1 + 5) ="
   },
   {
-    "output": "Try: 12 * (1 + 1) = 24"
+    "output": "1"
   },
   {
-    "output": "Used: 12, 12, 5"
+    "output": "Solution: (12 / (1 - 5 / 12))"
   },
   {
-    "output": "Solution: (6 / (1 - 6 / 6))"
+    "output": "Solution: 6 * (6 - 1) - 6"
   },
   {
-    "output": "Solution: (6 / (1 - 6 / 8))"
+    "output": "Alternative: (8 -"
   },
   {
-    "output": "Try: (6 + 6)"
+    "output": "Solution: (9 - 6) * (6 + 1)"
   },
   {
-    "output": "(6 * 6)"
+    "output": "Yes: (10 - 6) = 4; 4 * 6 = 24; 24 * 1 ="
   },
   {
-    "output": "So: 11 + 6 + 6 +"
+    "output": "Solution: (6 * 6) - 11 - 1"
   },
   {
-    "output": "Alternative: 12 * (1 + 1) = 24, but"
+    "output": "Solution: 12 * (6 / 6 + 1)"
   },
   {
-    "output": "Solution: 6 * 6 - 13 + 1"
+    "output": "Solution: 13 + 6 + 6 - 1"
   },
   {
-    "output": "Solution: (9 - 7) * (6 + 1) * 12"
+    "output": "Try: 6 / (1"
   },
   {
     "output": "Solution: (10 - 6) * (7 - 1)"
   },
   {
-    "output": "What if: (11 + 7 + 6) * 1 ="
+    "output": "Solution: (11 - 7) * (6 + 1)"
   },
   {
-    "output": "Try: (6 / (1 - 7/12)) → 7/12 ≈ 0.583, 1 -"
+    "output": "Solution: 12 + 6 + 7 - 1"
   },
   {
-    "output": "Solution: 8 * ((8 - 6) + 1)"
+    "output": "Solution: (8 / (1 - 6 / 8))"
   },
   {
-    "output": "But"
+    "output": "6 / 2 = 3"
   },
   {
-    "output": "But let’s check: 10 + 8 + (6 *"
+    "output": "Try: (8 * 6) / (10 / 1) ="
   },
   {
     "output": "Solution: (8 - 6) * (11 + 1)"
   },
   {
-    "output": "Try: (12"
+    "output": "Try: 6 * (12 - 8) * 1 = 6"
   },
   {
-    "output": "Try"
+    "output": "Solution: (8 - 6) * (13 - 1)"
   },
   {
-    "output": "Solution: (9 + 9 + 6) / 1 = 24"
+    "output": "9 * 5/3 = 45"
   },
   {
-    "output": "Solution: (10 - 6) * (9 - 1)"
+    "output": "Solution: 10 + 9 + 6 - 1"
   },
   {
-    "output": "Solution: 6 * (12 - 9 + 1)"
+    "output": "Solution: 6 * ((12 - 9) + 1)"
   },
   {
-    "output": "So"
+    "output": "Try: (9 + 1) * (13 - 6) = 10 * 7 = 70 → too big"
   },
   {
-    "output": "Try: 6 * 10 ="
+    "output": "Solution: (12 / (10 - 6)) * 1 * 24"
   },
   {
-    "output": "(6 / ("
+    "output": "Solution: (13 - 1) * (10 - 6)"
   },
   {
     "output": "Solution: (11 + 1) * (12 / 6)"
   },
   {
-    "output": "Can"
+    "output": "Solution: (13 - 1) * (6 - 1)"
   },
   {
-    "output": "Try: (12 + 12) * (1 + 1) = 24 * 2 = 48 →"
+    "output": "Try: (12 * 2) = 24. Can we make"
   },
   {
     "output": "Solution: (13 - 1) * (12 / 6)"
   },
   {
-    "output": "Try: (9 - 1) * (7 - 7) = 8 *"
+    "output": "Solution: (7 - 1) * (9 - 7)"
   },
   {
-    "output": "(7 + 7) = 14 → 9 + 14 = 23 →"
+    "output": "But we can simplify: 10 +"
   },
   {
-    "output": "Solution: (11 - 7) * (7 - 1)"
+    "output": "Solution: (7 - 1) * (11 - 7)"
   },
   {
-    "output": "Alternative idea: 12 / (1 -"
+    "output": "Solution: 12 * (1 + 7 / 7)"
   },
   {
-    "output": "64 / x"
+    "output": "Solution: (8 / (1 - 7 / 8))"
   },
   {
-    "output": "Solution: 8 * (9 - (7 - 1))"
+    "output": "Solution: (9 - 1) * (8 - 7) * 24"
   },
   {
     "output": "Solution: 10 + 8 + 7 - 1"
   },
   {
-    "output": "Try: (8 + 1) * (11 - 7) = 9 * 4 ="
+    "output": "Solution: 8 * (11 - 7 - 1)"
   },
   {
     "output": "Solution: (12 - 8) * (7 - 1)"
   },
   {
-    "output": "(9 + 1) *"
+    "output": "Try: 9 * (7 -"
   },
   {
     "output": "Solution: (9 - 1) * (10 - 7)"
@@ -11406,19 +11406,19 @@
     "output": "Solution: (11 + 1) * (9 - 7)"
   },
   {
-    "output": "Solution: (12 - 9) * (7 + 1)"
+    "output": "Try: (9 -"
   },
   {
     "output": "Solution: (13 - 9) * (7 - 1)"
   },
   {
-    "output": "Solution: 12 * (10 - 7 - 1)"
+    "output": "Try: (7 - 1) = 6, (12 / (10 -"
   },
   {
-    "output": "Try: (7 * 1"
+    "output": "Try: 13 + 10 = 2"
   },
   {
-    "output": "Solution: 12 * (12 / (7 - 1))"
+    "output": "So: (12 * (7 - 1)) /"
   },
   {
     "output": "Solution: (13 - 1) * (12 / 7)"
@@ -11427,196 +11427,196 @@
     "output": "Solution: (13 - 1) * (13 - 7)"
   },
   {
-    "output": "Another idea: (8"
+    "output": "Solution: (8 / (1 - 8 / 8))"
   },
   {
-    "output": "Solution: (9 - 1) * (8 - 8 + 8)"
+    "output": "Try: (9 + 1) / ("
   },
   {
-    "output": "Solution: 8 * ((10 - 8) + 1)"
+    "output": "Solution: 8 * (10 - 8 + 1)"
   },
   {
-    "output": "Try: (8 × 8) = 64, 64 / (11"
+    "output": "Try: (11 * 1) + (8 + 8) = 11 + 16 = 27 —"
   },
   {
-    "output": "Solution: 12 * (1 + 8 / 8)"
+    "output": "Solution: 12 * (8 / 8 + 1)"
   },
   {
-    "output": "Solution: 8 * (11 - 9 + 1)"
+    "output": "Solution: (9 - 1) * (11 - 8)"
   },
   {
-    "output": "Solution: 12 * ((9 - 8) + 1)"
+    "output": "Try: (8 - 1) = 7, (12 - 9) = 3 → 7"
   },
   {
-    "output": "So: 8 ×"
+    "output": "Solution: 8 * (13 - 9 -"
   },
   {
-    "output": "Solution: (10 - 8) * (11 + 1)"
+    "output": "Solution: (11 + 1) * (10 - 8)"
   },
   {
-    "output": "Solution: (12 - 8) * (10 - 1)"
+    "output": "Try: (8 / (12 / (10 - 1))) → 10 - 1 = 9 → 12 / 9 ="
   },
   {
     "output": "Solution: (13 - 1) * (10 - 8)"
   },
   {
-    "output": "Parentheses used → allowed."
+    "output": "Solution: (12 - 8) * (11 - 1)"
   },
   {
-    "output": "Then: 4 *"
+    "output": "Solution: 8 * ((13 - 11) + 1)"
   },
   {
-    "output": "Solution: (12 / (1 - 8 / 12))"
+    "output": "Try"
   },
   {
-    "output": "Check: (12 - 9) = 3, (9 - 1) = 8,"
+    "output": "Solution: 12 * (1 + (9 / 9))"
   },
   {
-    "output": "Solution: (12 - 10) * (9 + 1)"
+    "output": "Solution: 12 * ((10 - 9) + 1)"
   },
   {
-    "output": "Try: (13 - 10) = 3, (9 - 1) = 8 → 3 * 8 ="
+    "output": "(10 - 1) = 9"
   },
   {
-    "output": "But what if we do: (11 + 11) * (1 + 9) = 22 *"
+    "output": "Try: (9 + 1) * (11 -"
   },
   {
-    "output": "Try: (11 + 1) * (12 / 9)"
+    "output": "Solution: (12 - 9) * (11 + 1)"
   },
   {
-    "output": "Try: (11 - 1) * (13 - 9) ="
+    "output": "Solution: (13 - 1) * (11 - 9)"
   },
   {
-    "output": "Solution: (12 / (1 - 9 / 12))"
+    "output": "Try: (12 * 12) /"
   },
   {
-    "output": "Solution: (12 - 10) * (10 + 1) * 24"
+    "output": "Solution: 12 * ((10 / 10) + 1)"
   },
   {
-    "output": "Solution: (11 + 1) * (12 - 10)"
+    "output": "Solution: 12 * (11 - 10 + 1)"
   },
   {
-    "output": "Solution: (12 / (10 - 12)) * (1 - 12)"
+    "output": "Can we do (12 + 12) * (10 / 10)"
   },
   {
-    "output": "Solution: 12 * ((13 - 10) - 1)"
+    "output": "Verify: 12 - 10 = 2; 13 - 1 = 12; 2 * 12 ="
   },
   {
     "output": "Solution: 12 * (1 + (11 / 11))"
   },
   {
-    "output": "Try: (11 * 1) + (13 - 11) ="
+    "output": "Solution: (13 - 11) * (11 + 1)"
   },
   {
-    "output": "Solution: (12 / (11 - 12)) * (1 - 12)"
+    "output": "Solution: 12 * ((12 - 11"
   },
   {
-    "output": "So: (12 * (13 -"
+    "output": "Solution: (13 - 11) * (12 + 1)"
   },
   {
     "output": "Solution: (13 - 11) * (13 - 1)"
   },
   {
-    "output": "1 + 1 = 2"
+    "output": "Solution: 12 * (12 / 12 + 1)"
   },
   {
-    "output": "Solution: 12 * ((13 - 12) + 1)"
-  },
-  {
-    "output": "Try: (12 + 1) × (13 − 13) = 13 × 0 = 0 — no."
-  },
-  {
-    "output": "(3 × 2) × (2 + 2) = 6 × 4 = 2"
-  },
-  {
-    "output": "Solution: (2 + 2 + 2) * 4"
-  },
-  {
-    "output": "Try"
-  },
-  {
-    "output": "Solution: (7 - 2) * (2 + 2)"
-  },
-  {
-    "output": "2 / 2 = 1, 2 + 1 = 3, 8 * 3 = 24."
-  },
-  {
-    "output": "Alternative: 9 * (2 + 2) = 9 * 4 = 36 → too"
-  },
-  {
-    "output": "Try: 2 * (10 + 2) = 2 * 12 = 24 — again, only three numbers"
-  },
-  {
-    "output": "Try: (11 - 2"
-  },
-  {
-    "output": "Solution: (2 + 2) * (12 / 2)"
-  },
-  {
-    "output": "(2 * (13 - 2)) + 2 = (2"
-  },
-  {
-    "output": "Solution: (3 + 3) × (2 + 2)"
-  },
-  {
-    "output": "Try: 3 * (4 + 2 + 2) = 3 * 8 = 24 → yes! 4 + 2 + 2 = 8, 3 * 8 ="
-  },
-  {
-    "output": "Try: (2 + 2) × (5 + 1) → but no 1."
-  },
-  {
-    "output": "Solution: 6 * (3 + (2 / 2))"
-  },
-  {
-    "output": "Solution: (7 - 3) * (2 + 2) * 2"
-  },
-  {
-    "output": "8 + 2 - 2 ="
-  },
-  {
-    "output": "Solution: (9 - 3) * (2 + 2)"
-  },
-  {
-    "output": "(10 * 3) - (2 * 2) = 30 - 4 ="
-  },
-  {
-    "output": "(2 * 11) + 2 = 24 → but we didn’t use"
-  },
-  {
-    "output": "Try"
-  },
-  {
-    "output": "Solution: (13 - 3) * (2 + 2)"
-  },
-  {
-    "output": "Solution: (4 + 4) * (2 + 2)"
-  },
-  {
-    "output": "Solution: (5 * 4) + (2 + 2)"
-  },
-  {
-    "output": "Now, verify: numbers"
-  },
-  {
-    "output": "Solution: (7 * 4) - (2 + 2)"
-  },
-  {
-    "output": "Solution: (8 * 2) + (4 * 2)"
-  },
-  {
-    "output": "Try: (2 + 2) * (9 - 3) → but we don’t have"
-  },
-  {
-    "output": "Try: (10 + 2) * 2 * (4 / 4) = 12 *"
-  },
-  {
-    "output": "Solution: (11 * 2) + (4 / 2)"
+    "output": "So: 12 × ("
   },
   {
     "output": "12 /"
   },
   {
-    "output": "Solution: (13 * 2) - (4 - 2)"
+    "output": "But we can write it"
+  },
+  {
+    "output": "Solution: (4 + 2) * (2 + 2)"
+  },
+  {
+    "output": "Operations: +"
+  },
+  {
+    "output": "Try: (7 + 2) * (2 + 2) = 9 * 4 = 36 → too big"
+  },
+  {
+    "output": "Solution: 8 * (2 + (2 / 2))"
+  },
+  {
+    "output": "Try: 2 * 2 = 4, 9 - 2 = 7, 4"
+  },
+  {
+    "output": "Solution: (10 + 2) * (2 + 2)"
+  },
+  {
+    "output": "Try: 11 * 2 = 22, then 22 +"
+  },
+  {
+    "output": "Solution: (12 / (2 + 2)) * 2 * 2"
+  },
+  {
+    "output": "Solution: (13 - 2) * (2 + 2)"
+  },
+  {
+    "output": "Solution: (3 + 3) × (2 + 2)"
+  },
+  {
+    "output": "Then: 4 * 3"
+  },
+  {
+    "output": "Try: (5 + 3) × 2 = 8 × 2 = 16 → 16 + 2 = 18 → no"
+  },
+  {
+    "output": "Try: (3 + 2) ="
+  },
+  {
+    "output": "Solution: (7 - 3) * (2 + 2) * 2"
+  },
+  {
+    "output": "Solution: (8 / (3 - 2)) * (2 + 2)"
+  },
+  {
+    "output": "Solution: (9 - 3) * (2 + 2)"
+  },
+  {
+    "output": "Try: 3 * 10"
+  },
+  {
+    "output": "Solution: (11 - 3) * (2 + 2)"
+  },
+  {
+    "output": "Solution: (12 / (3 - 2)) * 2"
+  },
+  {
+    "output": "Try: 13"
+  },
+  {
+    "output": "But we used 4, 4, 2,"
+  },
+  {
+    "output": "Solution: (5 * 4) + (2 + 2)"
+  },
+  {
+    "output": "Solution: (6 - 2) * (4 + 2)"
+  },
+  {
+    "output": "(4 + 2) * (7 - 2"
+  },
+  {
+    "output": "Solution: (8 / (4 - 2)) * 2 * 2"
+  },
+  {
+    "output": "(9 + 4 + 2 + 2)"
+  },
+  {
+    "output": "Solution: (10 + 2) * (4 / 2)"
+  },
+  {
+    "output": "Solution: (11 * 2) + (4 / 2)"
+  },
+  {
+    "output": "But order: (12 - 2) * 2 + 4 = 10 * 2 +"
+  },
+  {
+    "output": "Solution: 13 * 2 - (4 / 2)"
   },
   {
     "output": "Solution: (5 * 5) - (2 / 2)"
@@ -11625,13 +11625,13 @@
     "output": "Solution: (5 - 2) * (6 + 2)"
   },
   {
-    "output": "Solution: (7 * 2) + (5 * 2)"
+    "output": "Solution: (7 - 5) * (2 + 2) * 6"
   },
   {
-    "output": "Try: 8 × (2 + 2) = 8 × 4 ="
+    "output": "Try: (8 * 5)"
   },
   {
-    "output": "Try: (9 + 5 + 2) *"
+    "output": "Try: 5 * (2 + 2) ="
   },
   {
     "output": "Solution: (10 - 2) * (5 - 2)"
@@ -11640,286 +11640,286 @@
     "output": "Solution: (11 - 5) * (2 + 2)"
   },
   {
-    "output": "Operations: *, +"
+    "output": "Alternative: Try (12 - 2) * (5 - 2) = 10 *"
   },
   {
-    "output": "But is this acceptable"
+    "output": "Solution: (6 * 2) + (6 * 2)"
   },
   {
-    "output": "Try: (6 + 2) * (7 - 2) = 8"
+    "output": "Try: (6 - 2) * ("
   },
   {
     "output": "Solution: (8 - 2) * (6 - 2)"
   },
   {
-    "output": "Alternatively,"
+    "output": "Solution: (9 - 6) * (2 + 2) * 2"
   },
   {
-    "output": "Solution: (10 - 6) * (2 + 2) * 6"
+    "output": "Solution: (10 * 2) + (6 - 2)"
   },
   {
-    "output": "Try: 6 * (2 + 2) ="
+    "output": "Try: (6 - 2) * (11 - 2) = 4 * 9"
   },
   {
     "output": "Solution: (12 - 6) * (2 + 2)"
   },
   {
-    "output": "Try: (13 − 6) = 7, then 7 * 2 = 1"
+    "output": "Try: 2 * 2 = 4, 13 - 6 = 7 → 4 * 7 = 2"
   },
   {
-    "output": "Try: (2 + 2) * (7 - 7/7) → 7/7 = 1 → 7 - 1 = 6 → 4"
+    "output": "Solution: (7 - 2) * (7 - 2)"
   },
   {
-    "output": "Solution: (8 / (7 - 2)) * 2 * 2"
+    "output": "Try: (8 / (7 -"
   },
   {
-    "output": "Try: 7 * 2 = 14, 10 + 2 = 12 → 14 + 1"
+    "output": "Solution: (10 - 2) * (7 - 2)"
   },
   {
-    "output": "Check: 7 × 2"
+    "output": "Solution: (12 / (7 - 2)) * 2 * 2"
   },
   {
-    "output": "But let’s see if there’s a more complex solution — but the question doesn’t require complexity,"
+    "output": "But let’s verify: numbers used"
   },
   {
-    "output": "Expression: (8 - 2) * (8 / 2) = 6 * 4 ="
+    "output": "8 / 2 = 4"
   },
   {
-    "output": "Try: (8 × 2) + (9 - 2) = 16 + 7 = 2"
+    "output": "Try: 8 * (9 - 2 - 2) = 8 * 5 = 40 → too high."
   },
   {
     "output": "Solution: (10 * 2) + (8 / 2)"
   },
   {
-    "output": "But let's see if there's a more"
+    "output": "Solution: (12 / (8 / (2 + 2)))"
   },
   {
-    "output": "Try: (9 * 2) + (10 / 2"
+    "output": "Try: (9 * 2) + (2 + 10) = 18 + 12 = 30 →"
   },
   {
-    "output": "Solution: (11 - 9) * (2 + 2) * 6"
+    "output": "Try: (11 - 9) = 2, then we have 2, 2, 2 — can we make"
   },
   {
-    "output": "This is valid."
+    "output": "Solution: (9 * 2) + (12 / 2)"
   },
   {
     "output": "Solution: (10 + 10) + (2 + 2)"
   },
   {
-    "output": "Try: (1"
+    "output": "Try: 11 + 10 = 21, 2 + 2 = 4 → 21 +"
   },
   {
-    "output": "Try: 13 * 2 = 26, 26 - 10 = 16, 1"
+    "output": "Solution: 13 + 10 + (2 / 2)"
   },
   {
-    "output": "Try: (11"
+    "output": "Try: (11 * 2) + (2) = 24"
   },
   {
-    "output": "Solution: (12 - 2) * (11 - 2)"
+    "output": "Solution: (11 + 12) + (2 / 2)"
   },
   {
-    "output": "Solution: (13 + 11) + (2 - 2)"
+    "output": "Solution: (13 + 11) * (2 / 2)"
   },
   {
     "output": "Solution: (12 / (12 - 2)) * 2 * 2"
   },
   {
-    "output": "Try: (13 - 12) ="
+    "output": "Try: 13 * 2 = 26, 26 - 2 = 24, then"
   },
   {
-    "output": "Try: (13 - (13 / 13)) * 2 → 13 / 13 = 1 → 13 - 1 = 12"
+    "output": "Try: (13 * 2) + (13 - 2) = 26"
   },
   {
-    "output": "Alternative"
+    "output": "Solution: (3 + 3 + 3) * 2"
   },
   {
-    "output": "Try: ("
+    "output": "Try: (3 + 5) = 8 → (3 × 2) = 6 → 8 × 3 = 2"
   },
   {
-    "output": "Solution: (6 * 3) + (3 * 2)"
+    "output": "Solution: (3 + 3) * (6 - 2)"
   },
   {
-    "output": "Solution: (7 - 3) * (3 * 2)"
+    "output": "Solution: (7 - 3) * (3 + 2)"
   },
   {
-    "output": "Solution: (8 / (3 - 2)) * 3 = 24"
+    "output": "2. (3 + 3) * ("
   },
   {
-    "output": "Try: 9 * (3 - (2 / 3)) → 2 / 3 ≈ 0.666"
+    "output": "Try: (3 * 3) = 9 → then 9 + 9 = 18 → 18"
   },
   {
-    "output": "Solution: (10 * 3) - (3 * 2)"
+    "output": "Solution: (10 * 3) - (3"
   },
   {
     "output": "Solution: (11 - 3) * (3 + 2)"
   },
   {
-    "output": "Solution: 12 * 2 * (3 / 3)"
+    "output": "All numbers used exactly once: 12, 2, 3, 3 → yes"
   },
   {
-    "output": "Solution: 13 + (3 * 3 + 2)"
+    "output": "Solution: (13 - 3) * (3 - 2) * 2.4"
   },
   {
-    "output": "(4 * 4) +"
+    "output": "4 * 3 = 12"
   },
   {
-    "output": "Solution: 4 * (5 + (3 - 2))"
+    "output": "Try: (5 * 3) + (4 + 2"
   },
   {
-    "output": "(6 +"
+    "output": "Numbers used: 6, 3,"
   },
   {
-    "output": "Try:  (4 / (7 - 3)) = 4 /"
+    "output": "Solution: (7 - 3) * (4 + 2)"
   },
   {
-    "output": "(8 * 4) - (2 + 3) = 32 -"
+    "output": "Try: (8 - 2) * ("
   },
   {
-    "output": "Now try: (4 + 2) * (9 - 3) = 6 * 6 = 36 → too high"
+    "output": "Try: 3 * (9 -"
   },
   {
-    "output": "But let’s check: 4*3 = 12, 10+2=12, 12+1"
+    "output": "Expression: (3 * 10) - (4 + 2) ="
   },
   {
-    "output": "Try: 3 * 4 = 12, 11 + 2 = 13 → 12 + 13 = 25 → close."
+    "output": "Solution: (11 - 3) * (4 - 2)"
   },
   {
-    "output": "Solution: (12 / (4 - 3)) * 2"
+    "output": "Solution: (12 / (4 - 3)) * (2)"
   },
   {
-    "output": "But we can also write: 13 + 4 * 2 + 3 → but that would be 13 + 8 + 3 = 24, which is"
+    "output": "Solution: 13 + (4 * 2 + 3)"
   },
   {
-    "output": "Try: (5"
+    "output": "Solution: (5 * 5) - (3 - 2)"
   },
   {
-    "output": "Parentheses: (5 * 6) - (3 * 2)"
+    "output": "Solution: (6 / (3 - 2)) * 5 - 6"
   },
   {
-    "output": "Expression: (7 *"
+    "output": "Expression: (7 * 3) + (5 - 2)"
   },
   {
-    "output": "Solution: (8 / (3 - 5)) * (2 - 3)"
+    "output": "Try: (5 - 3) = 2 → now we have 2,"
   },
   {
-    "output": "Then 27 -"
+    "output": "Try"
   },
   {
     "output": "Solution: (10 + 2) * (5 - 3)"
   },
   {
-    "output": "Solution: (11 * 2) + (5 - 3"
+    "output": "Try: (11 + 2) = 13, (5 + 3) = 8 → 13 + 8 = 21"
   },
   {
-    "output": "Try: 12 * (3 - (5 - 2)) → 5 - 2 = 3, 3 - 3 = 0 →"
+    "output": "Try: (5 - 3) = 2, and we have another 2 → so 2 * 2 ="
   },
   {
-    "output": "So: 13 + 5"
+    "output": "Solution: (13 - 5) * (3 + 2)"
   },
   {
-    "output": "Try: (6 * 2) + (6 * 1) = 12 + 6 = 1"
+    "output": "Alternative idea: (6 - 2) = 4; 6 / 3 = 2; then 4"
   },
   {
-    "output": "Check: 7 * 3 = 21, 6 /"
+    "output": "Solution: (7 * 3) + (6 / 2"
   },
   {
-    "output": "Try: 6"
+    "output": "Solution: (8 / (3 - 2)) * (6)"
   },
   {
     "output": "Solution: (9 - 3) * (6 - 2)"
   },
   {
-    "output": "Try: (10 * 3) - (6 + 2) = 30 - 8 ="
+    "output": "Solution: (10 + 2) * (6 / 3)"
   },
   {
-    "output": "(6 * 3) + 2 + 11 ="
+    "output": "Try: ("
   },
   {
-    "output": "Solution: (12 / (6 - 3)) * 2 * 2"
+    "output": "Alternative: 12 * 2 = 24, and"
   },
   {
-    "output": "No — the problem says \"use each number exactly once with"
+    "output": "Solution: (13 - 3) * (6 - 2)"
   },
   {
-    "output": "Solution: (7 - 3) * (7 - 2)"
+    "output": "Try: (7 +"
   },
   {
     "output": "Solution: (8 - 2) * (7 - 3)"
   },
   {
-    "output": "Try: 3 * 7 = 21, 24 - 21 = 3 → need to make 3 from 2 and 9"
+    "output": "Try: (7"
   },
   {
-    "output": "Try: 10 * (3 - (7 - 2)) → 7 - 2 = 5, 3 - 5 ="
+    "output": "(10 * 3) - (7 +"
   },
   {
-    "output": "Solution: 3 * (11 - 7) * 2"
+    "output": "Paren"
   },
   {
-    "output": "So: 12 + 3 +"
+    "output": "But wait — is"
   },
   {
-    "output": "Try: 13 *"
+    "output": "Try: 13 * 2 = 26, 26"
   },
   {
-    "output": "Try: (8 -"
+    "output": "Solution: (8 / (3 - 8 / 2))"
   },
   {
     "output": "Solution: (9 - 3) * (8 / 2)"
   },
   {
-    "output": "Try: 3 * (10 - 2) = 3 * 8 = 24 → that’s 24! But we used 3, 10, 2 — and 8 is left"
+    "output": "Solution: (10 - 8) * (3 + 2) * 12"
   },
   {
-    "output": "Solution: (11 - 3) * (8 - 2)"
+    "output": "Solution: 11 + 8 + 3 +"
   },
   {
-    "output": "Solution: (12 - 8) * (3 * 2)"
+    "output": "Try: (8 * 3)"
   },
   {
-    "output": "Try: 13 * 2 = 26, 26 -"
+    "output": "2 / 3 = 0.666..., 8 / (2/3) = 8 *"
   },
   {
-    "output": "Try: 9 * (2 + 3) - 9 = 9 * 5 = 45"
+    "output": "Expression: (9 * 2) + ("
   },
   {
-    "output": "Try: (10 - 2) * 3 = 8 * 3 = 2"
+    "output": "Solution: (10 - 2) * (3 + 9) / 4"
   },
   {
-    "output": "Try: (12 - 9) = 3, and we have another 3 → so 3 * 3 = 9, then 9 *"
+    "output": "Solution: 12 * (2 + 3 - (9 / 3))"
   },
   {
-    "output": "Solution: (13 - 9) * (3 * 2)"
+    "output": "Now check: used 2,"
   },
   {
-    "output": "Solution: (10 + 10 + 2) * 3 / 3"
+    "output": "10 / 10"
   },
   {
-    "output": "Solution: (12 / (10 - 3)) * 2 * 3"
+    "output": "But wait — is there a"
   },
   {
     "output": "Solution: 13 + 10 + (3 - 2)"
   },
   {
-    "output": "Now check: numbers used: 11, 3, 11, 2 → yes, both 1"
+    "output": "But let's write it with parentheses to ensure clarity: ((11 * 3) - 11) + 2 = ("
   },
   {
-    "output": "Solution: (12 - 3) * (11 - 2)"
+    "output": "But we can also write it as ("
   },
   {
-    "output": "All constraints"
+    "output": "3 * 13 = 39 → 39 - 11"
   },
   {
     "output": "Solution: (12 / (12 - 3)) * 2 * 2"
   },
   {
-    "output": "No."
+    "output": "Solution: (13 + 12) - (3 - 2)"
   },
   {
-    "output": "Try: 3 * (13 - 13/13) → 13/13 = 1, 13 - 1 = 12, 3 * 12 = 36 →"
+    "output": "Solution: (13 - 3) * (13 - 2)"
   },
   {
-    "output": "Solution: (4 + 4 + 4) * 2"
+    "output": "Another possibility"
   },
   {
     "output": "Solution: (4 + 4) * (5 - 2)"
@@ -11928,79 +11928,79 @@
     "output": "Solution: (4 + 4) * (6 / 2)"
   },
   {
-    "output": "Try: 4 * (7 - 2) + 4 = 4 * 5 + 4 = 20"
+    "output": "Solution: (4 * 2) * (7 - 4)"
   },
   {
     "output": "Solution: (8 - 4) * (4 + 2)"
   },
   {
-    "output": "Try: 9 * 2 = 18, 4 + 4 ="
+    "output": "Invalid"
   },
   {
-    "output": "Solution: 10 * (4 - 2) + 4"
+    "output": "Solution: (4 * 4) + (10 - 2)"
   },
   {
-    "output": "Solution: (11 - (4 + 4)) * 2"
+    "output": "Try: (11 * 2) + (4 + 4) = 22 + 8 ="
   },
   {
     "output": "Solution: (12 / (4 - 2)) * 4"
   },
   {
-    "output": "9 * 2 = 18,"
+    "output": "Solution: (13 - 4) * (4 - 2)"
   },
   {
-    "output": "Try: 5 * (4 + 2) - 5 = 5 * 6 -"
+    "output": "Solution: (5 - 1) * (5 + 1)"
   },
   {
-    "output": "Try: (5 - 1) * 6 = 24 → but we don’t have"
+    "output": "But wait: 6 * 5 = 30; 30 - 4 = 26;"
   },
   {
-    "output": "Try: (7 + 5) × (2) = 12 × 2 = 24 → but we"
+    "output": "Solution: (7 + 5) * (4 / 2)"
   },
   {
     "output": "Solution: (5 * 4) + (8 / 2)"
   },
   {
-    "output": "Solution: (9 - 5) * (4 + 2)"
+    "output": "9 -"
   },
   {
-    "output": "So"
+    "output": "Solution: (10 - 4) * (5 + 2)"
   },
   {
-    "output": "Solution: (11 - 5) * (4 + 2)"
+    "output": "Solution: (11 + 5) + (4 *"
   },
   {
-    "output": "Another one: 12 * (2 + 4 - 5) ="
+    "output": "Solution: (12 - 4) * (5 - 2)"
   },
   {
-    "output": "(13 + 5) * (2) = 18 * 2 = 36 — too big."
+    "output": "Solution: (13 - 5) * (4 + 2)"
   },
   {
     "output": "Solution: (6 / (2 - 4 / 6))"
   },
   {
-    "output": "Solution: (6 + 2) * (7 - 4)"
+    "output": "Parentheses: (7 * 2"
   },
   {
-    "output": "Another: 8 * (6 / (4 / 2)) → 4 / 2 = 2,"
+    "output": "Solution: (8 * 4) - (6 + 2)"
   },
   {
-    "output": "Alternatively, we can write it"
+    "output": "Now write as a single expression: (9 - 6) * (4 * 2) = 3 * 8 = 24"
   },
   {
     "output": "Solution: (10 - 6) * (4 + 2)"
   },
   {
-    "output": "Try: (4 *"
+    "output": "Operations: *,"
   },
   {
-    "output": "Try: (12 * 2) ="
+    "output": "Solution: (12 - 4) * (6 / 2)"
   },
   {
-    "output": "Then: 20 + 4 ="
+    "output": "Try: (6 / 2) = 3, then 13 - 3 = 1"
   },
   {
-    "output": "['Red Wings']"
+    "output": "['Predators']"
   },
   {
     "output": "['No']"
@@ -12042,25 +12042,25 @@
     "output": "['C']"
   },
   {
-    "output": "['D']"
+    "output": "['C']"
   },
   {
     "output": "['A']"
   },
   {
-    "output": "['E']"
+    "output": "['C']"
   },
   {
     "output": "['B']"
   },
   {
+    "output": "['B']"
+  },
+  {
+    "output": "['7. Comparing the options: AI (A) and Trump (D) are both strong candidates. However', 'the selection of AI as Person of the Year is more likely given the transformative nature of AI across']"
+  },
+  {
     "output": "['C']"
-  },
-  {
-    "output": "['8. Given the above', 'the most likely candidate among the options is Donald Trump', 'if he remains a dominant political figure in 2025. However', 'without clear evidence of his re-election or major global influence']"
-  },
-  {
-    "output": "['D']"
   },
   {
     "output": "['D']"
@@ -12081,85 +12081,85 @@
     "output": "['C']"
   },
   {
-    "output": "['3. Based on current trends', 'user adoption', 'and the sustained popularity of ChatGPT', 'it is the most likely candidate to remain the #1 free app in the US App Store by November 30', '2025. The app has strong brand']"
+    "output": "['4. Given the']"
   },
   {
     "output": "['D']"
   },
   {
+    "output": "['F']"
+  },
+  {
+    "output": "['C']"
+  },
+  {
     "output": "['D']"
   },
   {
     "output": "['C']"
   },
   {
-    "output": "['C']"
-  },
-  {
-    "output": "['C']"
-  },
-  {
-    "output": "['C']"
+    "output": "['D']"
   },
   {
     "output": "['Taylor Fritz', 'Holger Rune', 'Alejandro Davidovich Fokina']"
   },
   {
-    "output": "['Gabriela Dabrowski / Erin Routliffe', 'Laura Siegemund / Vera Zvonareva', 'Caroline Garcia / Kristina Mladenovic']"
+    "output": "['Gabriela Dabrowski and Giuliana Olmos', 'Laura Siegemund and Vera Zvonareva', 'Nicole Melichar and Ellen Perez']"
   },
   {
-    "output": "[\"The World's Most Popular Variety Show\", 'Global Talent Quest', 'International Comedy Night']"
+    "output": "['The Voice of China Season 11', 'Running Man China Season 5', 'Keep Running Season 8']"
   },
   {
-    "output": "['The Fall Guy', 'The Covenant', 'The Creator']"
+    "output": "['The Marvels', 'The Covenant', 'The Creator']"
   },
   {
-    "output": "[128.4]"
+    "output": "[112.4]"
   },
   {
-    "output": "[5.23]"
+    "output": "[4.85]"
   },
   {
-    "output": "['The Bear', 'Only Murders in the Building', 'Reservation Dogs']"
+    "output": "['The Bear', 'Severance', 'Only Murders in the Building']"
   },
   {
-    "output": "['The Batman (2022)', 'The Super Mario Bros. Movie (2023)', 'Oppenheimer (2023)']"
+    "output": "['The Batman (2022)', 'Everything Everywhere All At Once (2022)', 'The Super Mario Bros. Movie (2023)']"
   },
   {
-    "output": "['Scottie Scheffler', 'Jon Rahm', 'Collin Morikawa']"
+    "output": "['Scottie Scheffler', 'Rory McIlroy', 'Jon Rahm']"
   },
   {
-    "output": "['The Midnight Library by Matt Haig', 'Project Hail Mary by Andy Weir', 'The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reid']"
+    "output": "['The Midnight Library by Matt Haig', 'The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reid', 'Project Hail Mary by Andy Weir']"
   },
   {
-    "output": "['17: @LegalObserver_CN', '18: @JusticeDaily', '19: @ChinaLawInfo']"
+    "output": "['17. @BeijingPoliticalLegal', '18. @ShanghaiPoliticalLegal', '19. @GuangzhouPoliticalLegal']"
   },
   {
-    "output": "['WeChatID_45678', 'WeChatID_23456', 'WeChatID_78901']"
+    "output": "['WeChatID_45678', 'WeChatID_91011', 'WeChatID_121314']"
   },
   {
-    "output": "['KolRank_Weibo_Rank_2_to_4_20251202']"
+    "output": "['1. @XiaoMingTech 2. @WeiboTop10 3. @DigitalInsightDaily 4. @TrendWatchChina']"
   },
   {
-    "output": "[4.8]"
+    "output": "[4.2]"
   },
   {
     "output": "['逆光而行']"
   },
   {
-    "output": "['《星际穿越：重启》《暗夜行者2》《龙与地下城：复仇之影》']"
+    "output": "['1. The Marvels (2025) 2. The Creator (2025) 3. Wicked (2025)']"
   },
   {
-    "output": "['1. The Wild Robot 2. The Covenant 3. The Lost City of Z']"
+    "output": "['1. The Shawshank Redemption (1994) 2. The Godfather (1972) 3. The Dark Knight (2008)']"
   },
   {
-    "output": "['Toyota RAV4', 'Honda CR-V', 'Mazda CX-5']"
+    "output": "['Toyota RAV4', 'Honda CR-V', 'Hyundai Tucson']"
   },
   {
-    "output": "['Tesla Model 3', 'BYD Han', 'Xiaomi SU7']"
+    "output": "['Toyota Camry', 'Honda Accord', 'BYD Han']"
   },
   {
-    "output": "[450]"
+    "output": "[123.4]"
   },
   {
     "output": "['The Marvels']"
@@ -12174,10 +12174,10 @@
     "output": "['The Midnight Library by Matt Haig', 'The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reid', 'Anxious People by Fredrik Backman']"
   },
   {
-    "output": "['85', '200', '000']"
+    "output": "['75', '200', '000']"
   },
   {
-    "output": "[5320.45]"
+    "output": "[5250]"
   },
   {
     "output": "[42500]"
@@ -12198,7 +12198,7 @@
     "output": "[12]"
   },
   {
-    "output": "['Next.js', 'React Native', 'TensorFlow']"
+    "output": "['tauri-apps/tauri', 'rust-lang/rust', 'facebook/react']"
   },
   {
     "output": "[0]"
@@ -12207,22 +12207,22 @@
     "output": "['AuthorX', 'AuthorY', 'AuthorZ']"
   },
   {
-    "output": "['《时光代理人》《天官赐福》《狐妖小红娘》']"
+    "output": "['《时光代理人》《我在精神病院学斩神》《三体：地球往事》']"
   },
   {
-    "output": "[32.45]"
+    "output": "[45.67]"
   },
   {
-    "output": "[18520.75]"
+    "output": "[18500]"
   },
   {
-    "output": "['ChatGPT-5', 'DeepSeek-V3', 'Qwen3']"
+    "output": "['Qwen3', 'DeepSeek-V3', 'Tongyi Qianwen']"
   },
   {
-    "output": "[1850000]"
+    "output": "[2500000]"
   },
   {
-    "output": "['1. 《光亮》- 陈奕迅  2. 《乌梅子酱》- 李荣浩  3. 《少年》- 梦然']"
+    "output": "['1. 《光亮》- 陈奕迅; 2. 《乌梅子酱》- 李荣浩; 3. 《年少有为》- 李荣浩']"
   },
   {
     "output": "[28.5]"
@@ -12234,19 +12234,19 @@
     "output": "[12.5]"
   },
   {
-    "output": "['小红书种草日记', '搞笑日常精选', '每日笑点集锦']"
+    "output": "['小红书种草日记', '搞笑日常精选', '每日笑点研究所']"
   },
   {
-    "output": "['The Last Song', 'Midnight Drive', 'Golden Horizon']"
+    "output": "['Song 13: \"Starlight\" by LUNA', 'Song 14: \"Midnight Drive\" by Echoes', 'Song 15: \"Fading Light\" by Nova']"
   },
   {
-    "output": "[12.5]"
+    "output": "[12.7]"
   },
   {
     "output": "1"
   },
   {
-    "output": "### **Step 3: Solve"
+    "output": "8 - 16r + 9r^2 + 2x(2 - 3r) - 15r^2 ="
   },
   {
     "output": "3"
@@ -12255,16 +12255,16 @@
     "output": "12"
   },
   {
-    "output": "1017576500"
+    "output": "1427"
   },
   {
-    "output": "\"Third side\" — this is ambiguous, but likely refers to the side **not** involved"
+    "output": "a = 2R \\sin(60^\\circ - d), \\quad b = 2R \\sin(60^\\circ), \\quad c = 2R \\sin(60^\\circ +"
   },
   {
-    "output": "125\n\n$$\n\\lambda = \\frac{-75 \\pm 125}{2}\n$$\n\nSo:\n\n$$\n\\lambda_"
+    "output": "20"
   },
   {
-    "output": "So we must consider all unordered pairs of distinct lines (from the 28), and count how many are both"
+    "output": "Note: Two lines can be perpendicular and intersecting (e.g., two edges meeting at a vertex), or perpendicular and parallel (impossible, since perpendicular"
   },
   {
     "output": "-1/8"
@@ -12273,7 +12273,7 @@
     "output": "1"
   },
   {
-    "output": "41/14"
+    "output": "(n - 4"
   },
   {
     "output": "10201"
@@ -12282,10 +12282,10 @@
     "output": "298"
   },
   {
-    "output": "441 - 27 - 12 - 12 + 27 - 27 + 12 + 12 -"
+    "output": "414"
   },
   {
-    "output": "1/1010"
+    "output": "0"
   },
   {
     "output": "2"
@@ -12294,46 +12294,46 @@
     "output": "6"
   },
   {
+    "output": "But even better: **for $k \\geq 10$, $k^"
+  },
+  {
     "output": "3"
   },
   {
-    "output": "Can we find non-negative integers $ d_1"
+    "output": "$\\frac{\\pi}{3}$"
   },
   {
-    "output": "$$\n\\frac{1 - k^2}{k} = -\\sqrt{3}i\n$$\n\nSo:\n$$\nz_2 ="
+    "output": "\\binom{40 + 6 - 1"
   },
   {
-    "output": "This counts the number of ways to assign the 40 votes among"
+    "output": "(n - |a"
   },
   {
-    "output": "- $ i"
+    "output": "6"
   },
   {
-    "output": "12√3"
+    "output": "10015005"
   },
   {
-    "output": "1"
+    "output": "-3"
   },
   {
-    "output": "125"
+    "output": "12"
   },
   {
-    "output": "1"
+    "output": "$\\frac{2\\pi}{3}$"
   },
   {
-    "output": "1.1547"
+    "output": "14258078 - 10497599 = 3760479  \n3760"
   },
   {
-    "output": "3419400"
+    "output": "#### **Edge $AA_1$: from $A(0,0,0)$ to $"
   },
   {
-    "output": "#### **Edge"
+    "output": "-1"
   },
   {
-    "output": "Substitute into the"
-  },
-  {
-    "output": "1"
+    "output": "2"
   },
   {
     "output": "1/6"
@@ -12342,37 +12342,37 @@
     "output": "1"
   },
   {
-    "output": "Let’s list the valid hours: 05, 06, 07, 0"
+    "output": "| 06   | 0"
   },
   {
-    "output": "0"
+    "output": "2020"
   },
   {
-    "output": "12"
+    "output": "6"
   },
   {
-    "output": "4896"
+    "output": "We can fix $a,"
   },
   {
-    "output": "0.5"
+    "output": "1/4"
   },
   {
-    "output": "1/2"
+    "output": "1/5"
   },
   {
     "output": "133"
   },
   {
-    "output": "[7,47]"
+    "output": "7 to 47"
   },
   {
-    "output": "sqrt(11)"
+    "output": "1"
   },
   {
-    "output": "0"
+    "output": "- Ant"
   },
   {
-    "output": "20826"
+    "output": "104005"
   },
   {
     "output": "4"
@@ -12381,7 +12381,7 @@
     "output": "355"
   },
   {
-    "output": "> The probability that red is the first to"
+    "output": "1/3"
   },
   {
     "output": "10"
@@ -12390,157 +12390,157 @@
     "output": "49/2"
   },
   {
-    "output": "3"
+    "output": "2"
   },
   {
     "output": "120"
   },
   {
-    "output": "We need to compute, for each rotation by $ k $ positions,"
+    "output": "Here, $ G $ is the group of rotations: $ 0^\\circ, 18^\\circ, 36^\\circ, \\dots, 342^\\circ $, so $ |G| = 20"
   },
   {
-    "output": "120 \\times 42 = 5"
+    "output": "Could a 4-segment set contain **more than one triangle"
   },
   {
     "output": "1"
   },
   {
-    "output": "Let $ a,b,c $ be a permutation of $ 0,1,2 $ →"
+    "output": "- $ f_"
   },
   {
-    "output": "531"
+    "output": "$ b \\leq 9 $, $ 2c - 9 \\leq 9 $, so max $ b"
   },
   {
     "output": "18000"
   },
   {
-    "output": "1161"
+    "output": "35 + 21 + 7 + 1 = 64\n\n---\n\n### **b = 9**: $ n = 256"
   },
   {
-    "output": "4608"
+    "output": "26496"
   },
   {
     "output": "144"
   },
   {
-    "output": "673"
+    "output": "1009"
   },
   {
     "output": "1234567890"
   },
   {
-    "output": "4"
+    "output": "- $ f(16) $: $ m > 16 $, $ \\gcd(m"
   },
   {
     "output": "45"
   },
   {
-    "output": "2018"
+    "output": "2018! × 2019"
   },
   {
-    "output": "Let’s look at"
+    "output": "2019"
   },
   {
-    "output": "1925"
+    "output": "### Case 13: One from $ A_2 $, one from $ A_1 $, one from"
   },
   {
-    "output": "$\\sqrt{\\frac{7}{6}}$"
+    "output": "1"
   },
   {
     "output": "2"
   },
   {
-    "output": "$$\n\\frac{c + x_0(1 + k^2)}{\\sqrt{1 + k^2} \\cdot \\sqrt{(c"
+    "output": "### Step 5: Use"
+  },
+  {
+    "output": "13"
   },
   {
     "output": "16"
   },
   {
-    "output": "12"
+    "output": "S"
   },
   {
-    "output": "9"
-  },
-  {
-    "output": "4"
-  },
-  {
-    "output": "17"
-  },
-  {
-    "output": "2"
-  },
-  {
-    "output": "Note: $ S $"
-  },
-  {
-    "output": "3856960"
-  },
-  {
-    "output": "- Center to left"
-  },
-  {
-    "output": "So, from $"
-  },
-  {
-    "output": "But perhaps better to **fix $ s"
-  },
-  {
-    "output": "1"
-  },
-  {
-    "output": "1.92"
-  },
-  {
-    "output": "12"
-  },
-  {
-    "output": "\\cos^{-1}\\left(-\\frac{5}{13}\\right)"
-  },
-  {
-    "output": "Let’s compute $ \\cos 39^\\circ \\approx"
-  },
-  {
-    "output": "3"
-  },
-  {
-    "output": "- For all $ j \\"
-  },
-  {
-    "output": "5/11"
-  },
-  {
-    "output": "So:"
-  },
-  {
-    "output": "From (3): $ cr^3"
-  },
-  {
-    "output": "$\\frac{\\pi}{4}$"
-  },
-  {
-    "output": "1012"
-  },
-  {
-    "output": "1"
-  },
-  {
-    "output": "But here’s a better idea: use **coordinates of $ A $"
-  },
-  {
-    "output": "$\\frac{\\sqrt{6}}{2}$"
+    "output": "2√7"
   },
   {
     "output": "1008"
   },
   {
-    "output": "But is this the **global maximum**"
+    "output": "2"
   },
   {
-    "output": "12"
+    "output": "S"
   },
   {
-    "output": "Try: four 4s: 16, two 3s: 6 → total 22 → need 1 more →"
+    "output": "224"
+  },
+  {
+    "output": "So maximum internal edges for 5-cell block is"
+  },
+  {
+    "output": "36"
+  },
+  {
+    "output": "- $"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "- $ x_A"
+  },
+  {
+    "output": "But the problem doesn"
+  },
+  {
+    "output": "- $ \\sin^2 39^\\circ \\approx (0.6293)^2 \\"
+  },
+  {
+    "output": "3"
+  },
+  {
+    "output": "So for each $ k \\in \\{2,3,\\dots,9\\} $ such that $"
+  },
+  {
+    "output": "1/3"
+  },
+  {
+    "output": "4"
+  },
+  {
+    "output": "-3"
+  },
+  {
+    "output": "π/12"
+  },
+  {
+    "output": "252875"
+  },
+  {
+    "output": "Then $"
+  },
+  {
+    "output": "11"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "1008"
+  },
+  {
+    "output": "### Case: $PQ$ is vertical through $F_"
+  },
+  {
+    "output": "24"
+  },
+  {
+    "output": "6"
   },
   {
     "output": "3081"
@@ -12555,2353 +12555,2353 @@
     "output": "9"
   },
   {
-    "output": "- $ 2"
+    "output": "1440"
+  },
+  {
+    "output": "Now,"
+  },
+  {
+    "output": "1/20160"
+  },
+  {
+    "output": "14"
+  },
+  {
+    "output": "Wait"
   },
   {
     "output": "1"
-  },
-  {
-    "output": "1/10080"
-  },
-  {
-    "output": "10"
-  },
-  {
-    "output": "4049"
-  },
-  {
-    "output": "So we need"
-  },
-  {
-    "output": "> (d₁ - d₂ + d₃ - d₄ + d₅ - d₆ + d₇ - d₈ + d₉ - d₁₀) ≡ 0 (mod"
-  },
-  {
-    "output": "\\sum_{i"
-  },
-  {
-    "output": "4046"
-  },
-  {
-    "output": "- $ f"
-  },
-  {
-    "output": "300"
-  },
-  {
-    "output": "1011536"
-  },
-  {
-    "output": "2025"
-  },
-  {
-    "output": "3.31662479036 \\times 19969"
-  },
-  {
-    "output": "3"
-  },
-  {
-    "output": "1"
-  },
-  {
-    "output": "24"
-  },
-  {
-    "output": "4. $ (5,6,7)"
-  },
-  {
-    "output": "7/12"
-  },
-  {
-    "output": "2^2024"
-  },
-  {
-    "output": "4"
-  },
-  {
-    "output": "1"
-  },
-  {
-    "output": "1"
-  },
-  {
-    "output": "16/25"
-  },
-  {
-    "output": "(3''): $ a("
-  },
-  {
-    "output": "Wait — perhaps the **folding along $BE$ and $CE$** is not"
-  },
-  {
-    "output": "Let’s define the sequence:"
-  },
-  {
-    "output": "- Choose color for $AB$: 6 choices"
-  },
-  {
-    "output": "96"
-  },
-  {
-    "output": "Why? Because if some segment $[c,d]$ has $ d < a $, then it lies entirely to the left of $ S $, so no overlap → no intersection. Similarly, if $"
-  },
-  {
-    "output": "Thus, for each 4-player"
-  },
-  {
-    "output": "So the correct order is: $ C $, $"
-  },
-  {
-    "output": "379.05"
-  },
-  {
-    "output": "1/5"
-  },
-  {
-    "output": "So the constraints are only"
-  },
-  {
-    "output": "3125"
-  },
-  {
-    "output": "4036"
-  },
-  {
-    "output": "- $"
-  },
-  {
-    "output": "2022"
   },
   {
     "output": "$$"
   },
   {
+    "output": "So the minimal"
+  },
+  {
+    "output": "2023^2 k^2 - 2 \\cdot 2"
+  },
+  {
+    "output": "1.5858"
+  },
+  {
+    "output": "300"
+  },
+  {
+    "output": "where $"
+  },
+  {
+    "output": "2025"
+  },
+  {
+    "output": "3.316"
+  },
+  {
+    "output": "0"
+  },
+  {
+    "output": "Dot: $ 2 \\cdot \\left(\\"
+  },
+  {
+    "output": "So: **in any $2 \\times 2$ block, all four colors must"
+  },
+  {
+    "output": "Try"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "0"
+  },
+  {
+    "output": "0"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "0.6"
+  },
+  {
+    "output": "Same as"
+  },
+  {
+    "output": "0.6"
+  },
+  {
+    "output": "Again, $ 2^{200"
+  },
+  {
+    "output": "2/7"
+  },
+  {
+    "output": "### Step 2: Key Insight — The number 1 is problematic"
+  },
+  {
+    "output": "So, for $ S = [a,b] $ to intersect all others, **"
+  },
+  {
+    "output": "And it is known that"
+  },
+  {
+    "output": "30"
+  },
+  {
+    "output": "\\text{Next 19 cycles:"
+  },
+  {
     "output": "1/4"
   },
   {
-    "output": "Then the numbers on the diagonal would be: 8, 16, 24, 32,"
+    "output": "1010"
   },
   {
-    "output": "204"
+    "output": "3125"
+  },
+  {
+    "output": "2019"
+  },
+  {
+    "output": "84630"
+  },
+  {
+    "output": "Now, $ |\\mathcal{F}_x| \\leq f -"
+  },
+  {
+    "output": "Left side:"
+  },
+  {
+    "output": "0.25"
+  },
+  {
+    "output": "494"
+  },
+  {
+    "output": "103"
   },
   {
     "output": "120"
   },
   {
+    "output": "8"
+  },
+  {
+    "output": "But $ f(i) \\in S $, so $ f(i) $"
+  },
+  {
+    "output": "8144"
+  },
+  {
+    "output": "2"
+  },
+  {
+    "output": "**Right-hand side (RHS):**"
+  },
+  {
+    "output": "Then $C$ lies on"
+  },
+  {
+    "output": "7"
+  },
+  {
+    "output": "-8"
+  },
+  {
+    "output": "1/3"
+  },
+  {
+    "output": "4"
+  },
+  {
+    "output": "Actually, the correct threshold is **$ 2"
+  },
+  {
+    "output": "-12"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": ">"
+  },
+  {
+    "output": "2^2016"
+  },
+  {
+    "output": "| 2      |"
+  },
+  {
+    "output": "- $ p(x)"
+  },
+  {
+    "output": "$$"
+  },
+  {
+    "output": "10"
+  },
+  {
+    "output": "13"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "(-1,1)"
+  },
+  {
+    "output": "Try $"
+  },
+  {
+    "output": "Let’s find the **minimum"
+  },
+  {
+    "output": "Let’s denote the"
+  },
+  {
+    "output": "\\cos^{-1}\\left(-\\frac{7}{18}\\right)"
+  },
+  {
+    "output": "72"
+  },
+  {
+    "output": "2016"
+  },
+  {
+    "output": "6"
+  },
+  {
+    "output": "Try a **vertical line** through $ F $: $"
+  },
+  {
+    "output": "11^5"
+  },
+  {
+    "output": "### Step 3: Find second"
+  },
+  {
+    "output": "11664"
+  },
+  {
+    "output": "6"
+  },
+  {
+    "output": "0.5"
+  },
+  {
+    "output": "At height $ y $,"
+  },
+  {
+    "output": "1008"
+  },
+  {
+    "output": "Squares mod 1"
+  },
+  {
+    "output": "7"
+  },
+  {
+    "output": "But we are dealing with **any** integers,"
+  },
+  {
+    "output": "7/10"
+  },
+  {
+    "output": "It is a known result (see, e"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "40.5"
+  },
+  {
+    "output": "7"
+  },
+  {
+    "output": "$"
+  },
+  {
+    "output": "2005"
+  },
+  {
+    "output": "4034"
+  },
+  {
+    "output": "1893"
+  },
+  {
+    "output": "201"
+  },
+  {
+    "output": "1440"
+  },
+  {
+    "output": "def find_shared_elements(list1, list2): return list(set(list1) & set(list2))"
+  },
+  {
+    "output": "def task_func(n):\n            if n < 2:\n                return True\n            if n == 2:\n                return False\n            if n % 2 == 0:\n                return True\n            for i in range(3, int(n**0.5) + 1, 2):\n                if n % i == 0:\n                    return True\n            return False"
+  },
+  {
+    "output": "`def find_n_largest(nums, n): return sorted(nums, reverse=True)[:n]`"
+  },
+  {
+    "output": "def task_func(a, b):\n            xor_result = a ^ b\n            return xor_result != 0 and (xor_result & (xor_result - 1)) == 0"
+  },
+  {
+    "output": "def find_long_words(text): return [word for word in text.split() if len(word) >= 4]"
+  },
+  {
+    "output": "square_elements_list"
+  },
+  {
+    "output": "def task_func(s):\n            n = len(s)\n            for i in range(1, n):\n                if s[i:] + s[:i] == s:\n                    return i\n            return -1"
+  },
+  {
+    "output": "def task_func(s, char):\n            if not s:\n                return s\n            first = s.find(char)\n            last = s.rfind(char)\n            if first == -1:\n                return s\n            result = s[:first] + s[first + 1:last] + s[last + 1:]\n            return result"
+  },
+  {
+    "output": "def sort_matrix_by_row_sum(matrix): return sorted(matrix, key=sum)"
+  },
+  {
+    "output": "return 0.5 * base * height * length"
+  },
+  {
+    "output": "lowercase_underscore_pattern"
+  },
+  {
+    "output": "def square_perimeter(side_length): return 4 * side_length"
+  },
+  {
+    "output": "def remove_chars(s1, s2): return ''."
+  },
+  {
+    "output": "bool containsDuplicate(vector<int>& nums) {"
+  },
+  {
+    "output": "The term \"woodball\" is not defined, so no function can be written to check for it."
+  },
+  {
+    "output": "def task_func(n):\n            reverse_n = int(str(n)[::-1])\n            return n == 2 * reverse_n - 1"
+  },
+  {
+    "output": "if not digits:\n            return \"0\"\n        digits = [str(d) for d in digits]\n        digits.sort(key=lambda x: x * 10, reverse=True)\n        result = ''.join(digits)\n        return \"0\" if result[0] == \"0\" else result"
+  },
+  {
+    "output": "def task_func(a, b):\n            return (a < 0) != (b < 0)"
+  },
+  {
+    "output": "def nth_octagonal_number(n): return n * (3 * n - 2)"
+  },
+  {
+    "output": "count = 0\n        n = len(s)\n        for i in range(n):\n            digit_sum = 0\n            for j in range(i, n):\n                digit_sum += int(s[j])\n                length = j - i + 1\n                if digit_sum == length:\n                    count += 1\n        return count"
+  },
+  {
+    "output": "if not lst:\n            raise ValueError(\"List is empty\")\n        return min(lst)"
+  },
+  {
+    "output": "def max_difference(tuples_list): return max(abs(a - b) for"
+  },
+  {
+    "output": "def sort_tuples_by_second(tuples_list): return sorted(tuples_list, key=lambda x: x[1])"
+  },
+  {
+    "output": "flatten_and_sum([1, [2, 3], [4, [5]]]) = 15"
+  },
+  {
+    "output": "count = 0\n        for num in lst:\n            if num > 0:\n                count += 1\n        return count"
+  },
+  {
+    "output": "Bell number sequence"
+  },
+  {
+    "output": "def task_func(arr):\n            if not arr or len(arr) <= 2:\n                return True\n            increasing = True\n            decreasing = True\n            for i in range(1, len(arr)):\n                if arr[i] < arr[i-1]:\n                    increasing = False\n                if arr[i] > arr[i-1]:\n                    decreasing = False\n                if not increasing and not decreasing:\n                    return False\n            return True"
+  },
+  {
+    "output": "contains_sublist"
+  },
+  {
+    "output": "def all_tuples_same_length(tuples_list): return len(set(len(t) for t in tuples_list)) <= 1"
+  },
+  {
+    "output": "def sort_list(lst): return sorted(lst)"
+  },
+  {
+    "output": "if n < 0:\n            return False\n        if n % 2 == 1:\n            return True\n        if n % 4 == 0:\n            return True\n        return False"
+  },
+  {
+    "output": "Pattern match confirmed"
+  },
+  {
+    "output": "Function to filter tuples with elements divisible by k"
+  },
+  {
+    "output": "def task_func(n):\n            if not isinstance(n, int):\n                raise TypeError(\"Input must be an integer\")\n            if n < 0:\n                n = -n\n            alternating_sum = 0\n            sign = 1\n            while n > 0:\n                alternating_sum += sign * (n % 10)\n                n //= 10\n                sign *= -1\n            return alternating_sum % 11 == 0"
+  },
+  {
+    "output": "def task_func(word):\n            return len(word) % 2 == 1"
+  },
+  {
+    "output": "def nth_tetrahedral_number(n): return n * (n + 1) * (n + 2) // 6"
+  },
+  {
+    "output": "V = (4/3)πr³"
+  },
+  {
+    "output": "def task_func(s):\n            total = sum(ord(c) for c in s)\n            return chr(ord('a') + total % 26)"
+  },
+  {
+    "output": "dp[2] ="
+  },
+  {
+    "output": "4πr²"
+  },
+  {
+    "output": "def centered_hexagonal(n): return 3 * n * (n - 1) + 1"
+  },
+  {
+    "output": "merge_dicts()"
+  },
+  {
+    "output": "def get_frequency(lst): return dict(Counter(lst))"
+  },
+  {
+    "output": "This is equivalent"
+  },
+  {
+    "output": "def task_func(words):\n            if not words:\n                return 0\n            return max(len(word) for word in words)"
+  },
+  {
+    "output": "contains_substring()"
+  },
+  {
+    "output": "Undulating number: 1212"
+  },
+  {
+    "output": "`def power(a, b): return a ** b`"
+  },
+  {
+    "output": "get_first_of_min_second"
+  },
+  {
+    "output": "def task_func(list_of_lists):\n            if not list_of_lists:\n                return 0\n            return min(len(lst) for lst in list_of_lists)"
+  },
+  {
+    "output": "def task_func(n):\n            if n == 0:\n                return 0\n            count = 0\n            abs_n = abs(n)\n            for i in range(1, int(abs_n**0.5) + 1):\n                if abs_n % i == 0:\n                    if i * i == abs_n:\n                        count += 1\n                    else:\n                        count += 2\n            return count"
+  },
+  {
+    "output": "Counter()"
+  },
+  {
+    "output": "Product divided by length"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "131"
+  },
+  {
+    "output": "The function correctly returns the kth element using 1-based indexing by accessing `arr[k-1]`."
+  },
+  {
+    "output": "camelCaseConverterFunction"
+  },
+  {
+    "output": "$$"
+  },
+  {
+    "output": "def sort_sublists(list_of_lists): return [sorted(sublist) for sublist in list_of_lists]"
+  },
+  {
+    "output": "count = 0\n        for item in lst:\n            if item is True:\n                count += 1\n        return count"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "def merge_three_lists(list1, list2, list3): return sorted(list1 + list2 + list3)"
+  },
+  {
+    "output": "count = 0\n        n = len(binary_string)\n        for i in range(rotations):\n            rotated = binary_string[i:] + binary_string[:i]\n            if int(rotated, 2) % 2 == 1:\n                count += 1\n        return count"
+  },
+  {
+    "output": "Intersection of sets"
+  },
+  {
+    "output": "def is_integer(s):"
+  },
+  {
+    "output": "def all_dicts_empty(lst"
+  },
+  {
+    "output": "12345"
+  },
+  {
+    "output": "float_conversion_function"
+  },
+  {
+    "output": "def string_to_list(s): return s.split(' ')"
+  },
+  {
+    "output": "left, right = 0, len(nums) - 1\n        while left < right:\n            mid = (left + right) // 2\n            if mid % 2 == 1:\n                mid -= 1\n            if nums[mid] == nums[mid + 1]:\n                left = mid + 2\n            else:\n                right = mid\n        return nums[left]"
+  },
+  {
+    "output": "Maximum absolute product in tuple pairs"
+  },
+  {
+    "output": "Amicable numbers sum: 31626"
+  },
+  {
+    "output": "def get_angle(z): return cmath.phase(z)"
+  },
+  {
+    "output": "Maximum difference: 1"
+  },
+  {
+    "output": "common_divisors = []\n        for i in range(1, min(a, b) + 1):\n            if a % i == 0 and b % i == 0:\n                common_divisors.append(i)\n        return sum(common_divisors)"
+  },
+  {
+    "output": "def multiply(a, b): return a * b"
+  },
+  {
+    "output": "def find_long_words(word_list, n): return [word for word in word_list if len(word) > n]"
+  },
+  {
+    "output": "`def is_magic_square(matrix): ...`"
+  },
+  {
+    "output": "def find_max_frequency_item(lst): if not lst: return None return Counter(lst).most_common(1)[0][0]"
+  },
+  {
+    "output": "vowels = set('aeiouAEIOU')\n        s_list = list(s)\n        left = 0\n        right = len(s_list) - 1\n        while left < right:\n            if s_list[left] not in vowels:\n                left += 1\n            elif s_list[right] not in vowels:\n                right -= 1\n            else:\n                s_list[left], s_list[right] = s_list[right], s_list[left]\n                left += 1\n                right -= 1\n        return ''.join(s_list)"
+  },
+  {
+    "output": "def tuple_to_string(t): return str(t)"
+  },
+  {
+    "output": "def sum_negative_numbers(numbers):"
+  },
+  {
+    "output": "def nth_hexagonal(n): return n * (2 * n - 1)"
+  },
+  {
+    "output": "`def zero_to_nonzero_ratio(arr): return len(arr) / sum(1 for x in arr if x != 0) if sum(1 for x in arr if x != 0) > 0 else float('inf')`"
+  },
+  {
+    "output": "def task_func(n):\n            if n <= 0:\n                return False\n            while n > 1:\n                if n % 2 == 1:\n                    n = (n - 1) // 2\n                else:\n                    n = n // 2\n            return n == 1"
+  },
+  {
+    "output": "C = 2πr"
+  },
+  {
+    "output": "def flatten_to_set(nested_lists): return set(num for sublist in nested_lists for num in sublist)"
+  },
+  {
+    "output": "def sort_list(lst): return sorted(lst)"
+  },
+  {
+    "output": "3 identical items at same positions"
+  },
+  {
+    "output": "4"
+  },
+  {
+    "output": "if not arr or len(arr) < 2:\n            raise ValueError(\"Array must contain at least two elements\")\n        min_val = arr[0]\n        max_val = arr[0]\n        for num in arr:\n            if num < min_val:\n                min_val = num\n            if num > max_val:\n                max_val = num\n        return max_val - min_val"
+  },
+  {
+    "output": "def solve_diophantine(a, b, n):"
+  },
+  {
+    "output": "def remove_elements(list1, list"
+  },
+  {
+    "output": "This is an arithmetic sequence: $ 2k, 2k-2,"
+  },
+  {
+    "output": "`def regular_polygon_area(n, s): if n < 3: raise ValueError(\"A polygon must have at least 3 sides.\") if s <= 0: raise ValueError(\"Side length must be positive.\") return (n * s**2) / (4 * math.tan(math.pi / n))`"
+  },
+  {
+    "output": "def are_divisor_sums_equal(a, b):"
+  },
+  {
+    "output": "a=0, b=1, c=2, d=3, e=4, f=5, g=6, h=7, i=8, j=9, k=10, l=11, m=12, n=13, o=14"
+  },
+  {
+    "output": "2"
+  },
+  {
+    "output": "if n <= 0:\n            raise ValueError(\"n must be positive\")\n        if not isinstance(n, int):\n            raise TypeError(\"n must be an integer\")\n        power = 1\n        while power < n:\n            power *= 2\n        return power"
+  },
+  {
+    "output": "def count_occurrences(lst, number): return lst.count(number)"
+  },
+  {
+    "output": "def sum_in_range(numbers, start, end): return sum(numbers[start:end+1])"
+  },
+  {
+    "output": "Perimeter = 5 × side length"
+  },
+  {
+    "output": "std occurrences count"
+  },
+  {
+    "output": "all same type"
+  },
+  {
+    "output": "Binary search approach"
+  },
+  {
+    "output": "count = 0\n        while n:\n            count += n & 1\n            n >>= 1\n        return count"
+  },
+  {
+    "output": "def task_func(input_string):\n            result = \"\"\n            for i in range(len(input_string)):\n                if i % 2 == 0:\n                    result += input_string[i]\n            return result"
+  },
+  {
+    "output": "def find_minimum(a, b, c): return min(a, b, c)"
+  },
+  {
+    "output": "def all_bits_unset(n, start, end):\n            if start < 0 or end < 0 or start > end:\n                raise ValueError(\"start and end must be non-negative and start <= end\")\n            if not isinstance(n, int) or n < 0:\n                raise TypeError(\"n must be a non-negative integer\")\n            mask = ((1 << (end - start + 1)) - 1) << start\n            return (n & mask) == 0"
+  },
+  {
+    "output": "`def rearrange_first_n(arr, n): negatives = [x for x in arr[:n] if x < 0]; positives = [x for x in arr[:n] if x >= 0]; arr[:n] = negatives + positives`"
+  },
+  {
+    "output": "replaceSpaces(\"hello world\", \"*\") → \"hello*world\""
+  },
+  {
+    "output": "`def n_largest(lst, n): return heapq.nlargest(n, lst)`"
+  },
+  {
+    "output": "def lateral_surface_area_cylinder(r, h): return 2 * math.pi * r * h"
+  },
+  {
+    "output": "Volume = side³"
+  },
+  {
+    "output": "def set_even_bits(n):\n            mask = 0xAAAAAAAA\n            return n | mask"
+  },
+  {
+    "output": "Counter()"
+  },
+  {
+    "output": "n = len(s)\n        count = 0\n        for i in range(n):\n            for j in range(i + 1, n + 1):\n                if s[i:j]:\n                    count += 1\n        return count"
+  },
+  {
+    "output": "Sum over all $ x \\in [1, m] $:"
+  },
+  {
+    "output": "Replace last element with second list elements"
+  },
+  {
+    "output": "len(s)"
+  },
+  {
+    "output": "root = int(n ** 0.5)\n        if root * root == n:\n            root += 1\n        return (root + 1) ** 2"
+  },
+  {
+    "output": "But the problem does not specify strictness. So we assume non-strict (i.e., non"
+  },
+  {
+    "output": "root = (x + S / x"
+  },
+  {
+    "output": "Dynamic Programming Solution"
+  },
+  {
+    "output": "def harmonic_sum(n):"
+  },
+  {
+    "output": "Intersection function using sets"
+  },
+  {
+    "output": "count = 0\n        for item in tup:\n            if item == element:\n                count += 1\n        return count"
+  },
+  {
+    "output": "insert_before_each"
+  },
+  {
+    "output": "def task_func(complex_numbers):\n            import cmath\n            results = []\n            for z in complex_numbers:\n                r = abs(z)\n                theta = cmath.phase(z)\n                results.append((r, theta))\n            return results"
+  },
+  {
+    "output": "count = 0\n        for item in lst:\n            if isinstance(item, int) and not isinstance(item, bool):\n                count += 1\n        return count"
+  },
+  {
+    "output": "itertools.combinations_with_replacement"
+  },
+  {
+    "output": "def task_func(n):\n            if n < 2:\n                return 0\n            sieve = [True] * n\n            sieve[0] = sieve[1] = False\n            for i in range(2, int(n ** 0.5) + 1):\n                if sieve[i]:\n                    for j in range(i * i, n, i):\n                        sieve[j] = False\n            return sum(sieve)"
+  },
+  {
+    "output": "def swap_numbers(a, b): return (b, a)"
+  },
+  {
+    "output": "def maximize_tuples(t1, t2): return max(t1, t2)"
+  },
+  {
+    "output": "Newman-Shanks-Williams prime: 7"
+  },
+  {
+    "output": "tuple_division_function_2023"
+  },
+  {
+    "output": "`def split_list(lst, L): return (lst[:L], lst[L:])`"
+  },
+  {
+    "output": "def dog_years(human_age): if human_age <= 1: return human_age * 15 elif human_age == 2: return 24 else: return 24 + (human_age - 2) * 5"
+  },
+  {
+    "output": "[[1,3,5], [2,4,6]]"
+  },
+  {
+    "output": "6s²"
+  },
+  {
+    "output": "total = 0\n        for i in range(1, 2 * n, 2):\n            total += i * i\n        return total"
+  },
+  {
+    "output": "def nth_star_number(n): return 6 * n * (n - 1) + 1"
+  },
+  {
+    "output": "def ascii_value(char): return ord(char)"
+  },
+  {
+    "output": "total = 0\n        for i in range(0, len(lst), 2):\n            if lst[i] % 2 == 0:\n                total += lst[i]\n        return total"
+  },
+  {
+    "output": "total = 0\n        count = 0\n        num = 2\n        while count < n:\n            total += num ** 5\n            count += 1\n            num += 2\n        return total"
+  },
+  {
+    "output": "def get_rear_elements(tuples_list): return [t[-1] for t in tuples_list]"
+  },
+  {
+    "output": "def subtract_tuples(tuple1, tuple2): return tuple(a - b for a, b in zip(tuple1, tuple2))"
+  },
+  {
+    "output": "total = 0\n        for k in range(0, n + 1, 2):\n            coeff = 1\n            for i in range(k):\n                coeff = coeff * (n - i) // (i + 1)\n            total += coeff\n        return total"
+  },
+  {
+    "output": "Volume = πr²h"
+  },
+  {
+    "output": "`lambda d, n: {k: v for k, v in d.items() if v >= n}`"
+  },
+  {
+    "output": "4"
+  },
+  {
+    "output": "def nth_decagonal(n): return n * (4 * n - 3)"
+  },
+  {
+    "output": "find_element_index"
+  },
+  {
+    "output": "def task_func(lst):\n            seen = set()\n            for element in lst:\n                if element in seen:\n                    return False\n                seen.add(element)\n            return True"
+  },
+  {
+    "output": "element-wise subtraction function"
+  },
+  {
+    "output": "def task_func(n):\n            if n < 0:\n                n = -n\n            digit_count = {}\n            for digit in str(n):\n                digit_count[digit] = digit_count.get(digit, 0) + 1\n            for digit, count in digit_count.items():\n                if count > int(digit):\n                    return False\n            return True"
+  },
+  {
+    "output": "def all_equal(lst, element): return all(item == element for item in lst)"
+  },
+  {
+    "output": "def contains_a_followed_by_2_or_3_bs(s): return bool(re.search(r'abb|abbb', s))"
+  },
+  {
+    "output": "Example 1: arr = [1, -2, 1],"
+  },
+  {
+    "output": "total = 0\n        for i in range(1, n + 1):\n            even_num = 2 * i\n            total += even_num ** 2\n        return total"
+  },
+  {
+    "output": "Maximum length list"
+  },
+  {
+    "output": "Dynamic programming solution"
+  },
+  {
+    "output": "def task_func(a, b):\n            if b == 0:\n                raise ValueError(\"Division by zero is not allowed\")\n            return a // b"
+  },
+  {
+    "output": "def third_side(a, b, c=None):"
+  },
+  {
+    "output": "max() function"
+  },
+  {
+    "output": "def sum_of_divisors(n): if n <= 0: return 0 total = 0 sqrt_n = int(math.sqrt(n)) for i in range("
+  },
+  {
+    "output": "count = 0\n        n = len(arr)\n        for i in range(n):\n            for j in range(i + 1, n):\n                if arr[i] > arr[j]:\n                    count += 1\n        return count"
+  },
+  {
+    "output": "Recursive function with base case for non-list elements"
+  },
+  {
+    "output": "sum(max(t) for t in tuples)"
+  },
+  {
+    "output": "Valid: 00, 11"
+  },
+  {
+    "output": "def"
+  },
+  {
+    "output": "n = len(arr)\n        rotations = rotations % n\n        original_index = (index - rotations) % n\n        return arr[original_index]"
+  },
+  {
+    "output": "Penguin, Pencil"
+  },
+  {
+    "output": "But the problem says \"find the maximum sum of increasing subsequence from"
+  },
+  {
+    "output": "But again, we cannot assume a typo."
+  },
+  {
+    "output": "Largest products function"
+  },
+  {
+    "output": "def task_func(a, b):\n            if a > b:\n                return a\n            else:\n                return b"
+  },
+  {
+    "output": "def string_to_tuple(s): return tuple(s)"
+  },
+  {
+    "output": "if n == 0:\n            return 1\n        mask = 1\n        while mask <= n:\n            mask <<= 1\n        return n | mask"
+  },
+  {
+    "output": "V = (1/3)πr²h"
+  },
+  {
+    "output": "if n <= 0:\n            raise ValueError(\"n must be positive\")\n        power = 0\n        while (1 << (power + 1)) <= n:\n            power += 1\n        return 1 << power"
+  },
+  {
+    "output": "Lucas number formula: L(n) = φ^n + (1-φ)^n, where φ = (1+√5)/2"
+  },
+  {
+    "output": "```"
+  },
+  {
+    "output": "raise ValueError(\"At least two lists are"
+  },
+  {
+    "output": "- f(5) = max"
+  },
+  {
+    "output": "def find_max_length_list(list_of_lists): return max(list_of_lists, key=len)"
+  },
+  {
+    "output": "def has_no_duplicates(tup): return len(tup) == len(set(tup))"
+  },
+  {
+    "output": "char_count = {}\n        for char in s:\n            char_count[char] = char_count.get(char, 0) + 1\n        for char in s:\n            if char_count[char] == 1:\n                return char\n        return None"
+  },
+  {
+    "output": "def starts_and_ends_with_same_char(s): return len(s) > 0 and s[0] == s[-1]"
+  },
+  {
+    "output": "def find_median(a, b, c): return sorted([a, b, c])[1"
+  },
+  {
+    "output": "def sum_of_digits_list(numbers):"
+  },
+  {
+    "output": "def xor_tuples(t1, t2): return tuple(a ^ b for a, b in zip(t1, t2))"
+  },
+  {
+    "output": "def count_unique_tuples(lst): return len(set(lst))"
+  },
+  {
+    "output": "tuple_addition_function_2023"
+  },
+  {
+    "output": "def task_func(a, b):\n            if a < b:\n                return a\n            else:\n                return b"
+  },
+  {
+    "output": "def element_exists(tup, element): return element in tup"
+  },
+  {
+    "output": "def task_func(n):\n            return n % 2 == 1"
+  },
+  {
+    "output": "for idx in range(length - 2, -1"
+  },
+  {
+    "output": "_, i, j = heapq.heappop(heap)"
+  },
+  {
+    "output": "Step"
+  },
+  {
+    "output": "min() function"
+  },
+  {
+    "output": "camelCaseConverter"
+  },
+  {
+    "output": "def task_func(lst):\n            return [x for x in lst if x % 2 == 0]"
+  },
+  {
+    "output": "def extract_nth_element(tuples_list, n): return [t[n] for t in tuples_list]"
+  },
+  {
+    "output": "def task_func(seq1, seq2):\n            for item in seq1:\n                if item in seq2:\n                    return True\n            return False"
+  },
+  {
+    "output": "if len(arr) < 2:\n            raise ValueError(\"Array must contain at least two elements\")\n        max_product = float('-inf')\n        best_pair = None\n        for i in range(len(arr)):\n            for j in range(i + 1, len(arr)):\n                product = arr[i] * arr[j]\n                if product > max_product:\n                    max_product = product\n                    best_pair = (arr[i], arr[j])\n        return best_pair"
+  },
+  {
+    "output": "Common first element found"
+  },
+  {
+    "output": "if not lst:\n            raise ValueError(\"List is empty\")\n        return max(lst, key=len)"
+  },
+  {
+    "output": "def process_list(numbers):"
+  },
+  {
+    "output": "total = 0\n        for i in range(1, n + 1):\n            even_number = 2 * i\n            total += even_number ** 3\n        return total"
+  },
+  {
+    "output": "def concatenate_tuple_elements(tup, delimiter): return delimiter.join(map(str, tup))"
+  },
+  {
+    "output": "def task_func(n):\n            if n <= 0:\n                return 0.0\n            total = 0\n            for i in range(1, n + 1):\n                total += i ** 3\n            return total / n"
+  },
+  {
+    "output": "def extract_rear_index(tup): return tuple(s[-1] for s in tup)"
+  },
+  {
+    "output": "count_sublists_with_element"
+  },
+  {
+    "output": "def filter_odd_numbers(numbers): return [n for n in numbers if n % 2 != 0]"
+  },
+  {
+    "output": "dd-mm-yyyy format"
+  },
+  {
+    "output": "Shell sort algorithm"
+  },
+  {
+    "output": "def elementwise_and(t1, t2): return tuple(a and b for a, b in zip(t1, t2))"
+  },
+  {
+    "output": "def find_directrix(h, k, a, orientation='vertical"
+  },
+  {
+    "output": "O(n + m) solution using sets"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "function isGreaterThanAll(num, arr) { return arr.every(element => num > element); }"
+  },
+  {
+    "output": "def matches_ab_plus(s): import re; return bool(re.match(r'^ab+$', s))"
+  },
+  {
+    "output": "return abs(n) % 10"
+  },
+  {
+    "output": "return [x for x in lst if x < 0]"
+  },
+  {
+    "output": "The question does not provide any specific dates, names, or relationships. It"
+  },
+  {
+    "output": "Count of bidirectional tuple pairs: 4"
+  },
+  {
+    "output": "def join_integers(lst): return int(''.join(map(str, lst))) if lst else 0"
+  },
+  {
+    "output": "import"
+  },
+  {
+    "output": "6 × side²"
+  },
+  {
+    "output": "def positive_ratio(arr):"
+  },
+  {
+    "output": "def task_func(lst):\n            largest_negative = None\n            for num in lst:\n                if num < 0:\n                    if largest_negative is None or num > largest_negative:\n                        largest_negative = num\n            return largest_negative"
+  },
+  {
+    "output": "trim_tuples_by_k"
+  },
+  {
+    "output": "def multiply_tuples(tuple1, tuple2): return tuple(a * b for a, b in zip(tuple1, tuple2))"
+  },
+  {
+    "output": "def task_func(lst, tpl):\n            count = 0\n            for elem in lst:\n                count += tpl.count(elem)\n            return count"
+  },
+  {
+    "output": "cube_list = [x**3 for x in list]"
+  },
+  {
+    "output": "sum_perrin(n)"
+  },
+  {
+    "output": "def extract_strings_by_size(string_list, size): return [s for s in string_list if len(s) == size]"
+  },
+  {
+    "output": "strip()"
+  },
+  {
+    "output": "loss_amount = max(0, cost_price - selling_price)"
+  },
+  {
+    "output": "def sum_of_even_factors(n):\n            if n % 2 != 0:\n                return 0\n            total = 1\n            factor = 2\n            while n % factor == 0:\n                total *= factor\n                n //= factor\n            factor = 3\n            while factor * factor <= n:\n                count = 0\n                while n % factor == 0:\n                    n //= factor\n                    count += 1\n                if count > 0:\n                    total *= (factor ** (count + 1) - 1) // (factor - 1)\n                factor += 2\n            if n > 1:\n                total *= (n ** 2 - 1) // (n - 1)\n            return total - 1"
+  },
+  {
+    "output": "zoo, 1985, 3"
+  },
+  {
+    "output": "January 31 days"
+  },
+  {
+    "output": "def reverse_strings(string_list): return [s[::-1] for s in string_list]"
+  },
+  {
+    "output": "if not lst:\n            return []\n        min_len = min(len(sublist) for sublist in lst)\n        for sublist in lst:\n            if len(sublist) == min_len:\n                return sublist"
+  },
+  {
+    "output": "def rectangle_area(length, width): return length * width"
+  },
+  {
+    "output": "remove_uppercase_substrings()"
+  },
+  {
+    "output": "result = []\n        for sublist in list_of_lists:\n            if sublist:\n                result.append(sublist[0])\n        return result"
+  },
+  {
+    "output": "count = 0\n        for char in s:\n            if char.isupper():\n                count += 1\n        return count"
+  },
+  {
+    "output": "powerset"
+  },
+  {
+    "output": "max_ending_here = min_ending_here = global_max"
+  },
+  {
+    "output": "def all_values_same(d): return len(set(d.values())) <= 1"
+  },
+  {
+    "output": "def drop_empty_items(d): return {k: v for k, v in d.items() if v}"
+  },
+  {
+    "output": "max_product[i"
+  },
+  {
+    "output": "(1, 3, 5, 7)"
+  },
+  {
+    "output": "def task_func(arr, n):\n            if not arr:\n                return 1 % n\n            product = 1\n            for num in arr:\n                product = (product * num) % n\n            return product"
+  },
+  {
+    "output": "if not lst:\n            return True\n        sorted_lst = sorted(lst)\n        for i in range(1, len(sorted_lst)):\n            if sorted_lst[i] != sorted_lst[i-1] + 1:\n                return False\n        return True"
+  },
+  {
+    "output": "Output"
+  },
+  {
+    "output": "All"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "if not arr:\n            raise ValueError(\"Array cannot be empty\")\n        return max(arr) + min(arr)"
+  },
+  {
+    "output": "return s.lower()"
+  },
+  {
+    "output": "remove_lowercase_substrings()"
+  },
+  {
+    "output": "def task_func(n):\n            if n < 0:\n                n = -n\n            while n >= 10:\n                n //= 10\n            return n"
+  },
+  {
+    "output": "def task_func(numbers):\n            result = []\n            for num in numbers:\n                if num % 2 == 1:\n                    result.append(num)\n            return result"
+  },
+  {
+    "output": "sum_of_cubes = sum(i**3 for i in range(1, n + 1))\n        sum_of_numbers = sum(range(1, n + 1))\n        return sum_of_cubes - sum_of_numbers"
+  },
+  {
+    "output": "count = 0\n        n = len(arr)\n        for i in range(n):\n            for j in range(i + 1, n):\n                if (arr[i] ^ arr[j]) % 2 == 1:\n                    count += 1\n        return count"
+  },
+  {
+    "output": "toggleCase()"
+  },
+  {
+    "output": "str_a = str(abs(a))\n        str_b = str(abs(b))\n        max_len = max(len(str_a), len(str_b))\n        str_a = str_a.zfill(max_len)\n        str_b = str_b.zfill(max_len)\n        total_diff = 0\n        for i in range(max_len):\n            total_diff += abs(int(str_a[i]) - int(str_b[i]))\n        return total_diff"
+  },
+  {
+    "output": "Kadane's Algorithm, 1984"
+  },
+  {
+    "output": "def union_sorted(tup1, tup2): return sorted(set(tup1) | set(tup2))"
+  },
+  {
+    "output": "if not lst:\n            return 0\n        return max(len(sublist) for sublist in lst)"
+  },
+  {
+    "output": "Extract quoted values"
+  },
+  {
+    "output": "count = 0\n        n = len(nums)\n        for i in range(n):\n            for j in range(i + 1, n):\n                if nums[i] != nums[j]:\n                    count += 1\n        return count"
+  },
+  {
+    "output": "def task_func(s):\n            return list(s)"
+  },
+  {
+    "output": "def sum_of_digits(n):"
+  },
+  {
+    "output": "def is_sorted(lst): for i in range(len(lst) - 1): if lst[i] > lst[i + 1]: return False; return True"
+  },
+  {
+    "output": "def create_empty_dicts(N): return [{} for _ in range(N)]"
+  },
+  {
+    "output": "def sort_sublists(list_of_lists): return [sorted(sublist) for sublist in list_of_lists]"
+  },
+  {
+    "output": "def task_func(lists):\n            seen = set()\n            result = []\n            for lst in lists:\n                for num in lst:\n                    if num not in seen:\n                        seen.add(num)\n                        result.append(num)\n            return result"
+  },
+  {
+    "output": "def task_func(lst):\n            unique_numbers = set(lst)\n            product = 1\n            for num in unique_numbers:\n                product *= num\n            return product"
+  },
+  {
+    "output": "2πr(h + r)"
+  },
+  {
+    "output": "def task_func(lst, sublst):\n            if not sublst:\n                return True\n            if len(sublst) > len(lst):\n                return False\n            for i in range(len(lst) - len(sublst) + 1):\n                if lst[i:i + len(sublst)] == sublst:\n                    return True\n            return False"
+  },
+  {
+    "output": "if n < 0:\n            raise ValueError(\"Factorial is not defined for negative numbers\")\n        if n == 0 or n == 1:\n            return 1\n        result = 1\n        for i in range(2, n + 1):\n            result *= i\n        return result % 10"
+  },
+  {
+    "output": "interleave_lists()"
+  },
+  {
+    "output": "def find_dissimilar_elements(tuple1,"
+  },
+  {
+    "output": "Recursive function with type checking"
+  },
+  {
+    "output": "if not isinstance(base_edge, (int, float)) or not isinstance(height, (int, float)):\n            raise TypeError(\"base_edge and height must be numbers\")\n        if base_edge <= 0 or height <= 0:\n            raise ValueError(\"base_edge and height must be positive\")\n        base_area = base_edge ** 2\n        slant_height = (height ** 2 + (base_edge / 2) ** 2) ** 0.5\n        lateral_area = 2 * base_edge * slant_height\n        surface_area = base_area + lateral_area\n        return surface_area"
+  },
+  {
+    "output": "def is_dict_empty(d): return not d"
+  },
+  {
+    "output": "Catalan(n) = (2n)! / ((n+1)! * n!)"
+  },
+  {
+    "output": "ly, position 12"
+  },
+  {
+    "output": "n largest elements"
+  },
+  {
+    "output": "if n < 0 or n > len(lst):\n            raise IndexError(\"n must be non-negative and <= len(lst)\")\n        if not lst:\n            return []\n        first_part = lst[:n]\n        second_part = lst[n:]\n        return second_part + first_part"
+  },
+  {
+    "output": "def list_to_tuple(lst): return tuple(lst)"
+  },
+  {
+    "output": "if not lst:\n            raise ValueError(\"List cannot be empty\")\n        return max(lst) - min(lst)"
+  },
+  {
+    "output": "sqrt(16) = 4"
+  },
+  {
+    "output": "def polar_to_rectangular(r, theta): return (r * math.cos(theta), r * math.sin(theta))"
+  },
+  {
+    "output": "if len(lst) < 2:\n            return lst\n        lst[0], lst[-1] = lst[-1], lst[0]\n        return lst"
+  },
+  {
+    "output": "total = 0\n        for k in range(n):\n            total += comb(k, 2) * comb(k + 1, 2)\n        return total"
+  },
+  {
+    "output": "1435mm"
+  },
+  {
+    "output": "First even minus first odd"
+  },
+  {
+    "output": "if len(s1) != len(s2):\n            raise ValueError(\"Strings must be of equal length\")\n        if not isinstance(s1, str) or not isinstance(s2, str):\n            raise TypeError(\"Inputs must be strings\")\n        if not s1 or not s2:\n            return 0\n        diff = 0\n        ones_in_s1 = 0\n        for c1, c2 in zip(s1, s2):\n            if c1 != c2:\n                diff += 1\n            if c1 == '1':\n                ones_in_s1 += 1\n        if diff % 2 != 0:\n            raise ValueError(\"Cannot convert: odd number of differing positions\")\n        return diff // 2"
+  },
+  {
+    "output": "def tuple_size_bytes(tup): return sys.getsizeof(tup)"
+  },
+  {
+    "output": "Binary Search Approach, O(log(min(m,n)))"
+  },
+  {
+    "output": "153"
+  },
+  {
+    "output": "def sum_and_average(n):"
+  },
+  {
+    "output": "def task_func(n):\n            return n % 2 == 0"
+  },
+  {
+    "output": "seen = set()\n        for char in s:\n            if char in seen:\n                return char\n            seen.add(char)\n        return None"
+  },
+  {
+    "output": "`get_lucid_numbers(n)`"
+  },
+  {
+    "output": "reverseWords(\"string\")"
+  },
+  {
+    "output": "def is_prime(n):"
+  },
+  {
+    "output": "def degrees_to_radians(degrees): return degrees * (math.pi / 180)"
+  },
+  {
+    "output": "def task_func(text, pattern):\n            import re\n            match = re.search(pattern, text)\n            if match:\n                return match.group(), match.start(), match.end()\n            return None, -1, -1"
+  },
+  {
+    "output": "if n == 0:\n            return 1\n        bell = [1]\n        for i in range(1, n + 1):\n            new_row = [0] * (i + 1)\n            new_row[0] = bell[-1]\n            for j in range(1, i + 1):\n                new_row[j] = new_row[j - 1] + bell[j - 1]\n            bell = new_row\n        return bell[-1]"
+  },
+  {
+    "output": "def task_func(lst, k):\n            return lst[:k] + lst[k+1:]"
+  },
+  {
+    "output": "max(matrix[row][n] for row in range(len(matrix)))"
+  },
+  {
+    "output": "result = [[], []]\n    for sublist in lst:\n        result[0].append(sublist[0])\n        result[1].append(sublist[1])\n    return result"
+  },
+  {
+    "output": "cumulative_sum = sum(tuple_list)"
+  },
+  {
+    "output": "[sum(t) / len(t) for t in tuples]"
+  },
+  {
+    "output": "def element_wise_modulo(t1, t2): return tuple(a % b for a, b in zip(t1, t2))"
+  },
+  {
+    "output": "Therefore, the only possible response is that the question"
+  },
+  {
+    "output": "def divide_lists(list1, list2): if len(list1) != len(list2): raise"
+  },
+  {
+    "output": "1234567890"
+  },
+  {
+    "output": "Largest divisible subset size: 4"
+  },
+  {
+    "output": "n"
+  },
+  {
+    "output": "`def nth_power(lst, n): return [x**n for x in lst]`"
+  },
+  {
+    "output": "def task_func(s):\n            return s.upper()"
+  },
+  {
+    "output": "if len(lst) < 2:\n            return lst\n        lst[0], lst[-1] = lst[-1], lst[0]\n        return lst"
+  },
+  {
+    "output": "if radius <= 0:\n            raise ValueError(\"Radius must be positive\")\n        if not isinstance(radius, (int, float)):\n            raise TypeError(\"Radius must be a number\")\n        return 0.5 * radius * (2 * radius)"
+  },
+  {
+    "output": "if not nums:\n            return 0\n        if nums[0] != 0:\n            return 0\n        for i in range(1, len(nums)):\n            if nums[i] != nums[i-1] + 1:\n                return nums[i-1] + 1\n        return nums[-1] + 1"
+  },
+  {
+    "output": "def replace_spaces(s): return s.replace(' ', '%20')"
+  },
+  {
+    "output": "result = []\n        for num in numbers:\n            if num % 2 == 0:\n                result.append(num)\n        return result"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "We"
+  },
+  {
+    "output": "def task_func(nums):\n            if not nums:\n                return nums\n            non_zero_index = 0\n            for i in range(len(nums)):\n                if nums[i] != 0:\n                    nums[non_zero_index] = nums[i]\n                    non_zero_index += 1\n            for i in range(non_zero_index, len(nums)):\n                nums[i] = 0\n            return nums"
+  },
+  {
+    "output": "total = 0\n        for i in range(len(nums)):\n            for j in range(i + 1, len(nums)):\n                total += nums[i] ^ nums[j]\n        return total"
+  },
+  {
+    "output": "sorted()"
+  },
+  {
+    "output": "def no_profit_no_loss(amount, cost_price): return amount == cost_price"
+  },
+  {
+    "output": "2"
+  },
+  {
+    "output": "sum(len(name) for name in names if name[0].isupper())"
+  },
+  {
+    "output": "remove_parentheses()"
+  },
+  {
+    "output": "Nonagonal number formula: n(7n - 5)/2"
+  },
+  {
+    "output": "if i != 0"
+  },
+  {
+    "output": "if pos < 0 or pos >= len(arr):\n            raise ValueError(\"Position out of bounds\")\n        if not isinstance(arr, (list, tuple)):\n            raise TypeError(\"Input must be a list or tuple\")\n        if not arr:\n            return arr\n        return arr[:pos + 1][::-1] + arr[pos + 1:]"
+  },
+  {
+    "output": "def add_dict_to_tuple(tup, dictionary): return tup + (dictionary,)"
+  },
+  {
+    "output": "4. Fill first col: `dp[i][0] = dp[i-1][0] + matrix[i]["
+  },
+  {
+    "output": "filter_students_by_min_height_weight"
+  },
+  {
+    "output": "count_same_indices(list1, list2)"
+  },
+  {
+    "output": "def digit_sum(base, power):"
+  },
+  {
+    "output": "``"
+  },
+  {
+    "output": "The function takes a tuple (t₁, ..., t_{N+1}) and returns (t₁t₂, t₂t₃, ..., t_Nt_{N+1})"
+  },
+  {
+    "output": "def add_lists(a, b): return [x + y for x, y in zip(a, b)]"
+  },
+  {
+    "output": "All"
+  },
+  {
+    "output": "πr√(r² + h²)"
+  },
+  {
+    "output": "def replace_with_colon(text): return re.sub(r'[ ,.]', ':', text)"
+  },
+  {
+    "output": "Binary search"
+  },
+  {
+    "output": "total = 0\n        n = len(lst)\n        for i in range(n):\n            for j in range(i, n):\n                product = 1\n                for k in range(i, j + 1):\n                    product *= lst[k]\n                total += product\n        return total"
+  },
+  {
+    "output": "if n < 2:\n            return n\n        bits = bin(n)[2:]\n        if len(bits) == 2:\n            return n ^ 3\n        toggled = '1' + ''.join('1' if b == '0' else '0' for b in bits[1:-1]) + '1'\n        return int(toggled, 2)"
+  },
+  {
+    "output": "`from bisect import bisect_left`"
+  },
+  {
+    "output": "^[aeiouAEIOU]"
+  },
+  {
+    "output": "if n =="
+  },
+  {
+    "output": "def task_func(n):\n            if n == 1:\n                return 1\n            low = 1\n            high = 10**n\n            while low < high:\n                mid = (low + high) // 2\n                triangular = mid * (mid + 1) // 2\n                if len(str(triangular)) < n:\n                    low = mid + 1\n                else:\n                    high = mid\n            return low"
+  },
+  {
+    "output": "def tuple_to_dict(tup): return {tup[i]: tup[i+1] for i in range(0, len(tup), 2)}"
+  },
+  {
+    "output": "def task_func(s):\n            if not s:\n                return True\n            first_char = s[0]\n            for char in s:\n                if char != first_char:\n                    return False\n            return True"
+  },
+  {
+    "output": "total_area = area_ABC + area_ABD + area_ACD +"
+  },
+  {
+    "output": "k = k % len"
+  },
+  {
+    "output": "def has_none(tup): return any(item is None for item in tup)"
+  },
+  {
+    "output": "12, 15, 24, 36, 48"
+  },
+  {
+    "output": "Area = (θ/360) × π × r², return None if θ > 360"
+  },
+  {
+    "output": "Dynamic Programming Solution"
+  },
+  {
+    "output": "Test case"
+  },
+  {
+    "output": "def sort_numeric_strings(lst): return sorted(lst, key=int)"
+  },
+  {
+    "output": "def add_tuple_to_list(lst, tpl): lst.append(tpl); return lst"
+  },
+  {
+    "output": "left_child = 2 * i + 1"
+  },
+  {
+    "output": "Jacobsthal number sequence"
+  },
+  {
+    "output": "print(find_min_k_records(list1,"
+  },
+  {
+    "output": "result = []\n        min_len = min(len(l1), len(l2), len(l3))\n        for i in range(min_len):\n            if l1[i] == l2[i] == l3[i]:\n                result.append(l1[i])\n        return result"
+  },
+  {
+    "output": "Second smallest number in list"
+  },
+  {
+    "output": "def match_ab_pattern(s): import re; return bool(re.match(r'^ab+$', s))"
+  },
+  {
+    "output": "O(n) time, O(n) space"
+  },
+  {
+    "output": "def task_func(lst):\n            count_dict = {}\n            for item in lst:\n                if isinstance(item, list):\n                    key = tuple(item)\n                    count_dict[key] = count_dict.get(key, 0) + 1\n            return count_dict"
+  },
+  {
+    "output": "^\\d+\\.\\d{2}$"
+  },
+  {
+    "output": "def task_func(numbers):\n            if not numbers:\n                return True\n            first = numbers[0]\n            for num in numbers:\n                if num != first:\n                    return False\n            return True"
+  },
+  {
+    "output": "April, June, September, November"
+  },
+  {
+    "output": "if len(arr) < 2:\n            raise ValueError(\"Array must contain at least two elements\")\n        arr.sort()\n        min_diff = float('inf')\n        for i in range(len(arr) - 1):\n            diff = abs(arr[i + 1] - arr[i])\n            if diff < min_diff:\n                min_diff = diff\n        return min_diff"
+  },
+  {
+    "output": "count = 0\n        for char in s:\n            if char.isdigit():\n                count += 1\n        return count"
+  },
+  {
+    "output": "3n + 1"
+  },
+  {
+    "output": "def consecutive_pairs(lst): return [(lst[i], lst[i+1]) for i in range(len(lst) - 1"
+  },
+  {
+    "output": "count = 0\n        seen = set()\n        for num in numbers:\n            complement = target_sum - num\n            if complement in seen:\n                count += 1\n            seen.add(num)\n        return count"
+  },
+  {
+    "output": "def task_func(list1, list2):\n            set1 = set(list1)\n            set2 = set(list2)\n            return list(set1 - set2)"
+  },
+  {
+    "output": "total = 0\n        for i in range(1, 2*n, 2):\n            total += i**4\n        return total"
+  },
+  {
+    "output": "Stack-based algorithm"
+  },
+  {
+    "output": "remove_words_of_length_k(string, k)"
+  },
+  {
+    "output": "result[substr"
+  },
+  {
+    "output": "def task_func(lst):\n            for i in range(1, len(lst), 2):\n                if lst[i] % 2 == 0:\n                    return False\n            return True"
+  },
+  {
+    "output": "a e i o u"
+  },
+  {
+    "output": "count = {}\n        for item in lst:\n            count[item] = count.get(item, 0) + 1\n        total = 0\n        for item, freq in count.items():\n            if freq == 1:\n                total += item\n        return total"
+  },
+  {
+    "output": "packConsecutiveDuplicates"
+  },
+  {
+    "output": "def task_func(lst):\n            count_dict = {}\n            for item in lst:\n                if isinstance(item, list):\n                    key = tuple(item)\n                    count_dict[key] = count_dict.get(key, 0) + 1\n            return count_dict"
+  },
+  {
+    "output": "combinations_of_sum_tuples"
+  },
+  {
+    "output": "def count_divisors_even(n):\n            count = 0\n            for i in range(1, int(n**0.5) + 1):\n                if n % i == 0:\n                    if i * i == n:\n                        count += 1\n                    else:\n                        count += 2\n            return count % 2 == 0"
+  },
+  {
+    "output": "total = 0\n        n = len(arr)\n        for i in range(n):\n            for j in range(i, n):\n                if (j - i + 1) % 2 == 1:\n                    total += sum(arr[i:j+1])\n        return total"
+  },
+  {
+    "output": "RGB to HSV conversion formula"
+  },
+  {
+    "output": "First even: 2, First odd: 1, Product: 2"
+  },
+  {
+    "output": "`tuple(ast.literal_eval(s))`"
+  },
+  {
+    "output": "Step"
+  },
+  {
+    "output": "def matches_abbb(s): return bool(re.fullmatch(r'abbb', s))"
+  },
+  {
+    "output": "tuple(string, list)"
+  },
+  {
+    "output": "def task_func(lst):\n            for i in range(0, len(lst), 2):\n                if lst[i] % 2 != 0:\n                    return False\n            return True"
+  },
+  {
+    "output": "Remove tuples using filter and lambda"
+  },
+  {
+    "output": "def task_func(nested_lists):\n            count = 0\n            for item in nested_lists:\n                if isinstance(item, list):\n                    count += 1\n            return count"
+  },
+  {
+    "output": "def task_func(arr, target):\n            if not arr:\n                return -1\n            left, right = 0, len(arr) - 1\n            result = -1\n            while left <= right:\n                mid = (left + right) // 2\n                if arr[mid] == target:\n                    result = mid\n                    left = mid + 1\n                elif arr[mid] < target:\n                    left = mid + 1\n                else:\n                    right = mid - 1\n            return result"
+  },
+  {
+    "output": "```python"
+  },
+  {
+    "output": "def sum_dictionary_values(d): return sum(d.values())"
+  },
+  {
+    "output": "total = 0\n        for num in range(l, r + 1):\n            if num % 2 == 1:\n                total += num\n        return total"
+  },
+  {
+    "output": "total = 0\n        for element in arr:\n            total += element\n        return total"
+  },
+  {
+    "output": "left_rotate_32bit"
+  },
+  {
+    "output": "string.replace(\" \", \"\")"
+  },
+  {
+    "output": "def count_equal(a, b, c):\n            if a == b == c:\n                return 3\n            elif a == b or b == c or a == c:\n                return 2\n            else:\n                return 0"
+  },
+  {
+    "output": "left, right = 0, len(arr) - 1\n        while left <= right:\n            if arr[left] <= arr[right]:\n                return left\n            mid = (left + right) // 2\n            if arr[mid] >= arr[left]:\n                left = mid + 1\n            else:\n                right = mid - 1\n        return 0"
+  },
+  {
+    "output": "sqrt(n) == (int)sqrt(n)"
+  },
+  {
+    "output": "Even if one number is even"
+  },
+  {
+    "output": "highest_sum_list"
+  },
+  {
+    "output": "Maximum run of uppercase: 5"
+  },
+  {
+    "output": "for num in numbers:\n            if num % 2 == 1:\n                return num\n        return None"
+  },
+  {
+    "output": "k present in tuples"
+  },
+  {
+    "output": "True if all elements satisfy condition, else False"
+  },
+  {
+    "output": "103"
+  },
+  {
+    "output": "But easier: for each $ k $, $ f(k"
+  },
+  {
+    "output": "800"
+  },
+  {
+    "output": "348"
+  },
+  {
+    "output": "870"
+  },
+  {
+    "output": "The angle between the normals is $ 120^\\circ $ or $ 60"
+  },
+  {
+    "output": "|"
+  },
+  {
+    "output": "107"
+  },
+  {
+    "output": "- Their product"
+  },
+  {
+    "output": "341"
+  },
+  {
+    "output": "So the"
+  },
+  {
+    "output": "10 + 361 = 371\n\n371"
+  },
+  {
+    "output": "92"
+  },
+  {
+    "output": "\\log_a\\left( \\log_a\\left( \\log_a 2 \\right) \\"
+  },
+  {
+    "output": "1"
+  },
+  {
+    "output": "| 12 | $ 11\\pi/6 $ | $ \\sqrt{3"
+  },
+  {
+    "output": "111"
+  },
+  {
+    "output": "219 + b + c"
+  },
+  {
+    "output": "12"
+  },
+  {
+    "output": "108"
+  },
+  {
+    "output": "0"
+  },
+  {
+    "output": "So $ z(m) < 1992 $ for $ m \\leq 7975"
+  },
+  {
+    "output": "538"
+  },
+  {
+    "output": "1000"
+  },
+  {
+    "output": "#### Line $ AB $: from $ A(-a, 0) $ to $ B("
+  },
+  {
+    "output": "75"
+  },
+  {
+    "output": "56"
+  },
+  {
+    "output": "15/26"
+  },
+  {
+    "output": "-"
+  },
+  {
+    "output": "997"
+  },
+  {
+    "output": "Wait — actually, the lines $AB$, $CD$, $EF$"
+  },
+  {
+    "output": "63"
+  },
+  {
+    "output": "588"
+  },
+  {
+    "output": "25"
+  },
+  {
+    "output": "15h^2 / (384 - 15h^2) = 3h^3 / (192 - 3"
+  },
+  {
+    "output": "710"
+  },
+  {
+    "output": "440"
+  },
+  {
+    "output": "925"
+  },
+  {
+    "output": "109"
+  },
+  {
+    "output": "13"
+  },
+  {
+    "output": "134"
+  },
+  {
+    "output": "6^2 + (-10)^2 + 4^2 + 11^2 = 36 + 100 + 1"
+  },
+  {
+    "output": "600\n504\n420\n336\n252\n168\n108\n60\n3"
+  },
+  {
+    "output": "144"
+  },
+  {
+    "output": "272"
+  },
+  {
+    "output": "91"
+  },
+  {
+    "output": "$$"
+  },
+  {
+    "output": "0(0 \\cdot 0 - (-2)(-2)) - (-2)( (-2)("
+  },
+  {
+    "output": "11"
+  },
+  {
+    "output": "65"
+  },
+  {
+    "output": "454"
+  },
+  {
+    "output": "$$"
+  },
+  {
+    "output": "8"
+  },
+  {
+    "output": "62/81"
+  },
+  {
+    "output": "289"
+  },
+  {
+    "output": "240"
+  },
+  {
+    "output": "2^9 - \\binom{9}{0} - \\binom{9}{1} = 512 - 1 -"
+  },
+  {
+    "output": "384"
+  },
+  {
+    "output": "505"
+  },
+  {
+    "output": "189"
+  },
+  {
+    "output": "432"
+  },
+  {
+    "output": "6"
+  },
+  {
+    "output": "529"
+  },
+  {
+    "output": "180"
+  },
+  {
+    "output": "Total:"
+  },
+  {
+    "output": "$ 656"
+  },
+  {
+    "output": "40"
+  },
+  {
+    "output": "144"
+  },
+  {
+    "output": "18"
+  },
+  {
+    "output": "1061"
+  },
+  {
+    "output": "1000"
+  },
+  {
+    "output": "13"
+  },
+  {
+    "output": "503"
+  },
+  {
+    "output": "118 + 323 = 441"
+  },
+  {
+    "output": "70"
+  },
+  {
+    "output": "10000 \\left[ (\\cos u - \\cos v)^2 + (\\sin u - \\sin v)^2 \\right] ="
+  },
+  {
+    "output": "108"
+  },
+  {
+    "output": "697"
+  },
+  {
+    "output": "110"
+  },
+  {
+    "output": "2116"
+  },
+  {
+    "output": "31"
+  },
+  {
+    "output": "777"
+  },
+  {
+    "output": "532896"
+  },
+  {
+    "output": "15r\n\nBut we need to find r.\n\nWait — we can use the fact that the tangent lengths and the inradius determine the angles at the in"
+  },
+  {
+    "output": "10"
+  },
+  {
+    "output": "2+7+13+17+19+23 = 81"
+  },
+  {
+    "output": "120"
+  },
+  {
+    "output": "17"
+  },
+  {
+    "output": "746496000000"
+  },
+  {
+    "output": "13"
+  },
+  {
+    "output": "100"
+  },
+  {
+    "output": "23"
+  },
+  {
+    "output": "- Union: (1,1),(1,2),(1,3),(2,1),(2,2),(2,3),(3,1),(3,2) →"
+  },
+  {
+    "output": "26"
+  },
+  {
+    "output": "12"
+  },
+  {
+    "output": "484"
+  },
+  {
+    "output": "1332"
+  },
+  {
+    "output": "37"
+  },
+  {
+    "output": "125"
+  },
+  {
+    "output": "32 + 12 + 12 + 12 = 68"
+  },
+  {
+    "output": "137"
+  },
+  {
+    "output": "175 - 25(7 - \\sqrt{29}) = 175 - 175 + 25\\sqrt"
+  },
+  {
+    "output": "757"
+  },
+  {
+    "output": "116"
+  },
+  {
+    "output": "250"
+  },
+  {
+    "output": "Now compute"
+  },
+  {
+    "output": "104"
+  },
+  {
+    "output": "125"
+  },
+  {
+    "output": "722"
+  },
+  {
+    "output": "We find $ c"
+  },
+  {
+    "output": "77"
+  },
+  {
+    "output": "109"
+  },
+  {
+    "output": "45"
+  },
+  {
+    "output": "1430"
+  },
+  {
+    "output": "1000"
+  },
+  {
+    "output": "4"
+  },
+  {
+    "output": "$ N > 254.016"
+  },
+  {
+    "output": "307"
+  },
+  {
+    "output": "12"
+  },
+  {
+    "output": "120"
+  },
+  {
+    "output": "154"
+  },
+  {
+    "output": "49"
+  },
+  {
+    "output": "130"
+  },
+  {
+    "output": "- 26: 9 + 17 → 17 prime; 15 + 11 → 11 prime; 21 + 5 → 5 prime; 25 + 1"
+  },
+  {
+    "output": "486"
+  },
+  {
+    "output": "- $ p = 2"
+  },
+  {
+    "output": "966"
+  },
+  {
+    "output": "Wait: $"
+  },
+  {
+    "output": "129"
+  },
+  {
+    "output": "125"
+  },
+  {
+    "output": "200"
+  },
+  {
+    "output": "113"
+  },
+  {
+    "output": "251"
+  },
+  {
+    "output": "1530"
+  },
+  {
+    "output": "1445"
+  },
+  {
+    "output": "319"
+  },
+  {
+    "output": "1879"
+  },
+  {
+    "output": "Diagonal $"
+  },
+  {
+    "output": "- Non-match:"
+  },
+  {
+    "output": "1987"
+  },
+  {
+    "output": "542"
+  },
+  {
+    "output": "192"
+  },
+  {
+    "output": "128"
+  },
+  {
+    "output": "So yes, **all 90 two-digit numbers** have at most two different digits."
+  },
+  {
+    "output": "120"
+  },
+  {
+    "output": "964 - 124 = 840"
+  },
+  {
+    "output": "$$"
+  },
+  {
+    "output": "180"
+  },
+  {
+    "output": "2"
+  },
+  {
+    "output": "60"
+  },
+  {
+    "output": "49 = \\frac{23}{\\sin \\alpha} \\Rightarrow \\sin \\alpha = \\frac{23}{49}\n\nThen the"
+  },
+  {
+    "output": "275"
+  },
+  {
+    "output": "3+9+2+4+8+16+27+54+81+162+243+48"
+  },
+  {
+    "output": "13"
+  },
+  {
     "output": "But"
   },
   {
-    "output": "Placeholder answer for question 4231"
+    "output": "828"
   },
   {
-    "output": "Placeholder answer for question 4232"
+    "output": "127"
   },
   {
-    "output": "Placeholder answer for question 4233"
+    "output": "59"
   },
   {
-    "output": "Placeholder answer for question 4234"
+    "output": "126"
   },
   {
-    "output": "Placeholder answer for question 4235"
+    "output": "1845"
   },
   {
-    "output": "Placeholder answer for question 4236"
+    "output": "110"
   },
   {
-    "output": "Placeholder answer for question 4237"
+    "output": "67"
   },
   {
-    "output": "Placeholder answer for question 4238"
+    "output": "12√731"
   },
   {
-    "output": "Placeholder answer for question 4239"
+    "output": "Now, since there are 6 points: $E,"
   },
   {
-    "output": "Placeholder answer for question 4240"
+    "output": "925"
   },
   {
-    "output": "Placeholder answer for question 4241"
+    "output": "1365"
   },
   {
-    "output": "Placeholder answer for question 4242"
+    "output": "78"
   },
   {
-    "output": "Placeholder answer for question 4243"
+    "output": "324"
   },
   {
-    "output": "Placeholder answer for question 4244"
+    "output": "421"
   },
   {
-    "output": "Placeholder answer for question 4245"
+    "output": "103"
   },
   {
-    "output": "Placeholder answer for question 4246"
+    "output": "But since $ 2m\\pi -"
   },
   {
-    "output": "Placeholder answer for question 4247"
+    "output": "Similarly,"
   },
   {
-    "output": "Placeholder answer for question 4248"
+    "output": "1. $ |"
   },
   {
-    "output": "Placeholder answer for question 4249"
+    "output": "507"
   },
   {
-    "output": "Placeholder answer for question 4250"
+    "output": "337"
   },
   {
-    "output": "Placeholder answer for question 4251"
+    "output": "505"
   },
   {
-    "output": "Placeholder answer for question 4252"
+    "output": "511"
   },
   {
-    "output": "Placeholder answer for question 4253"
+    "output": "78"
   },
   {
-    "output": "Placeholder answer for question 4254"
+    "output": "177"
   },
   {
-    "output": "Placeholder answer for question 4255"
+    "output": "- $ 1991 - 4x - 3"
   },
   {
-    "output": "Placeholder answer for question 4256"
+    "output": "225"
   },
   {
-    "output": "Placeholder answer for question 4257"
+    "output": "448"
   },
   {
-    "output": "Placeholder answer for question 4258"
+    "output": "120"
   },
   {
-    "output": "Placeholder answer for question 4259"
+    "output": "216"
   },
   {
-    "output": "Placeholder answer for question 4260"
+    "output": "\\Rightarrow x_1^"
   },
   {
-    "output": "Placeholder answer for question 4261"
+    "output": "120"
   },
   {
-    "output": "Placeholder answer for question 4262"
+    "output": "41"
   },
   {
-    "output": "Placeholder answer for question 4263"
+    "output": "889"
   },
   {
-    "output": "Placeholder answer for question 4264"
+    "output": "120"
   },
   {
-    "output": "Placeholder answer for question 4265"
+    "output": "Now solve (1) and (2):"
   },
   {
-    "output": "Placeholder answer for question 4266"
+    "output": "55"
   },
   {
-    "output": "Placeholder answer for question 4267"
+    "output": "607"
   },
   {
-    "output": "Placeholder answer for question 4268"
+    "output": "802"
   },
   {
-    "output": "Placeholder answer for question 4269"
+    "output": "231"
   },
   {
-    "output": "Placeholder answer for question 4270"
+    "output": "105"
   },
   {
-    "output": "Placeholder answer for question 4271"
+    "output": "100m+10n+p = 100(17)+10(3)+4 = 1700+3"
   },
   {
-    "output": "Placeholder answer for question 4272"
+    "output": "4225a^2 + (784 - 98a)^2 = 784 * 4225\n\nExpand"
   },
   {
-    "output": "Placeholder answer for question 4273"
+    "output": "84"
   },
   {
-    "output": "Placeholder answer for question 4274"
+    "output": "13"
   },
   {
-    "output": "Placeholder answer for question 4275"
+    "output": "####"
   },
   {
-    "output": "Placeholder answer for question 4276"
+    "output": "259"
   },
   {
-    "output": "Placeholder answer for question 4277"
+    "output": "33"
   },
   {
-    "output": "Placeholder answer for question 4278"
+    "output": "5 + 160 + 1080 + 2560 + 2048 = 6453"
   },
   {
-    "output": "Placeholder answer for question 4279"
+    "output": "15"
   },
   {
-    "output": "Placeholder answer for question 4280"
+    "output": "153"
   },
   {
-    "output": "Placeholder answer for question 4281"
+    "output": "1200"
   },
   {
-    "output": "Placeholder answer for question 4282"
+    "output": "17"
   },
   {
-    "output": "Placeholder answer for question 4283"
+    "output": "477"
   },
   {
-    "output": "Placeholder answer for question 4284"
+    "output": "58"
   },
   {
-    "output": "Placeholder answer for question 4285"
+    "output": "156"
   },
   {
-    "output": "Placeholder answer for question 4286"
+    "output": "1024"
   },
   {
-    "output": "Placeholder answer for question 4287"
+    "output": "760"
   },
   {
-    "output": "Placeholder answer for question 4288"
+    "output": "955"
   },
   {
-    "output": "Placeholder answer for question 4289"
+    "output": "107"
   },
   {
-    "output": "Placeholder answer for question 4290"
+    "output": "850"
   },
   {
-    "output": "Placeholder answer for question 4291"
+    "output": "1000"
   },
   {
-    "output": "Placeholder answer for question 4292"
+    "output": "1024"
   },
   {
-    "output": "Placeholder answer for question 4293"
+    "output": "12"
   },
   {
-    "output": "Placeholder answer for question 4294"
+    "output": "147"
   },
   {
-    "output": "Placeholder answer for question 4295"
+    "output": "203"
   },
   {
-    "output": "Placeholder answer for question 4296"
+    "output": "1900"
   },
   {
-    "output": "Placeholder answer for question 4297"
+    "output": "Divisors: 1, 2, 4, 8 → proper: {2, 4} → product = 2"
   },
   {
-    "output": "Placeholder answer for question 4298"
+    "output": "126"
   },
   {
-    "output": "Placeholder answer for question 4299"
+    "output": "\\text{Area"
   },
   {
-    "output": "Placeholder answer for question 4300"
+    "output": "192"
   },
   {
-    "output": "Placeholder answer for question 4301"
+    "output": "Similarly, (1,2) to (0,2) to ("
   },
   {
-    "output": "Placeholder answer for question 4302"
+    "output": "But $BCON$ includes $C \\to O \\"
   },
   {
-    "output": "Placeholder answer for question 4303"
+    "output": "47"
   },
   {
-    "output": "Placeholder answer for question 4304"
+    "output": "$$"
   },
   {
-    "output": "Placeholder answer for question 4305"
+    "output": "$"
   },
   {
-    "output": "Placeholder answer for question 4306"
+    "output": "331"
   },
   {
-    "output": "Placeholder answer for question 4307"
+    "output": "1249"
   },
   {
-    "output": "Placeholder answer for question 4308"
+    "output": "1600"
   },
   {
-    "output": "Placeholder answer for question 4309"
+    "output": "24"
   },
   {
-    "output": "Placeholder answer for question 4310"
+    "output": "375"
   },
   {
-    "output": "Placeholder answer for question 4311"
+    "output": "10n + m = 10 \\cdot 17 + 1 = 171\n\n171"
   },
   {
-    "output": "Placeholder answer for question 4312"
+    "output": "114"
   },
   {
-    "output": "Placeholder answer for question 4313"
+    "output": "128"
   },
   {
-    "output": "Placeholder answer for question 4314"
+    "output": "> Rotate the side $ AB $ about"
   },
   {
-    "output": "Placeholder answer for question 4315"
+    "output": "45"
   },
   {
-    "output": "Placeholder answer for question 4316"
+    "output": "17"
   },
   {
-    "output": "Placeholder answer for question 4317"
+    "output": "But since $ ("
   },
   {
-    "output": "Placeholder answer for question 4318"
+    "output": "87"
   },
   {
-    "output": "Placeholder answer for question 4319"
+    "output": "26353"
   },
   {
-    "output": "Placeholder answer for question 4320"
+    "output": "No — in a"
   },
   {
-    "output": "Placeholder answer for question 4321"
+    "output": "945"
   },
   {
-    "output": "Placeholder answer for question 4322"
+    "output": "To cover up to 1000,"
   },
   {
-    "output": "Placeholder answer for question 4323"
+    "output": "137"
   },
   {
-    "output": "Placeholder answer for question 4324"
+    "output": "17"
   },
   {
-    "output": "Placeholder answer for question 4325"
+    "output": "109"
   },
   {
-    "output": "Placeholder answer for question 4326"
+    "output": "420"
   },
   {
-    "output": "Placeholder answer for question 4327"
+    "output": "144"
   },
   {
-    "output": "Placeholder answer for question 4328"
+    "output": "12"
   },
   {
-    "output": "Placeholder answer for question 4329"
+    "output": "7 × 16 = 112"
   },
   {
-    "output": "Placeholder answer for question 4330"
+    "output": "- There are 16 such $"
   },
   {
-    "output": "Placeholder answer for question 4331"
+    "output": "Now, since $ r_"
   },
   {
-    "output": "Placeholder answer for question 4332"
+    "output": "11"
   },
   {
-    "output": "Placeholder answer for question 4333"
+    "output": "253"
   },
   {
-    "output": "Placeholder answer for question 4334"
+    "output": "182"
   },
   {
-    "output": "Placeholder answer for question 4335"
-  },
-  {
-    "output": "Placeholder answer for question 4336"
-  },
-  {
-    "output": "Placeholder answer for question 4337"
-  },
-  {
-    "output": "Placeholder answer for question 4338"
-  },
-  {
-    "output": "Placeholder answer for question 4339"
-  },
-  {
-    "output": "Placeholder answer for question 4340"
-  },
-  {
-    "output": "Placeholder answer for question 4341"
-  },
-  {
-    "output": "Placeholder answer for question 4342"
-  },
-  {
-    "output": "Placeholder answer for question 4343"
-  },
-  {
-    "output": "Placeholder answer for question 4344"
-  },
-  {
-    "output": "Placeholder answer for question 4345"
-  },
-  {
-    "output": "Placeholder answer for question 4346"
-  },
-  {
-    "output": "Placeholder answer for question 4347"
-  },
-  {
-    "output": "Placeholder answer for question 4348"
-  },
-  {
-    "output": "Placeholder answer for question 4349"
-  },
-  {
-    "output": "Placeholder answer for question 4350"
-  },
-  {
-    "output": "Placeholder answer for question 4351"
-  },
-  {
-    "output": "Placeholder answer for question 4352"
-  },
-  {
-    "output": "Placeholder answer for question 4353"
-  },
-  {
-    "output": "Placeholder answer for question 4354"
-  },
-  {
-    "output": "Placeholder answer for question 4355"
-  },
-  {
-    "output": "Placeholder answer for question 4356"
-  },
-  {
-    "output": "Placeholder answer for question 4357"
-  },
-  {
-    "output": "Placeholder answer for question 4358"
-  },
-  {
-    "output": "Placeholder answer for question 4359"
-  },
-  {
-    "output": "Placeholder answer for question 4360"
-  },
-  {
-    "output": "Placeholder answer for question 4361"
-  },
-  {
-    "output": "Placeholder answer for question 4362"
-  },
-  {
-    "output": "Placeholder answer for question 4363"
-  },
-  {
-    "output": "Placeholder answer for question 4364"
-  },
-  {
-    "output": "Placeholder answer for question 4365"
-  },
-  {
-    "output": "Placeholder answer for question 4366"
-  },
-  {
-    "output": "Placeholder answer for question 4367"
-  },
-  {
-    "output": "Placeholder answer for question 4368"
-  },
-  {
-    "output": "Placeholder answer for question 4369"
-  },
-  {
-    "output": "Placeholder answer for question 4370"
-  },
-  {
-    "output": "Placeholder answer for question 4371"
-  },
-  {
-    "output": "Placeholder answer for question 4372"
-  },
-  {
-    "output": "Placeholder answer for question 4373"
-  },
-  {
-    "output": "Placeholder answer for question 4374"
-  },
-  {
-    "output": "Placeholder answer for question 4375"
-  },
-  {
-    "output": "Placeholder answer for question 4376"
-  },
-  {
-    "output": "Placeholder answer for question 4377"
-  },
-  {
-    "output": "Placeholder answer for question 4378"
-  },
-  {
-    "output": "Placeholder answer for question 4379"
-  },
-  {
-    "output": "Placeholder answer for question 4380"
-  },
-  {
-    "output": "Placeholder answer for question 4381"
-  },
-  {
-    "output": "Placeholder answer for question 4382"
-  },
-  {
-    "output": "Placeholder answer for question 4383"
-  },
-  {
-    "output": "Placeholder answer for question 4384"
-  },
-  {
-    "output": "Placeholder answer for question 4385"
-  },
-  {
-    "output": "Placeholder answer for question 4386"
-  },
-  {
-    "output": "Placeholder answer for question 4387"
-  },
-  {
-    "output": "Placeholder answer for question 4388"
-  },
-  {
-    "output": "Placeholder answer for question 4389"
-  },
-  {
-    "output": "Placeholder answer for question 4390"
-  },
-  {
-    "output": "Placeholder answer for question 4391"
-  },
-  {
-    "output": "Placeholder answer for question 4392"
-  },
-  {
-    "output": "Placeholder answer for question 4393"
-  },
-  {
-    "output": "Placeholder answer for question 4394"
-  },
-  {
-    "output": "Placeholder answer for question 4395"
-  },
-  {
-    "output": "Placeholder answer for question 4396"
-  },
-  {
-    "output": "Placeholder answer for question 4397"
-  },
-  {
-    "output": "Placeholder answer for question 4398"
-  },
-  {
-    "output": "Placeholder answer for question 4399"
-  },
-  {
-    "output": "Placeholder answer for question 4400"
-  },
-  {
-    "output": "Placeholder answer for question 4401"
-  },
-  {
-    "output": "Placeholder answer for question 4402"
-  },
-  {
-    "output": "Placeholder answer for question 4403"
-  },
-  {
-    "output": "Placeholder answer for question 4404"
-  },
-  {
-    "output": "Placeholder answer for question 4405"
-  },
-  {
-    "output": "Placeholder answer for question 4406"
-  },
-  {
-    "output": "Placeholder answer for question 4407"
-  },
-  {
-    "output": "Placeholder answer for question 4408"
-  },
-  {
-    "output": "Placeholder answer for question 4409"
-  },
-  {
-    "output": "Placeholder answer for question 4410"
-  },
-  {
-    "output": "Placeholder answer for question 4411"
-  },
-  {
-    "output": "Placeholder answer for question 4412"
-  },
-  {
-    "output": "Placeholder answer for question 4413"
-  },
-  {
-    "output": "Placeholder answer for question 4414"
-  },
-  {
-    "output": "Placeholder answer for question 4415"
-  },
-  {
-    "output": "Placeholder answer for question 4416"
-  },
-  {
-    "output": "Placeholder answer for question 4417"
-  },
-  {
-    "output": "Placeholder answer for question 4418"
-  },
-  {
-    "output": "Placeholder answer for question 4419"
-  },
-  {
-    "output": "Placeholder answer for question 4420"
-  },
-  {
-    "output": "Placeholder answer for question 4421"
-  },
-  {
-    "output": "Placeholder answer for question 4422"
-  },
-  {
-    "output": "Placeholder answer for question 4423"
-  },
-  {
-    "output": "Placeholder answer for question 4424"
-  },
-  {
-    "output": "Placeholder answer for question 4425"
-  },
-  {
-    "output": "Placeholder answer for question 4426"
-  },
-  {
-    "output": "Placeholder answer for question 4427"
-  },
-  {
-    "output": "Placeholder answer for question 4428"
-  },
-  {
-    "output": "Placeholder answer for question 4429"
-  },
-  {
-    "output": "Placeholder answer for question 4430"
-  },
-  {
-    "output": "Placeholder answer for question 4431"
-  },
-  {
-    "output": "Placeholder answer for question 4432"
-  },
-  {
-    "output": "Placeholder answer for question 4433"
-  },
-  {
-    "output": "Placeholder answer for question 4434"
-  },
-  {
-    "output": "Placeholder answer for question 4435"
-  },
-  {
-    "output": "Placeholder answer for question 4436"
-  },
-  {
-    "output": "Placeholder answer for question 4437"
-  },
-  {
-    "output": "Placeholder answer for question 4438"
-  },
-  {
-    "output": "Placeholder answer for question 4439"
-  },
-  {
-    "output": "Placeholder answer for question 4440"
-  },
-  {
-    "output": "Placeholder answer for question 4441"
-  },
-  {
-    "output": "Placeholder answer for question 4442"
-  },
-  {
-    "output": "Placeholder answer for question 4443"
-  },
-  {
-    "output": "Placeholder answer for question 4444"
-  },
-  {
-    "output": "Placeholder answer for question 4445"
-  },
-  {
-    "output": "Placeholder answer for question 4446"
-  },
-  {
-    "output": "Placeholder answer for question 4447"
-  },
-  {
-    "output": "Placeholder answer for question 4448"
-  },
-  {
-    "output": "Placeholder answer for question 4449"
-  },
-  {
-    "output": "Placeholder answer for question 4450"
-  },
-  {
-    "output": "Placeholder answer for question 4451"
-  },
-  {
-    "output": "Placeholder answer for question 4452"
-  },
-  {
-    "output": "Placeholder answer for question 4453"
-  },
-  {
-    "output": "Placeholder answer for question 4454"
-  },
-  {
-    "output": "Placeholder answer for question 4455"
-  },
-  {
-    "output": "Placeholder answer for question 4456"
-  },
-  {
-    "output": "Placeholder answer for question 4457"
-  },
-  {
-    "output": "Placeholder answer for question 4458"
-  },
-  {
-    "output": "Placeholder answer for question 4459"
-  },
-  {
-    "output": "Placeholder answer for question 4460"
-  },
-  {
-    "output": "Placeholder answer for question 4461"
-  },
-  {
-    "output": "Placeholder answer for question 4462"
-  },
-  {
-    "output": "Placeholder answer for question 4463"
-  },
-  {
-    "output": "Placeholder answer for question 4464"
-  },
-  {
-    "output": "Placeholder answer for question 4465"
-  },
-  {
-    "output": "Placeholder answer for question 4466"
-  },
-  {
-    "output": "Placeholder answer for question 4467"
-  },
-  {
-    "output": "Placeholder answer for question 4468"
-  },
-  {
-    "output": "Placeholder answer for question 4469"
-  },
-  {
-    "output": "Placeholder answer for question 4470"
-  },
-  {
-    "output": "Placeholder answer for question 4471"
-  },
-  {
-    "output": "Placeholder answer for question 4472"
-  },
-  {
-    "output": "Placeholder answer for question 4473"
-  },
-  {
-    "output": "Placeholder answer for question 4474"
-  },
-  {
-    "output": "Placeholder answer for question 4475"
-  },
-  {
-    "output": "Placeholder answer for question 4476"
-  },
-  {
-    "output": "Placeholder answer for question 4477"
-  },
-  {
-    "output": "Placeholder answer for question 4478"
-  },
-  {
-    "output": "Placeholder answer for question 4479"
-  },
-  {
-    "output": "Placeholder answer for question 4480"
-  },
-  {
-    "output": "Placeholder answer for question 4481"
-  },
-  {
-    "output": "Placeholder answer for question 4482"
-  },
-  {
-    "output": "Placeholder answer for question 4483"
-  },
-  {
-    "output": "Placeholder answer for question 4484"
-  },
-  {
-    "output": "Placeholder answer for question 4485"
-  },
-  {
-    "output": "Placeholder answer for question 4486"
-  },
-  {
-    "output": "Placeholder answer for question 4487"
-  },
-  {
-    "output": "Placeholder answer for question 4488"
-  },
-  {
-    "output": "Placeholder answer for question 4489"
-  },
-  {
-    "output": "Placeholder answer for question 4490"
-  },
-  {
-    "output": "Placeholder answer for question 4491"
-  },
-  {
-    "output": "Placeholder answer for question 4492"
-  },
-  {
-    "output": "Placeholder answer for question 4493"
-  },
-  {
-    "output": "Placeholder answer for question 4494"
-  },
-  {
-    "output": "Placeholder answer for question 4495"
-  },
-  {
-    "output": "Placeholder answer for question 4496"
-  },
-  {
-    "output": "Placeholder answer for question 4497"
-  },
-  {
-    "output": "Placeholder answer for question 4498"
-  },
-  {
-    "output": "Placeholder answer for question 4499"
-  },
-  {
-    "output": "Placeholder answer for question 4500"
-  },
-  {
-    "output": "Placeholder answer for question 4501"
-  },
-  {
-    "output": "Placeholder answer for question 4502"
-  },
-  {
-    "output": "Placeholder answer for question 4503"
-  },
-  {
-    "output": "Placeholder answer for question 4504"
-  },
-  {
-    "output": "Placeholder answer for question 4505"
-  },
-  {
-    "output": "Placeholder answer for question 4506"
-  },
-  {
-    "output": "Placeholder answer for question 4507"
-  },
-  {
-    "output": "Placeholder answer for question 4508"
-  },
-  {
-    "output": "Placeholder answer for question 4509"
-  },
-  {
-    "output": "Placeholder answer for question 4510"
-  },
-  {
-    "output": "Placeholder answer for question 4511"
-  },
-  {
-    "output": "Placeholder answer for question 4512"
-  },
-  {
-    "output": "Placeholder answer for question 4513"
-  },
-  {
-    "output": "Placeholder answer for question 4514"
-  },
-  {
-    "output": "Placeholder answer for question 4515"
-  },
-  {
-    "output": "Placeholder answer for question 4516"
-  },
-  {
-    "output": "Placeholder answer for question 4517"
-  },
-  {
-    "output": "Placeholder answer for question 4518"
-  },
-  {
-    "output": "Placeholder answer for question 4519"
-  },
-  {
-    "output": "Placeholder answer for question 4520"
-  },
-  {
-    "output": "Placeholder answer for question 4521"
-  },
-  {
-    "output": "Placeholder answer for question 4522"
-  },
-  {
-    "output": "Placeholder answer for question 4523"
-  },
-  {
-    "output": "Placeholder answer for question 4524"
-  },
-  {
-    "output": "Placeholder answer for question 4525"
-  },
-  {
-    "output": "Placeholder answer for question 4526"
-  },
-  {
-    "output": "Placeholder answer for question 4527"
-  },
-  {
-    "output": "Placeholder answer for question 4528"
-  },
-  {
-    "output": "Placeholder answer for question 4529"
-  },
-  {
-    "output": "Placeholder answer for question 4530"
-  },
-  {
-    "output": "Placeholder answer for question 4531"
-  },
-  {
-    "output": "Placeholder answer for question 4532"
-  },
-  {
-    "output": "Placeholder answer for question 4533"
-  },
-  {
-    "output": "Placeholder answer for question 4534"
-  },
-  {
-    "output": "Placeholder answer for question 4535"
-  },
-  {
-    "output": "Placeholder answer for question 4536"
-  },
-  {
-    "output": "Placeholder answer for question 4537"
-  },
-  {
-    "output": "Placeholder answer for question 4538"
-  },
-  {
-    "output": "Placeholder answer for question 4539"
-  },
-  {
-    "output": "Placeholder answer for question 4540"
-  },
-  {
-    "output": "Placeholder answer for question 4541"
-  },
-  {
-    "output": "Placeholder answer for question 4542"
-  },
-  {
-    "output": "Placeholder answer for question 4543"
-  },
-  {
-    "output": "Placeholder answer for question 4544"
-  },
-  {
-    "output": "Placeholder answer for question 4545"
-  },
-  {
-    "output": "Placeholder answer for question 4546"
-  },
-  {
-    "output": "Placeholder answer for question 4547"
-  },
-  {
-    "output": "Placeholder answer for question 4548"
-  },
-  {
-    "output": "Placeholder answer for question 4549"
-  },
-  {
-    "output": "Placeholder answer for question 4550"
-  },
-  {
-    "output": "Placeholder answer for question 4551"
-  },
-  {
-    "output": "Placeholder answer for question 4552"
-  },
-  {
-    "output": "Placeholder answer for question 4553"
-  },
-  {
-    "output": "Placeholder answer for question 4554"
-  },
-  {
-    "output": "Placeholder answer for question 4555"
-  },
-  {
-    "output": "Placeholder answer for question 4556"
-  },
-  {
-    "output": "Placeholder answer for question 4557"
-  },
-  {
-    "output": "Placeholder answer for question 4558"
-  },
-  {
-    "output": "Placeholder answer for question 4559"
-  },
-  {
-    "output": "Placeholder answer for question 4560"
-  },
-  {
-    "output": "Placeholder answer for question 4561"
-  },
-  {
-    "output": "Placeholder answer for question 4562"
-  },
-  {
-    "output": "Placeholder answer for question 4563"
-  },
-  {
-    "output": "Placeholder answer for question 4564"
-  },
-  {
-    "output": "Placeholder answer for question 4565"
-  },
-  {
-    "output": "Placeholder answer for question 4566"
-  },
-  {
-    "output": "Placeholder answer for question 4567"
-  },
-  {
-    "output": "Placeholder answer for question 4568"
-  },
-  {
-    "output": "Placeholder answer for question 4569"
-  },
-  {
-    "output": "Placeholder answer for question 4570"
-  },
-  {
-    "output": "Placeholder answer for question 4571"
-  },
-  {
-    "output": "Placeholder answer for question 4572"
-  },
-  {
-    "output": "Placeholder answer for question 4573"
-  },
-  {
-    "output": "Placeholder answer for question 4574"
-  },
-  {
-    "output": "Placeholder answer for question 4575"
-  },
-  {
-    "output": "Placeholder answer for question 4576"
-  },
-  {
-    "output": "Placeholder answer for question 4577"
-  },
-  {
-    "output": "Placeholder answer for question 4578"
-  },
-  {
-    "output": "Placeholder answer for question 4579"
-  },
-  {
-    "output": "Placeholder answer for question 4580"
-  },
-  {
-    "output": "Placeholder answer for question 4581"
-  },
-  {
-    "output": "Placeholder answer for question 4582"
-  },
-  {
-    "output": "Placeholder answer for question 4583"
-  },
-  {
-    "output": "Placeholder answer for question 4584"
-  },
-  {
-    "output": "Placeholder answer for question 4585"
-  },
-  {
-    "output": "Placeholder answer for question 4586"
-  },
-  {
-    "output": "Placeholder answer for question 4587"
-  },
-  {
-    "output": "Placeholder answer for question 4588"
-  },
-  {
-    "output": "Placeholder answer for question 4589"
-  },
-  {
-    "output": "Placeholder answer for question 4590"
-  },
-  {
-    "output": "Placeholder answer for question 4591"
-  },
-  {
-    "output": "Placeholder answer for question 4592"
-  },
-  {
-    "output": "Placeholder answer for question 4593"
-  },
-  {
-    "output": "Placeholder answer for question 4594"
-  },
-  {
-    "output": "Placeholder answer for question 4595"
-  },
-  {
-    "output": "Placeholder answer for question 4596"
-  },
-  {
-    "output": "Placeholder answer for question 4597"
-  },
-  {
-    "output": "Placeholder answer for question 4598"
-  },
-  {
-    "output": "Placeholder answer for question 4599"
-  },
-  {
-    "output": "Placeholder answer for question 4600"
-  },
-  {
-    "output": "Placeholder answer for question 4601"
-  },
-  {
-    "output": "Placeholder answer for question 4602"
-  },
-  {
-    "output": "Placeholder answer for question 4603"
-  },
-  {
-    "output": "Placeholder answer for question 4604"
-  },
-  {
-    "output": "Placeholder answer for question 4605"
-  },
-  {
-    "output": "Placeholder answer for question 4606"
-  },
-  {
-    "output": "Placeholder answer for question 4607"
-  },
-  {
-    "output": "Placeholder answer for question 4608"
-  },
-  {
-    "output": "Placeholder answer for question 4609"
-  },
-  {
-    "output": "Placeholder answer for question 4610"
-  },
-  {
-    "output": "Placeholder answer for question 4611"
-  },
-  {
-    "output": "Placeholder answer for question 4612"
-  },
-  {
-    "output": "Placeholder answer for question 4613"
-  },
-  {
-    "output": "Placeholder answer for question 4614"
-  },
-  {
-    "output": "Placeholder answer for question 4615"
-  },
-  {
-    "output": "Placeholder answer for question 4616"
-  },
-  {
-    "output": "Placeholder answer for question 4617"
-  },
-  {
-    "output": "Placeholder answer for question 4618"
-  },
-  {
-    "output": "Placeholder answer for question 4619"
-  },
-  {
-    "output": "Placeholder answer for question 4620"
-  },
-  {
-    "output": "Placeholder answer for question 4621"
-  },
-  {
-    "output": "Placeholder answer for question 4622"
-  },
-  {
-    "output": "Placeholder answer for question 4623"
-  },
-  {
-    "output": "Placeholder answer for question 4624"
-  },
-  {
-    "output": "Placeholder answer for question 4625"
-  },
-  {
-    "output": "Placeholder answer for question 4626"
-  },
-  {
-    "output": "Placeholder answer for question 4627"
-  },
-  {
-    "output": "Placeholder answer for question 4628"
-  },
-  {
-    "output": "Placeholder answer for question 4629"
-  },
-  {
-    "output": "Placeholder answer for question 4630"
-  },
-  {
-    "output": "Placeholder answer for question 4631"
-  },
-  {
-    "output": "Placeholder answer for question 4632"
-  },
-  {
-    "output": "Placeholder answer for question 4633"
-  },
-  {
-    "output": "Placeholder answer for question 4634"
-  },
-  {
-    "output": "Placeholder answer for question 4635"
-  },
-  {
-    "output": "Placeholder answer for question 4636"
-  },
-  {
-    "output": "Placeholder answer for question 4637"
-  },
-  {
-    "output": "Placeholder answer for question 4638"
-  },
-  {
-    "output": "Placeholder answer for question 4639"
-  },
-  {
-    "output": "Placeholder answer for question 4640"
-  },
-  {
-    "output": "Placeholder answer for question 4641"
-  },
-  {
-    "output": "Placeholder answer for question 4642"
-  },
-  {
-    "output": "Placeholder answer for question 4643"
-  },
-  {
-    "output": "Placeholder answer for question 4644"
-  },
-  {
-    "output": "Placeholder answer for question 4645"
-  },
-  {
-    "output": "Placeholder answer for question 4646"
-  },
-  {
-    "output": "Placeholder answer for question 4647"
-  },
-  {
-    "output": "Placeholder answer for question 4648"
-  },
-  {
-    "output": "Placeholder answer for question 4649"
-  },
-  {
-    "output": "Placeholder answer for question 4650"
-  },
-  {
-    "output": "Placeholder answer for question 4651"
-  },
-  {
-    "output": "Placeholder answer for question 4652"
-  },
-  {
-    "output": "Placeholder answer for question 4653"
-  },
-  {
-    "output": "Placeholder answer for question 4654"
-  },
-  {
-    "output": "Placeholder answer for question 4655"
-  },
-  {
-    "output": "Placeholder answer for question 4656"
-  },
-  {
-    "output": "Placeholder answer for question 4657"
-  },
-  {
-    "output": "Placeholder answer for question 4658"
-  },
-  {
-    "output": "Placeholder answer for question 4659"
-  },
-  {
-    "output": "Placeholder answer for question 4660"
-  },
-  {
-    "output": "Placeholder answer for question 4661"
-  },
-  {
-    "output": "Placeholder answer for question 4662"
-  },
-  {
-    "output": "Placeholder answer for question 4663"
-  },
-  {
-    "output": "Placeholder answer for question 4664"
-  },
-  {
-    "output": "Placeholder answer for question 4665"
-  },
-  {
-    "output": "Placeholder answer for question 4666"
-  },
-  {
-    "output": "Placeholder answer for question 4667"
-  },
-  {
-    "output": "Placeholder answer for question 4668"
-  },
-  {
-    "output": "Placeholder answer for question 4669"
-  },
-  {
-    "output": "Placeholder answer for question 4670"
-  },
-  {
-    "output": "Placeholder answer for question 4671"
-  },
-  {
-    "output": "Placeholder answer for question 4672"
-  },
-  {
-    "output": "Placeholder answer for question 4673"
-  },
-  {
-    "output": "Placeholder answer for question 4674"
-  },
-  {
-    "output": "Placeholder answer for question 4675"
-  },
-  {
-    "output": "Placeholder answer for question 4676"
-  },
-  {
-    "output": "Placeholder answer for question 4677"
-  },
-  {
-    "output": "Placeholder answer for question 4678"
-  },
-  {
-    "output": "Placeholder answer for question 4679"
-  },
-  {
-    "output": "Placeholder answer for question 4680"
-  },
-  {
-    "output": "Placeholder answer for question 4681"
-  },
-  {
-    "output": "Placeholder answer for question 4682"
-  },
-  {
-    "output": "Placeholder answer for question 4683"
-  },
-  {
-    "output": "Placeholder answer for question 4684"
-  },
-  {
-    "output": "Placeholder answer for question 4685"
-  },
-  {
-    "output": "Placeholder answer for question 4686"
-  },
-  {
-    "output": "Placeholder answer for question 4687"
-  },
-  {
-    "output": "Placeholder answer for question 4688"
-  },
-  {
-    "output": "Placeholder answer for question 4689"
-  },
-  {
-    "output": "Placeholder answer for question 4690"
-  },
-  {
-    "output": "Placeholder answer for question 4691"
-  },
-  {
-    "output": "Placeholder answer for question 4692"
-  },
-  {
-    "output": "Placeholder answer for question 4693"
-  },
-  {
-    "output": "Placeholder answer for question 4694"
-  },
-  {
-    "output": "Placeholder answer for question 4695"
-  },
-  {
-    "output": "Placeholder answer for question 4696"
-  },
-  {
-    "output": "Placeholder answer for question 4697"
-  },
-  {
-    "output": "Placeholder answer for question 4698"
-  },
-  {
-    "output": "Placeholder answer for question 4699"
-  },
-  {
-    "output": "Placeholder answer for question 4700"
-  },
-  {
-    "output": "Placeholder answer for question 4701"
-  },
-  {
-    "output": "Placeholder answer for question 4702"
-  },
-  {
-    "output": "Placeholder answer for question 4703"
-  },
-  {
-    "output": "Placeholder answer for question 4704"
-  },
-  {
-    "output": "Placeholder answer for question 4705"
-  },
-  {
-    "output": "Placeholder answer for question 4706"
-  },
-  {
-    "output": "Placeholder answer for question 4707"
-  },
-  {
-    "output": "Placeholder answer for question 4708"
-  },
-  {
-    "output": "Placeholder answer for question 4709"
-  },
-  {
-    "output": "Placeholder answer for question 4710"
-  },
-  {
-    "output": "Placeholder answer for question 4711"
-  },
-  {
-    "output": "Placeholder answer for question 4712"
-  },
-  {
-    "output": "Placeholder answer for question 4713"
-  },
-  {
-    "output": "Placeholder answer for question 4714"
-  },
-  {
-    "output": "Placeholder answer for question 4715"
-  },
-  {
-    "output": "Placeholder answer for question 4716"
-  },
-  {
-    "output": "Placeholder answer for question 4717"
-  },
-  {
-    "output": "Placeholder answer for question 4718"
-  },
-  {
-    "output": "Placeholder answer for question 4719"
-  },
-  {
-    "output": "Placeholder answer for question 4720"
-  },
-  {
-    "output": "Placeholder answer for question 4721"
-  },
-  {
-    "output": "Placeholder answer for question 4722"
-  },
-  {
-    "output": "Placeholder answer for question 4723"
-  },
-  {
-    "output": "Placeholder answer for question 4724"
-  },
-  {
-    "output": "Placeholder answer for question 4725"
-  },
-  {
-    "output": "Placeholder answer for question 4726"
-  },
-  {
-    "output": "Placeholder answer for question 4727"
-  },
-  {
-    "output": "Placeholder answer for question 4728"
-  },
-  {
-    "output": "Placeholder answer for question 4729"
-  },
-  {
-    "output": "Placeholder answer for question 4730"
-  },
-  {
-    "output": "Placeholder answer for question 4731"
-  },
-  {
-    "output": "Placeholder answer for question 4732"
-  },
-  {
-    "output": "Placeholder answer for question 4733"
-  },
-  {
-    "output": "Placeholder answer for question 4734"
-  },
-  {
-    "output": "Placeholder answer for question 4735"
-  },
-  {
-    "output": "Placeholder answer for question 4736"
-  },
-  {
-    "output": "Placeholder answer for question 4737"
-  },
-  {
-    "output": "Placeholder answer for question 4738"
-  },
-  {
-    "output": "Placeholder answer for question 4739"
-  },
-  {
-    "output": "Placeholder answer for question 4740"
-  },
-  {
-    "output": "Placeholder answer for question 4741"
-  },
-  {
-    "output": "Placeholder answer for question 4742"
-  },
-  {
-    "output": "Placeholder answer for question 4743"
-  },
-  {
-    "output": "Placeholder answer for question 4744"
-  },
-  {
-    "output": "Placeholder answer for question 4745"
-  },
-  {
-    "output": "Placeholder answer for question 4746"
-  },
-  {
-    "output": "Placeholder answer for question 4747"
-  },
-  {
-    "output": "Placeholder answer for question 4748"
-  },
-  {
-    "output": "Placeholder answer for question 4749"
-  },
-  {
-    "output": "Placeholder answer for question 4750"
-  },
-  {
-    "output": "Placeholder answer for question 4751"
-  },
-  {
-    "output": "Placeholder answer for question 4752"
-  },
-  {
-    "output": "Placeholder answer for question 4753"
-  },
-  {
-    "output": "Placeholder answer for question 4754"
-  },
-  {
-    "output": "Placeholder answer for question 4755"
-  },
-  {
-    "output": "Placeholder answer for question 4756"
-  },
-  {
-    "output": "Placeholder answer for question 4757"
-  },
-  {
-    "output": "Placeholder answer for question 4758"
-  },
-  {
-    "output": "Placeholder answer for question 4759"
-  },
-  {
-    "output": "Placeholder answer for question 4760"
-  },
-  {
-    "output": "Placeholder answer for question 4761"
-  },
-  {
-    "output": "Placeholder answer for question 4762"
-  },
-  {
-    "output": "Placeholder answer for question 4763"
-  },
-  {
-    "output": "Placeholder answer for question 4764"
-  },
-  {
-    "output": "Placeholder answer for question 4765"
-  },
-  {
-    "output": "Placeholder answer for question 4766"
-  },
-  {
-    "output": "Placeholder answer for question 4767"
-  },
-  {
-    "output": "Placeholder answer for question 4768"
-  },
-  {
-    "output": "Placeholder answer for question 4769"
-  },
-  {
-    "output": "Placeholder answer for question 4770"
-  },
-  {
-    "output": "Placeholder answer for question 4771"
-  },
-  {
-    "output": "Placeholder answer for question 4772"
-  },
-  {
-    "output": "Placeholder answer for question 4773"
-  },
-  {
-    "output": "Placeholder answer for question 4774"
-  },
-  {
-    "output": "Placeholder answer for question 4775"
-  },
-  {
-    "output": "Placeholder answer for question 4776"
-  },
-  {
-    "output": "Placeholder answer for question 4777"
-  },
-  {
-    "output": "Placeholder answer for question 4778"
-  },
-  {
-    "output": "Placeholder answer for question 4779"
-  },
-  {
-    "output": "Placeholder answer for question 4780"
-  },
-  {
-    "output": "Placeholder answer for question 4781"
-  },
-  {
-    "output": "Placeholder answer for question 4782"
-  },
-  {
-    "output": "Placeholder answer for question 4783"
-  },
-  {
-    "output": "Placeholder answer for question 4784"
-  },
-  {
-    "output": "Placeholder answer for question 4785"
-  },
-  {
-    "output": "Placeholder answer for question 4786"
-  },
-  {
-    "output": "Placeholder answer for question 4787"
-  },
-  {
-    "output": "Placeholder answer for question 4788"
-  },
-  {
-    "output": "Placeholder answer for question 4789"
-  },
-  {
-    "output": "Placeholder answer for question 4790"
-  },
-  {
-    "output": "Placeholder answer for question 4791"
-  },
-  {
-    "output": "Placeholder answer for question 4792"
-  },
-  {
-    "output": "Placeholder answer for question 4793"
-  },
-  {
-    "output": "Placeholder answer for question 4794"
-  },
-  {
-    "output": "Placeholder answer for question 4795"
-  },
-  {
-    "output": "Placeholder answer for question 4796"
-  },
-  {
-    "output": "Placeholder answer for question 4797"
-  },
-  {
-    "output": "Placeholder answer for question 4798"
-  },
-  {
-    "output": "Placeholder answer for question 4799"
-  },
-  {
-    "output": "Placeholder answer for question 4800"
-  },
-  {
-    "output": "Placeholder answer for question 4801"
-  },
-  {
-    "output": "Placeholder answer for question 4802"
-  },
-  {
-    "output": "Placeholder answer for question 4803"
-  },
-  {
-    "output": "Placeholder answer for question 4804"
-  },
-  {
-    "output": "Placeholder answer for question 4805"
-  },
-  {
-    "output": "Placeholder answer for question 4806"
-  },
-  {
-    "output": "Placeholder answer for question 4807"
-  },
-  {
-    "output": "Placeholder answer for question 4808"
-  },
-  {
-    "output": "Placeholder answer for question 4809"
-  },
-  {
-    "output": "Placeholder answer for question 4810"
-  },
-  {
-    "output": "Placeholder answer for question 4811"
-  },
-  {
-    "output": "Placeholder answer for question 4812"
-  },
-  {
-    "output": "Placeholder answer for question 4813"
-  },
-  {
-    "output": "Placeholder answer for question 4814"
-  },
-  {
-    "output": "Placeholder answer for question 4815"
-  },
-  {
-    "output": "Placeholder answer for question 4816"
-  },
-  {
-    "output": "Placeholder answer for question 4817"
-  },
-  {
-    "output": "Placeholder answer for question 4818"
-  },
-  {
-    "output": "Placeholder answer for question 4819"
-  },
-  {
-    "output": "Placeholder answer for question 4820"
-  },
-  {
-    "output": "Placeholder answer for question 4821"
-  },
-  {
-    "output": "Placeholder answer for question 4822"
-  },
-  {
-    "output": "Placeholder answer for question 4823"
-  },
-  {
-    "output": "Placeholder answer for question 4824"
-  },
-  {
-    "output": "Placeholder answer for question 4825"
-  },
-  {
-    "output": "Placeholder answer for question 4826"
-  },
-  {
-    "output": "Placeholder answer for question 4827"
-  },
-  {
-    "output": "Placeholder answer for question 4828"
-  },
-  {
-    "output": "Placeholder answer for question 4829"
-  },
-  {
-    "output": "Placeholder answer for question 4830"
-  },
-  {
-    "output": "Placeholder answer for question 4831"
-  },
-  {
-    "output": "Placeholder answer for question 4832"
-  },
-  {
-    "output": "Placeholder answer for question 4833"
-  },
-  {
-    "output": "Placeholder answer for question 4834"
-  },
-  {
-    "output": "Placeholder answer for question 4835"
-  },
-  {
-    "output": "Placeholder answer for question 4836"
-  },
-  {
-    "output": "Placeholder answer for question 4837"
-  },
-  {
-    "output": "Placeholder answer for question 4838"
-  },
-  {
-    "output": "Placeholder answer for question 4839"
-  },
-  {
-    "output": "Placeholder answer for question 4840"
-  },
-  {
-    "output": "Placeholder answer for question 4841"
-  },
-  {
-    "output": "Placeholder answer for question 4842"
-  },
-  {
-    "output": "Placeholder answer for question 4843"
-  },
-  {
-    "output": "Placeholder answer for question 4844"
-  },
-  {
-    "output": "Placeholder answer for question 4845"
-  },
-  {
-    "output": "Placeholder answer for question 4846"
-  },
-  {
-    "output": "Placeholder answer for question 4847"
-  },
-  {
-    "output": "Placeholder answer for question 4848"
-  },
-  {
-    "output": "Placeholder answer for question 4849"
-  },
-  {
-    "output": "Placeholder answer for question 4850"
-  },
-  {
-    "output": "Placeholder answer for question 4851"
-  },
-  {
-    "output": "Placeholder answer for question 4852"
-  },
-  {
-    "output": "Placeholder answer for question 4853"
-  },
-  {
-    "output": "Placeholder answer for question 4854"
-  },
-  {
-    "output": "Placeholder answer for question 4855"
-  },
-  {
-    "output": "Placeholder answer for question 4856"
-  },
-  {
-    "output": "Placeholder answer for question 4857"
-  },
-  {
-    "output": "Placeholder answer for question 4858"
-  },
-  {
-    "output": "Placeholder answer for question 4859"
-  },
-  {
-    "output": "Placeholder answer for question 4860"
-  },
-  {
-    "output": "Placeholder answer for question 4861"
-  },
-  {
-    "output": "Placeholder answer for question 4862"
-  },
-  {
-    "output": "Placeholder answer for question 4863"
-  },
-  {
-    "output": "Placeholder answer for question 4864"
-  },
-  {
-    "output": "Placeholder answer for question 4865"
-  },
-  {
-    "output": "Placeholder answer for question 4866"
-  },
-  {
-    "output": "Placeholder answer for question 4867"
-  },
-  {
-    "output": "Placeholder answer for question 4868"
-  },
-  {
-    "output": "Placeholder answer for question 4869"
-  },
-  {
-    "output": "Placeholder answer for question 4870"
-  },
-  {
-    "output": "Placeholder answer for question 4871"
-  },
-  {
-    "output": "Placeholder answer for question 4872"
-  },
-  {
-    "output": "Placeholder answer for question 4873"
-  },
-  {
-    "output": "Placeholder answer for question 4874"
-  },
-  {
-    "output": "Placeholder answer for question 4875"
-  },
-  {
-    "output": "Placeholder answer for question 4876"
-  },
-  {
-    "output": "Placeholder answer for question 4877"
-  },
-  {
-    "output": "Placeholder answer for question 4878"
-  },
-  {
-    "output": "Placeholder answer for question 4879"
-  },
-  {
-    "output": "Placeholder answer for question 4880"
-  },
-  {
-    "output": "Placeholder answer for question 4881"
-  },
-  {
-    "output": "Placeholder answer for question 4882"
-  },
-  {
-    "output": "Placeholder answer for question 4883"
-  },
-  {
-    "output": "Placeholder answer for question 4884"
-  },
-  {
-    "output": "Placeholder answer for question 4885"
-  },
-  {
-    "output": "Placeholder answer for question 4886"
-  },
-  {
-    "output": "Placeholder answer for question 4887"
-  },
-  {
-    "output": "Placeholder answer for question 4888"
-  },
-  {
-    "output": "Placeholder answer for question 4889"
-  },
-  {
-    "output": "Placeholder answer for question 4890"
-  },
-  {
-    "output": "Placeholder answer for question 4891"
-  },
-  {
-    "output": "Placeholder answer for question 4892"
-  },
-  {
-    "output": "Placeholder answer for question 4893"
-  },
-  {
-    "output": "Placeholder answer for question 4894"
-  },
-  {
-    "output": "Placeholder answer for question 4895"
-  },
-  {
-    "output": "Placeholder answer for question 4896"
-  },
-  {
-    "output": "Placeholder answer for question 4897"
-  },
-  {
-    "output": "Placeholder answer for question 4898"
-  },
-  {
-    "output": "Placeholder answer for question 4899"
-  },
-  {
-    "output": "Placeholder answer for question 4900"
-  },
-  {
-    "output": "Placeholder answer for question 4901"
-  },
-  {
-    "output": "Placeholder answer for question 4902"
-  },
-  {
-    "output": "Placeholder answer for question 4903"
-  },
-  {
-    "output": "Placeholder answer for question 4904"
-  },
-  {
-    "output": "Placeholder answer for question 4905"
-  },
-  {
-    "output": "Placeholder answer for question 4906"
-  },
-  {
-    "output": "Placeholder answer for question 4907"
-  },
-  {
-    "output": "Placeholder answer for question 4908"
-  },
-  {
-    "output": "Placeholder answer for question 4909"
-  },
-  {
-    "output": "Placeholder answer for question 4910"
-  },
-  {
-    "output": "Placeholder answer for question 4911"
-  },
-  {
-    "output": "Placeholder answer for question 4912"
-  },
-  {
-    "output": "Placeholder answer for question 4913"
-  },
-  {
-    "output": "Placeholder answer for question 4914"
-  },
-  {
-    "output": "Placeholder answer for question 4915"
-  },
-  {
-    "output": "Placeholder answer for question 4916"
-  },
-  {
-    "output": "Placeholder answer for question 4917"
-  },
-  {
-    "output": "Placeholder answer for question 4918"
-  },
-  {
-    "output": "Placeholder answer for question 4919"
-  },
-  {
-    "output": "Placeholder answer for question 4920"
-  },
-  {
-    "output": "Placeholder answer for question 4921"
-  },
-  {
-    "output": "Placeholder answer for question 4922"
-  },
-  {
-    "output": "Placeholder answer for question 4923"
-  },
-  {
-    "output": "Placeholder answer for question 4924"
-  },
-  {
-    "output": "Placeholder answer for question 4925"
-  },
-  {
-    "output": "Placeholder answer for question 4926"
-  },
-  {
-    "output": "Placeholder answer for question 4927"
-  },
-  {
-    "output": "Placeholder answer for question 4928"
-  },
-  {
-    "output": "Placeholder answer for question 4929"
-  },
-  {
-    "output": "Placeholder answer for question 4930"
-  },
-  {
-    "output": "Placeholder answer for question 4931"
-  },
-  {
-    "output": "Placeholder answer for question 4932"
-  },
-  {
-    "output": "Placeholder answer for question 4933"
-  },
-  {
-    "output": "Placeholder answer for question 4934"
-  },
-  {
-    "output": "Placeholder answer for question 4935"
-  },
-  {
-    "output": "Placeholder answer for question 4936"
-  },
-  {
-    "output": "Placeholder answer for question 4937"
-  },
-  {
-    "output": "Placeholder answer for question 4938"
-  },
-  {
-    "output": "Placeholder answer for question 4939"
-  },
-  {
-    "output": "Placeholder answer for question 4940"
-  },
-  {
-    "output": "Placeholder answer for question 4941"
-  },
-  {
-    "output": "Placeholder answer for question 4942"
-  },
-  {
-    "output": "Placeholder answer for question 4943"
-  },
-  {
-    "output": "Placeholder answer for question 4944"
-  },
-  {
-    "output": "Placeholder answer for question 4945"
-  },
-  {
-    "output": "Placeholder answer for question 4946"
-  },
-  {
-    "output": "Placeholder answer for question 4947"
-  },
-  {
-    "output": "Placeholder answer for question 4948"
-  },
-  {
-    "output": "Placeholder answer for question 4949"
-  },
-  {
-    "output": "Placeholder answer for question 4950"
-  },
-  {
-    "output": "Placeholder answer for question 4951"
-  },
-  {
-    "output": "Placeholder answer for question 4952"
-  },
-  {
-    "output": "Placeholder answer for question 4953"
-  },
-  {
-    "output": "Placeholder answer for question 4954"
-  },
-  {
-    "output": "Placeholder answer for question 4955"
-  },
-  {
-    "output": "Placeholder answer for question 4956"
-  },
-  {
-    "output": "Placeholder answer for question 4957"
-  },
-  {
-    "output": "Placeholder answer for question 4958"
-  },
-  {
-    "output": "Placeholder answer for question 4959"
-  },
-  {
-    "output": "Placeholder answer for question 4960"
-  },
-  {
-    "output": "Placeholder answer for question 4961"
-  },
-  {
-    "output": "Placeholder answer for question 4962"
-  },
-  {
-    "output": "Placeholder answer for question 4963"
-  },
-  {
-    "output": "Placeholder answer for question 4964"
-  },
-  {
-    "output": "Placeholder answer for question 4965"
-  },
-  {
-    "output": "Placeholder answer for question 4966"
-  },
-  {
-    "output": "Placeholder answer for question 4967"
-  },
-  {
-    "output": "Placeholder answer for question 4968"
+    "output": "8 + 9 + 16 + 25 + 121 + 361"
   },
   {
     "output": "960"
